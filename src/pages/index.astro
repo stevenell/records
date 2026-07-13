@@ -1,0 +1,507 @@
+---
+import RecordsLayout from "../layouts/RecordsLayout.astro";
+import recordsData from "../data/records.json";
+
+export interface RecordItem {
+  artist: string;
+  album: string;
+  genre: string | null;
+  purchased: string | null;
+  anecdote: string | null;
+  where: string | null;
+  artwork: string | null;
+  artworkRemote?: string | null;
+  releaseDate: string | null;
+  previewUrl: string | null;
+  year: number | null;
+}
+
+const records = recordsData as RecordItem[];
+const genres = [
+  ...new Set(
+    records
+      .map((r) => (r.genre || "").trim())
+      .filter(Boolean)
+  ),
+].sort((a, b) => a.localeCompare(b));
+---
+
+<RecordsLayout>
+  <div class="records" id="records-app">
+    <header class="records__brand">
+      <p class="records__brand-name">Dust &amp; Stars</p>
+      <p class="records__brand-sub">Record collection</p>
+    </header>
+
+    <div class="records__controls" role="search">
+      <label class="control">
+        <span class="control__label">Genre</span>
+        <select id="filter-genre" class="control__select">
+          <option value="">All genres</option>
+          {genres.map((g) => <option value={g}>{g}</option>)}
+        </select>
+      </label>
+      <label class="control">
+        <span class="control__label">Sort</span>
+        <select id="sort-by" class="control__select">
+          <option value="random" selected>Random</option>
+          <option value="artist">Artist A–Z</option>
+          <option value="album">Album A–Z</option>
+          <option value="year-desc">Year (newest)</option>
+          <option value="year-asc">Year (oldest)</option>
+          <option value="purchased-desc">Purchased (newest)</option>
+        </select>
+      </label>
+      <button type="button" class="btn btn--ghost" id="btn-shuffle" title="Reshuffle">
+        Shuffle
+      </button>
+    </div>
+
+    <div class="records__stage">
+      <div class="sleeve is-open" id="sleeve" aria-hidden="true">
+        <div class="sleeve__stack">
+          <div class="sleeve__vinyl" id="vinyl"></div>
+          <div class="sleeve__cover" id="cover">
+            <div class="sleeve__cover-fallback" id="cover-fallback">Loading…</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="info" aria-live="polite">
+        <p class="info__index" id="info-index">—</p>
+        <h1 class="info__artist" id="info-artist">—</h1>
+        <p class="info__album" id="info-album">—</p>
+        <ul class="info__meta" id="info-meta"></ul>
+        <p class="info__anecdote" id="info-anecdote" hidden></p>
+        <div class="info__actions">
+          <button type="button" class="btn btn--primary" id="btn-preview">
+            <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path id="preview-icon" fill="currentColor" d="M8 5v14l11-7z"></path>
+            </svg>
+            <span id="preview-label">Preview</span>
+          </button>
+          <progress class="scrub" id="preview-scrub" max="100" value="0" hidden></progress>
+        </div>
+      </aside>
+    </div>
+
+    <nav class="records__nav" aria-label="Browse records">
+      <button type="button" class="nav-arrow" id="btn-prev" aria-label="Previous record">
+        <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"></path></svg>
+      </button>
+      <p class="records__hint">← → or swipe</p>
+      <button type="button" class="nav-arrow" id="btn-next" aria-label="Next record">
+        <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg>
+      </button>
+    </nav>
+  </div>
+
+  <script define:vars={{ records }}>
+    const allRecords = Array.isArray(records) ? records : [];
+
+    const sleeve = document.getElementById("sleeve");
+    const cover = document.getElementById("cover");
+    const coverFallback = document.getElementById("cover-fallback");
+    const infoIndex = document.getElementById("info-index");
+    const infoArtist = document.getElementById("info-artist");
+    const infoAlbum = document.getElementById("info-album");
+    const infoMeta = document.getElementById("info-meta");
+    const infoAnecdote = document.getElementById("info-anecdote");
+    const btnPrev = document.getElementById("btn-prev");
+    const btnNext = document.getElementById("btn-next");
+    const btnPreview = document.getElementById("btn-preview");
+    const previewLabel = document.getElementById("preview-label");
+    const previewIcon = document.getElementById("preview-icon");
+    const previewScrub = document.getElementById("preview-scrub");
+    const filterGenre = document.getElementById("filter-genre");
+    const sortBy = document.getElementById("sort-by");
+    const btnShuffle = document.getElementById("btn-shuffle");
+
+    let deck = [];
+    let index = 0;
+    let animating = false;
+    const audio = new Audio();
+    audio.preload = "none";
+    let scrubTimer = null;
+    let coverToken = 0;
+
+    function esc(s) {
+      return String(s ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function shuffle(arr) {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function compareText(a, b) {
+      return String(a || "").localeCompare(String(b || ""), undefined, {
+        sensitivity: "base",
+      });
+    }
+
+    function buildDeck() {
+      const genre = filterGenre?.value || "";
+      let list = allRecords.filter((r) => !genre || r.genre === genre);
+      const mode = sortBy?.value || "random";
+      if (mode === "random") {
+        list = shuffle(list);
+      } else if (mode === "artist") {
+        list = [...list].sort(
+          (a, b) => compareText(a.artist, b.artist) || compareText(a.album, b.album)
+        );
+      } else if (mode === "album") {
+        list = [...list].sort(
+          (a, b) => compareText(a.album, b.album) || compareText(a.artist, b.artist)
+        );
+      } else if (mode === "year-desc") {
+        list = [...list].sort(
+          (a, b) => (b.year || 0) - (a.year || 0) || compareText(a.artist, b.artist)
+        );
+      } else if (mode === "year-asc") {
+        list = [...list].sort(
+          (a, b) => (a.year || 9999) - (b.year || 9999) || compareText(a.artist, b.artist)
+        );
+      } else if (mode === "purchased-desc") {
+        list = [...list].sort(
+          (a, b) =>
+            String(b.purchased || "").localeCompare(String(a.purchased || "")) ||
+            compareText(a.artist, b.artist)
+        );
+      }
+      deck = list;
+      index = 0;
+    }
+
+    function stopPreview() {
+      audio.pause();
+      audio.removeAttribute("src");
+      audio.load();
+      sleeve?.classList.remove("is-playing");
+      if (previewLabel) previewLabel.textContent = "Preview";
+      if (previewIcon) previewIcon.setAttribute("d", "M8 5v14l11-7z");
+      if (previewScrub) {
+        previewScrub.value = 0;
+        previewScrub.hidden = true;
+      }
+      if (scrubTimer) {
+        clearInterval(scrubTimer);
+        scrubTimer = null;
+      }
+    }
+
+    function setCover(rec) {
+      const token = ++coverToken;
+      const existing = cover?.querySelector("img");
+      if (existing) existing.remove();
+
+      if (!rec?.artwork) {
+        if (coverFallback) {
+          coverFallback.hidden = false;
+          coverFallback.textContent = "No artwork";
+        }
+        return;
+      }
+
+      if (coverFallback) {
+        coverFallback.hidden = false;
+        coverFallback.textContent = "Loading…";
+      }
+
+      const img = document.createElement("img");
+      img.alt = `${rec.artist} — ${rec.album}`;
+      img.decoding = "async";
+      img.referrerPolicy = "no-referrer";
+      img.addEventListener("load", () => {
+        if (token !== coverToken) return;
+        if (coverFallback) coverFallback.hidden = true;
+      });
+      img.addEventListener("error", () => {
+        if (token !== coverToken) return;
+        img.remove();
+        // Try remote fallback if local cover failed
+        if (rec.artworkRemote && img.dataset.triedRemote !== "1") {
+          img.dataset.triedRemote = "1";
+          img.referrerPolicy = "no-referrer";
+          img.src = rec.artworkRemote;
+          cover?.prepend(img);
+          if (coverFallback) {
+            coverFallback.hidden = false;
+            coverFallback.textContent = "Loading…";
+          }
+          return;
+        }
+        if (coverFallback) {
+          coverFallback.hidden = false;
+          coverFallback.textContent = "No artwork";
+        }
+      });
+      cover?.prepend(img);
+      img.src = rec.artwork;
+    }
+
+    function renderMeta(rec) {
+      if (!infoMeta) return;
+      const bits = [];
+      if (rec.year) bits.push(["Year", String(rec.year)]);
+      if (rec.genre) bits.push(["Genre", rec.genre]);
+      if (rec.where) bits.push(["From", rec.where]);
+      if (rec.purchased) bits.push(["Got", rec.purchased]);
+      infoMeta.innerHTML = bits
+        .map(([k, v]) => `<li><strong>${esc(k)}</strong> ${esc(v)}</li>`)
+        .join("");
+    }
+
+    function show(i, direction) {
+      if (!deck.length) {
+        stopPreview();
+        if (infoIndex) infoIndex.textContent = "0 / 0";
+        if (infoArtist) infoArtist.textContent = "No matches";
+        if (infoAlbum) infoAlbum.textContent = "Try another genre";
+        if (infoMeta) infoMeta.innerHTML = "";
+        if (infoAnecdote) infoAnecdote.hidden = true;
+        if (coverFallback) {
+          coverFallback.hidden = false;
+          coverFallback.textContent = "—";
+        }
+        cover?.querySelector("img")?.remove();
+        btnPrev && (btnPrev.disabled = true);
+        btnNext && (btnNext.disabled = true);
+        btnPreview && (btnPreview.disabled = true);
+        return;
+      }
+
+      btnPrev && (btnPrev.disabled = false);
+      btnNext && (btnNext.disabled = false);
+      btnPreview && (btnPreview.disabled = false);
+
+      const next = ((i % deck.length) + deck.length) % deck.length;
+      const rec = deck[next];
+      index = next;
+
+      const apply = () => {
+        setCover(rec);
+        if (infoIndex) infoIndex.textContent = `${index + 1} / ${deck.length}`;
+        if (infoArtist) infoArtist.textContent = rec.artist || "—";
+        if (infoAlbum) infoAlbum.textContent = rec.album || "—";
+        renderMeta(rec);
+        if (infoAnecdote) {
+          const text = (rec.anecdote || "").trim();
+          if (text) {
+            infoAnecdote.hidden = false;
+            infoAnecdote.textContent = text;
+          } else {
+            infoAnecdote.hidden = true;
+            infoAnecdote.textContent = "";
+          }
+        }
+        if (previewLabel) previewLabel.textContent = "Preview";
+        sleeve?.classList.remove("is-leaving-next", "is-leaving-prev");
+        sleeve?.classList.add("is-entering", "is-open");
+        window.setTimeout(() => {
+          sleeve?.classList.remove("is-entering");
+          prefetchNeighbors();
+        }, 450);
+        animating = false;
+      };
+
+      stopPreview();
+
+      if (!direction || !sleeve) {
+        apply();
+        return;
+      }
+
+      animating = true;
+      sleeve.classList.remove("is-entering");
+      sleeve.classList.add(direction === 1 ? "is-leaving-next" : "is-leaving-prev");
+      window.setTimeout(apply, 280);
+    }
+
+    function go(delta) {
+      if (animating || !deck.length) return;
+      show(index + delta, delta > 0 ? 1 : -1);
+    }
+
+    function rebuild(keepPosition) {
+      const currentKey = keepPosition && deck[index]
+        ? `${deck[index].artist}|${deck[index].album}`
+        : null;
+      buildDeck();
+      if (currentKey) {
+        const found = deck.findIndex(
+          (r) => `${r.artist}|${r.album}` === currentKey
+        );
+        index = found >= 0 ? found : 0;
+      }
+      show(index, 0);
+    }
+
+    function norm(s) {
+      return String(s || "")
+        .toLowerCase()
+        .normalize("NFKD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/[^a-z0-9]+/g, " ")
+        .trim();
+    }
+
+    function jsonp(url) {
+      return new Promise((resolve, reject) => {
+        const cb = "dzcb_" + Math.random().toString(36).slice(2);
+        const script = document.createElement("script");
+        const timer = window.setTimeout(() => {
+          cleanup();
+          reject(new Error("jsonp timeout"));
+        }, 8000);
+        function cleanup() {
+          window.clearTimeout(timer);
+          delete window[cb];
+          script.remove();
+        }
+        window[cb] = (data) => {
+          cleanup();
+          resolve(data);
+        };
+        script.src = url + (url.includes("?") ? "&" : "?") + "output=jsonp&callback=" + cb;
+        script.onerror = () => {
+          cleanup();
+          reject(new Error("jsonp error"));
+        };
+        document.body.appendChild(script);
+      });
+    }
+
+    async function resolvePreviewItunes(rec) {
+      const term = encodeURIComponent(`${rec.artist} ${rec.album}`);
+      const res = await fetch(
+        `https://itunes.apple.com/search?term=${term}&media=music&entity=song&limit=8`
+      );
+      if (!res.ok) return null;
+      const data = await res.json();
+      const tracks = data?.results || [];
+      const na = norm(rec.artist);
+      const hit =
+        tracks.find((t) => t.previewUrl && norm(t.artistName) === na) ||
+        tracks.find((t) => t.previewUrl);
+      return hit?.previewUrl || null;
+    }
+
+    async function resolvePreviewDeezer(rec) {
+      const q = encodeURIComponent(`${rec.artist} ${rec.album}`);
+      const data = await jsonp(`https://api.deezer.com/search/track?q=${q}&limit=5`);
+      const tracks = data?.data || [];
+      const na = norm(rec.artist);
+      const hit =
+        tracks.find((t) => t.preview && norm(t.artist?.name) === na) ||
+        tracks.find((t) => t.preview) ||
+        null;
+      return hit?.preview || null;
+    }
+
+    async function resolvePreview(rec) {
+      if (!rec) return null;
+      try {
+        const itunes = await resolvePreviewItunes(rec);
+        if (itunes) return itunes;
+      } catch { /* continue */ }
+      try {
+        const deezer = await resolvePreviewDeezer(rec);
+        if (deezer) return deezer;
+      } catch { /* continue */ }
+      return rec.previewUrl || null;
+    }
+
+    async function togglePreview() {
+      const rec = deck[index];
+      if (!rec) return;
+      if (!audio.paused && audio.src) {
+        stopPreview();
+        return;
+      }
+      if (previewLabel) previewLabel.textContent = "…";
+      btnPreview && (btnPreview.disabled = true);
+      const url = await resolvePreview(rec);
+      btnPreview && (btnPreview.disabled = false);
+      if (!url) {
+        if (previewLabel) previewLabel.textContent = "No preview";
+        window.setTimeout(() => {
+          if (previewLabel) previewLabel.textContent = "Preview";
+        }, 1200);
+        return;
+      }
+      audio.src = url;
+      audio.play().then(() => {
+        sleeve?.classList.add("is-playing", "is-open");
+        if (previewLabel) previewLabel.textContent = "Stop";
+        if (previewIcon) previewIcon.setAttribute("d", "M6 6h4v12H6zm8 0h4v12h-4z");
+        if (previewScrub) {
+          previewScrub.hidden = false;
+          previewScrub.value = 0;
+        }
+        scrubTimer = setInterval(() => {
+          if (!previewScrub || !audio.duration) return;
+          previewScrub.value = Math.min(100, (audio.currentTime / audio.duration) * 100);
+        }, 100);
+      }).catch(() => {
+        stopPreview();
+      });
+    }
+
+    function prefetchNeighbors() {
+      for (const offset of [-1, 1, 2]) {
+        const rec = deck[(index + offset + deck.length) % deck.length];
+        if (rec?.artwork) {
+          const img = new Image();
+          img.referrerPolicy = "no-referrer";
+          img.src = rec.artwork;
+        }
+      }
+    }
+
+    audio.addEventListener("ended", stopPreview);
+    btnPrev?.addEventListener("click", () => go(-1));
+    btnNext?.addEventListener("click", () => go(1));
+    btnPreview?.addEventListener("click", togglePreview);
+    filterGenre?.addEventListener("change", () => rebuild(false));
+    sortBy?.addEventListener("change", () => rebuild(true));
+    btnShuffle?.addEventListener("click", () => {
+      if (sortBy) sortBy.value = "random";
+      rebuild(false);
+    });
+
+    window.addEventListener("keydown", (e) => {
+      const tag = (e.target && e.target.tagName) || "";
+      if (tag === "SELECT" || tag === "INPUT" || tag === "TEXTAREA") return;
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
+      else if (e.key === "ArrowRight") { e.preventDefault(); go(1); }
+      else if (e.key === " " && !btnPreview?.disabled) {
+        e.preventDefault();
+        togglePreview();
+      }
+    });
+
+    let touchX = null;
+    sleeve?.addEventListener("touchstart", (e) => {
+      touchX = e.changedTouches[0]?.clientX ?? null;
+    }, { passive: true });
+    sleeve?.addEventListener("touchend", (e) => {
+      if (touchX == null) return;
+      const dx = (e.changedTouches[0]?.clientX ?? touchX) - touchX;
+      touchX = null;
+      if (Math.abs(dx) < 40) return;
+      go(dx < 0 ? 1 : -1);
+    }, { passive: true });
+
+    buildDeck();
+    show(0, 0);
+  </script>
+</RecordsLayout>

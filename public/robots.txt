@@ -1,0 +1,4 @@
+# Private collection — please don't index.
+
+User-agent: *
+Disallow: /
