@@ -152,8 +152,8 @@ button:disabled {
 
 .records__stage {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
-  gap: clamp(20px, 4vw, 48px);
+  grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.95fr);
+  gap: clamp(24px, 4vw, 48px);
   align-items: center;
   max-width: 1100px;
   width: 100%;
@@ -163,16 +163,21 @@ button:disabled {
 
 .sleeve {
   position: relative;
-  width: min(520px, 100%);
+  width: min(480px, 100%);
   aspect-ratio: 1;
   margin: 0 auto;
   perspective: 1200px;
   touch-action: pan-y;
+  overflow: hidden; /* keep vinyl peek inside this column */
 }
 
 .sleeve__vinyl {
   position: absolute;
-  inset: 8% 0 8% 18%;
+  /* Sit mostly behind the cover; only a slim crescent peeks out on the right */
+  top: 10%;
+  bottom: 10%;
+  left: 12%;
+  width: 76%;
   border-radius: 50%;
   background:
     radial-gradient(circle at 50% 50%,
@@ -184,7 +189,7 @@ button:disabled {
   box-shadow:
     inset 0 0 0 1px rgba(255,255,255,0.06),
     0 18px 40px rgba(0,0,0,0.55);
-  transform: translateX(18%);
+  transform: translateX(10%);
   transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
   z-index: 1;
   pointer-events: none;
@@ -256,10 +261,10 @@ button:disabled {
   color: var(--ink-soft);
 }
 .sleeve.is-open .sleeve__cover {
-  transform: translateX(-6%) rotateY(-18deg);
+  transform: translateX(-2%) rotateY(-12deg);
 }
 .sleeve.is-open .sleeve__vinyl {
-  transform: translateX(34%);
+  transform: translateX(16%);
 }
 
 .sleeve.is-leaving-next .sleeve__cover,
@@ -268,10 +273,10 @@ button:disabled {
   filter: blur(4px);
 }
 .sleeve.is-leaving-next .sleeve__cover {
-  transform: translateX(-18%) rotateY(-28deg) scale(0.96);
+  transform: translateX(-12%) rotateY(-20deg) scale(0.96);
 }
 .sleeve.is-leaving-prev .sleeve__cover {
-  transform: translateX(12%) rotateY(18deg) scale(0.96);
+  transform: translateX(8%) rotateY(14deg) scale(0.96);
 }
 .sleeve.is-entering .sleeve__cover {
   animation: cover-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
@@ -291,10 +296,12 @@ button:disabled {
 }
 
 @keyframes spin-vinyl {
-  to { transform: translateX(34%) rotate(360deg); }
+  to { transform: translateX(16%) rotate(360deg); }
 }
 
 .info {
+  position: relative;
+  z-index: 3;
   min-width: 0;
   padding: 8px 0;
 }
@@ -455,7 +462,7 @@ button:disabled {
     padding-top: 8px;
   }
   .sleeve {
-    max-width: min(360px, 78vw);
+    width: min(360px, 78vw);
   }
   .info {
     text-align: center;
@@ -472,13 +479,13 @@ button:disabled {
     justify-content: center;
   }
   .sleeve.is-open .sleeve__cover {
-    transform: translateX(-3%) rotateY(-12deg);
+    transform: none;
   }
   .sleeve.is-open .sleeve__vinyl {
-    transform: translateX(26%);
+    transform: translateX(12%);
   }
   @keyframes spin-vinyl {
-    to { transform: translateX(26%) rotate(360deg); }
+    to { transform: translateX(12%) rotate(360deg); }
   }
 }
 
