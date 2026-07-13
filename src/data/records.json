@@ -1,15 +1,16 @@
 [
   {
     "artist": "!!!",
-    "album": "Let it be Blue",
-    "genre": null,
+    "album": "Let It Be Blue",
+    "genre": "Alternative",
     "purchased": null,
     "anecdote": null,
     "where": null,
-    "artwork": null,
-    "releaseDate": null,
+    "artwork": "/records/covers/let-it-be-blue-2881d16a.jpg",
+    "releaseDate": "2022-05-06",
     "previewUrl": null,
-    "year": null
+    "year": 2022,
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/46/4c/3f/464c3f16-b740-ef33-b936-be90e79a64dc/0801061033934.jpg/1200x1200bb.jpg"
   },
   {
     "artist": "A Place to Bury Strangers",
@@ -64,7 +65,7 @@
     "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/14/ce/32/14ce329f-ce30-569a-725b-1b2feefdcdfc/075679959959.jpg/1200x1200bb.jpg"
   },
   {
-    "artist": "Ani Difranco",
+    "artist": "Ani DiFranco",
     "album": "Ani Difranco",
     "genre": "Alternative",
     "purchased": null,
@@ -77,16 +78,17 @@
     "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/f7/a0/4bf7a0ad-6bb6-b43e-286f-7d2d442c2a41/748731700126_cover.jpg/1200x1200bb.jpg"
   },
   {
-    "artist": "Ani Difranco",
+    "artist": "Ani DiFranco",
     "album": "Unprecedented Shit",
-    "genre": null,
+    "genre": "Alternative",
     "purchased": null,
     "anecdote": "Concert at Van Buren, seated, full-house over Xmas break (Stelzer/Acosta family in AZ)",
     "where": "Concert",
-    "artwork": null,
+    "artwork": "/records/covers/ani-difranco-unprecedented-shit-d6f4deab.jpg",
     "releaseDate": null,
     "previewUrl": null,
-    "year": null
+    "year": null,
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/bb211683c0d4582fb363d741685d5eca/1000x1000-000000-80-0-0.jpg"
   },
   {
     "artist": "Animal Collective",
@@ -207,15 +209,16 @@
   },
   {
     "artist": "Black Francis",
-    "album": "Blue Finger",
-    "genre": null,
+    "album": "Bluefinger",
+    "genre": "Alternative",
     "purchased": null,
     "anecdote": null,
     "where": null,
-    "artwork": null,
-    "releaseDate": null,
+    "artwork": "/records/covers/black-francis-bluefinger-b08baae2.jpg",
+    "releaseDate": "2007-09-03",
     "previewUrl": null,
-    "year": null
+    "year": 2007,
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/5b4964d37d3fe5b0b9fe302d456dadbe/1000x1000-000000-80-0-0.jpg"
   },
   {
     "artist": "Black Monolith",
@@ -402,14 +405,15 @@
   {
     "artist": "Cage the Elephant",
     "album": "Shiver (EP)",
-    "genre": null,
+    "genre": "Alternative",
     "purchased": null,
     "anecdote": "Bonus EP included with purchase of LP album",
     "where": null,
-    "artwork": null,
-    "releaseDate": null,
+    "artwork": "/records/covers/cage-the-elephant-shiver-ep-f1b41f1c.jpg",
+    "releaseDate": "2013-10-08",
     "previewUrl": null,
-    "year": null
+    "year": 2013,
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/d2/e2/02d2e290-82c9-bcf4-73fa-4cd06f65f4b9/886444143073.jpg/1200x1200bb.jpg"
   },
   {
     "artist": "Cage the Elephant",
@@ -518,15 +522,15 @@
   {
     "artist": "Cream",
     "album": "Heavy Cream",
-    "genre": "Alternative",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": "Purchased at HooDoo Records (USED) in Yucca Valley, CA - night run in Joshua Tree Nat. Park",
     "where": "HooDoo Records",
     "artwork": "/records/covers/cream-heavy-cream-8a68696e.jpg",
-    "releaseDate": "2014-01-14",
+    "releaseDate": "1972-10-09",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/b/0/b2b629cf8d2516937b1d933056a39c28.mp3?hdnea=exp=1783936487~acl=/api/1/1/b/2/b/0/b2b629cf8d2516937b1d933056a39c28.mp3*~data=user_id=0,application_id=42~hmac=6d4499dc7dfaa30bef5524708e9b0a58f9c216ff3fe96ab5291de7d59fca679b",
-    "year": 2014,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/344bc5626765a56b3c925b8edd1b705d/1000x1000-000000-80-0-0.jpg"
+    "year": 1972,
+    "artworkRemote": "https://coverartarchive.org/release/260ebeb0-b772-496f-87fb-0a6e71efa4bb/front-500"
   },
   {
     "artist": "Dan Auerbach",
@@ -582,15 +586,16 @@
   },
   {
     "artist": "David Bowie",
-    "album": "Black Star",
-    "genre": null,
+    "album": "Blackstar",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": null,
     "where": null,
-    "artwork": null,
-    "releaseDate": null,
+    "artwork": "/records/covers/david-bowie-blackstar-4d7d43ff.jpg",
+    "releaseDate": "2016-01-08",
     "previewUrl": null,
-    "year": null
+    "year": 2016,
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/e7f5c20601c7c30cd34968ab44e6f55c/1000x1000-000000-80-0-0.jpg"
   },
   {
     "artist": "David Byrne & St. Vincent",
@@ -673,7 +678,7 @@
   {
     "artist": "Destroyer",
     "album": "Labyrinthitis",
-    "genre": "indie rock",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -802,15 +807,16 @@
   },
   {
     "artist": "Elbow",
-    "album": "The Seldom Seen Kind",
-    "genre": "Prog Rock",
+    "album": "The Seldom Seen Kid",
+    "genre": "Alternative",
     "purchased": null,
     "anecdote": "Steven picked out",
     "where": null,
-    "artwork": null,
-    "releaseDate": null,
+    "artwork": "/records/covers/elbow-the-seldom-seen-kid-418ffdf9.jpg",
+    "releaseDate": "2008-03-17",
     "previewUrl": null,
-    "year": null
+    "year": 2008,
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/a0/a9/20a0a9a1-270f-785c-e11c-efc8be4826e8/08UMGIM02730.rgb.jpg/1200x1200bb.jpg"
   },
   {
     "artist": "Elliott Smith",
@@ -826,16 +832,17 @@
     "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music/12/d6/67/mzi.upwuvapo.jpg/1200x1200bb.jpg"
   },
   {
-    "artist": "Elvis",
-    "album": "Golden Record Vol. 3",
-    "genre": null,
+    "artist": "Elvis Presley",
+    "album": "Elvis' Golden Records, Vol. 3",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": "Facebook Marketplace purchase",
     "where": "Facebook Marketplace",
-    "artwork": null,
-    "releaseDate": null,
+    "artwork": "/records/covers/elvis-presley-elvis-golden-records-vol-3-72dcd31a.jpg",
+    "releaseDate": "1963-08-11",
     "previewUrl": null,
-    "year": null
+    "year": 1963,
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c8/94/6d/c8946d44-19ef-d662-9a76-2373c03d19ba/886445009880.jpg/1200x1200bb.jpg"
   },
   {
     "artist": "Erykah Badu",
@@ -853,7 +860,7 @@
   {
     "artist": "Father John Misty",
     "album": "Mahashmashana",
-    "genre": "folk",
+    "genre": "Folk",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -878,12 +885,12 @@
   },
   {
     "artist": "Fiona Apple",
-    "album": "Fetch the Bold Cutters",
+    "album": "Fetch the Bolt Cutters",
     "genre": "Alternative",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
-    "artwork": "/records/covers/fiona-apple-fetch-the-bold-cutters-da75fb55.jpg",
+    "artwork": "/records/covers/fiona-apple-fetch-the-bolt-cutters-428c75aa.jpg",
     "releaseDate": "2020-04-17",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/c/0/7bc1c564c9f1051038dc9770ff7f8e5c.mp3?hdnea=exp=1783936518~acl=/api/1/1/7/b/c/0/7bc1c564c9f1051038dc9770ff7f8e5c.mp3*~data=user_id=0,application_id=42~hmac=aa3deab8449ffff01ceed3ec46b629f39c60aff639f65589a78cb44cf07cf5d6",
     "year": 2020,
@@ -931,14 +938,15 @@
   {
     "artist": "Flower Travellin' Band",
     "album": "Anywhere",
-    "genre": "rock",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": "Weekend Away - stopped at Queen B Vinyl Café in Jerome",
     "where": "Queen B Vinyl Café",
-    "artwork": null,
-    "releaseDate": "1970-10-21",
+    "artwork": "/records/covers/flower-travellin-band-anywhere-bea06925.jpg",
+    "releaseDate": "2006",
     "previewUrl": null,
-    "year": 1970
+    "year": 2006,
+    "artworkRemote": "https://coverartarchive.org/release/a07f3519-70e2-4206-9f4e-b2d3d1a72724/front-500"
   },
   {
     "artist": "Franz Ferdinand",
@@ -995,7 +1003,7 @@
   {
     "artist": "Gorillaz",
     "album": "Demon Days",
-    "genre": "Rap/Hip Hop",
+    "genre": "Rap/hip Hop",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1098,16 +1106,16 @@
   },
   {
     "artist": "Hot Chip",
-    "album": "Coming on Strongerer",
-    "genre": null,
+    "album": "Coming on Strong",
+    "genre": "Alternative",
     "purchased": null,
     "anecdote": null,
     "where": null,
-    "artwork": "/records/covers/hot-chip-coming-on-strongerer-4788e339.jpg",
-    "releaseDate": "2024-10-11",
+    "artwork": "/records/covers/hot-chip-coming-on-strong-5027466b.jpg",
+    "releaseDate": "2005-11-29",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/5/8/0/358696c494a21f17ad82942c9ff1cd52.mp3?hdnea=exp=1783936535~acl=/api/1/1/3/5/8/0/358696c494a21f17ad82942c9ff1cd52.mp3*~data=user_id=0,application_id=42~hmac=5b2fc2cf756f2da0b01702d77630b5d800a0d0d9b6bc65c565d967c2868f052c",
-    "year": 2024,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/63f71c1ea0bf98eb958b36101630fe33/1000x1000-000000-80-0-0.jpg"
+    "year": 2005,
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/66/f3/ca/66f3ca46-aa53-8ea7-f29d-11db46054768/42569.jpg/1200x1200bb.jpg"
   },
   {
     "artist": "Idles",
@@ -1336,10 +1344,11 @@
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
-    "artwork": null,
-    "releaseDate": null,
+    "artwork": "/records/covers/jozef-van-wissem-squrl-only-lovers-left-alive-soundtrack-9f75f6c3.jpg",
+    "releaseDate": "2021-02-12",
     "previewUrl": null,
-    "year": null
+    "year": 2021,
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ea/1b/36/ea1b366f-18cb-ce92-ee24-31ad09782e03/843563133422.jpg/1200x1200bb.jpg"
   },
   {
     "artist": "Kaleo",
@@ -1746,15 +1755,16 @@
   },
   {
     "artist": "My Bloody Valentine",
-    "album": "MBV",
-    "genre": null,
+    "album": "m b v",
+    "genre": "Alternative",
     "purchased": null,
     "anecdote": null,
     "where": null,
-    "artwork": null,
-    "releaseDate": null,
+    "artwork": "/records/covers/my-bloody-valentine-m-b-v-7442f846.jpg",
+    "releaseDate": "2013-02-02",
     "previewUrl": null,
-    "year": null
+    "year": 2013,
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/7e/6b/f97e6b94-f307-ae7f-e94c-d74860a44350/887830016094.png/1200x1200bb.jpg"
   },
   {
     "artist": "Neil Young",
@@ -1901,15 +1911,16 @@
   },
   {
     "artist": "Petite Noir",
-    "album": "Mother Father",
-    "genre": null,
+    "album": "MotherFather",
+    "genre": "Alternative",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
-    "artwork": null,
-    "releaseDate": null,
+    "artwork": "/records/covers/petite-noir-motherfather-58742b0a.jpg",
+    "releaseDate": "2023-04-14",
     "previewUrl": null,
-    "year": null
+    "year": 2023,
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/f9/7c/9bf97c1e-1e0f-3d36-afee-66c90b2dc3ff/5056614704174.png/1200x1200bb.jpg"
   },
   {
     "artist": "Phoenix",
@@ -1953,14 +1964,15 @@
   {
     "artist": "Pixies",
     "album": "Come On Pilgrim … It's Surfer Rosa",
-    "genre": null,
+    "genre": "Alternative",
     "purchased": null,
     "anecdote": null,
     "where": "Stinkweeds",
-    "artwork": null,
+    "artwork": "/records/covers/pixies-come-on-pilgrim-it-s-surfer-rosa-051215c7.jpg",
     "releaseDate": null,
     "previewUrl": null,
-    "year": null
+    "year": null,
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/db2cf0ca33146ac952b59db9573883e7/1000x1000-000000-80-0-0.jpg"
   },
   {
     "artist": "PJ Harvey",
@@ -2030,7 +2042,7 @@
   {
     "artist": "Santigold",
     "album": "Santogold",
-    "genre": "electronic",
+    "genre": "Electronic",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -2082,14 +2094,15 @@
   {
     "artist": "Say Hi to Your Mom",
     "album": "The Wishes and the Glitch",
-    "genre": "Indie Pop",
+    "genre": "Alternative",
     "purchased": null,
     "anecdote": "Got as a 3 pack - discounted because lyric sheets were printed from the lead singer's home printer",
     "where": "Band Website",
-    "artwork": null,
-    "releaseDate": null,
+    "artwork": "/records/covers/say-hi-to-your-mom-the-wishes-and-the-glitch-75bbd9de.jpg",
+    "releaseDate": "2008-02-05",
     "previewUrl": null,
-    "year": null
+    "year": 2008,
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d6/f2/12/d6f21246-6d2d-9b6d-c60a-1558391d3536/artwork.jpg/1200x1200bb.jpg"
   },
   {
     "artist": "Screaming Females",
@@ -2105,16 +2118,17 @@
     "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c04780e8da162686a8375748ddbb6976/1000x1000-000000-80-0-0.jpg"
   },
   {
-    "artist": "Sigur Ros",
-    "album": "Aegatius Bizium",
-    "genre": null,
+    "artist": "Sigur Rós",
+    "album": "Ágætis byrjun",
+    "genre": "Alternative",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
-    "artwork": null,
-    "releaseDate": null,
+    "artwork": "/records/covers/sigur-ros-ag-tis-byrjun-0e8ac807.jpg",
+    "releaseDate": "1999-06-12",
     "previewUrl": null,
-    "year": null
+    "year": 1999,
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f7/34/fd/f734fd6c-aeca-8052-825c-706d1c665a8b/190296941856.jpg/1200x1200bb.jpg"
   },
   {
     "artist": "Simon & Garfunkel",
@@ -2351,13 +2365,13 @@
     "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/dd0ffcb12349bc30351037441a20bacf/1000x1000-000000-80-0-0.jpg"
   },
   {
-    "artist": "Stone Temple Piolets",
+    "artist": "Stone Temple Pilots",
     "album": "No. 4",
     "genre": "Pop",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
-    "artwork": "/records/covers/stone-temple-piolets-no-4-eb894020.jpg",
+    "artwork": "/records/covers/stone-temple-pilots-no-4-755b1b7a.jpg",
     "releaseDate": "1999-10-08",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/5/f/0/35f0d3ff1ac65e331e3e9a188837eb3d.mp3?hdnea=exp=1783936637~acl=/api/1/1/3/5/f/0/35f0d3ff1ac65e331e3e9a188837eb3d.mp3*~data=user_id=0,application_id=42~hmac=9cb52f529feca1394cf167e869e67e80c6635e2342e79c88e5a386b068558664",
     "year": 1999,
@@ -2630,10 +2644,11 @@
     "purchased": null,
     "anecdote": "Garage sale find three blocks from our house",
     "where": "Garage Sale",
-    "artwork": null,
-    "releaseDate": null,
+    "artwork": "/records/covers/the-zillertal-band-german-beer-drinking-songs-e1169b4b.jpg",
+    "releaseDate": "1996-07-05",
     "previewUrl": null,
-    "year": null
+    "year": 1996,
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fe/8f/49/fe8f49f1-afa1-f233-2ab2-0088971347c8/887845202246.png/1200x1200bb.jpg"
   },
   {
     "artist": "Thou",
@@ -2650,15 +2665,16 @@
   },
   {
     "artist": "Todd Rundgren",
-    "album": "The ever polular Tortured Artist Effect",
-    "genre": null,
+    "album": "The Ever Popular Tortured Artist Effect",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": "Christmas Present from Roye",
     "where": "Gift",
-    "artwork": null,
-    "releaseDate": null,
+    "artwork": "/records/covers/todd-rundgren-the-ever-popular-tortured-artist-effect-550b64ae.jpg",
+    "releaseDate": "1982-12-30",
     "previewUrl": null,
-    "year": null
+    "year": 1982,
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f5/2e/ae/f52eae1c-6539-a575-c705-00b62a1f9d47/603497879274.jpg/1200x1200bb.jpg"
   },
   {
     "artist": "Trampled by Turtles",
@@ -2675,15 +2691,16 @@
   },
   {
     "artist": "Trampled by Turtles",
-    "album": "Life Is Food on the Open Road",
-    "genre": "Folk",
+    "album": "Life Is Good on the Open Road",
+    "genre": "Alternative",
     "purchased": null,
     "anecdote": "Adventure Challenge for our Anniversary - pick an album based ONLY on cover art",
     "where": "Stinkweeds",
-    "artwork": null,
-    "releaseDate": null,
+    "artwork": "/records/covers/trampled-by-turtles-life-is-good-on-the-open-road-40461dab.jpg",
+    "releaseDate": "2018-05-04",
     "previewUrl": null,
-    "year": null
+    "year": 2018,
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0f/82/29/0f822930-fc5f-a81a-b3b5-411420deeb4b/192562116449.jpg/1200x1200bb.jpg"
   },
   {
     "artist": "Truth Club",
@@ -2744,10 +2761,11 @@
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
-    "artwork": null,
-    "releaseDate": null,
+    "artwork": "/records/covers/various-inside-llewyn-davis-soundtrack-74da45dc.jpg",
+    "releaseDate": "2013-11-01",
     "previewUrl": null,
-    "year": null
+    "year": 2013,
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/2b/55/5f/2b555f18-58f2-019f-744b-339241fc3b66/075597957570.jpg/1200x1200bb.jpg"
   },
   {
     "artist": "Various",
@@ -2756,15 +2774,16 @@
     "purchased": null,
     "anecdote": null,
     "where": "Stinkweeds",
-    "artwork": null,
-    "releaseDate": null,
+    "artwork": "/records/covers/various-scott-pilgrim-vs-the-world-soundtrack-1f6ad669.jpg",
+    "releaseDate": "2010-08-10",
     "previewUrl": null,
-    "year": null
+    "year": 2010,
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/f6/ec/54f6ecbc-df3f-b1d4-3282-08d5dd4454db/10ABKIM00048.rgb.jpg/1200x1200bb.jpg"
   },
   {
     "artist": "Various",
     "album": "The Life Aquatic with Steve Zissou",
-    "genre": "Films/Games",
+    "genre": "Films/games",
     "purchased": null,
     "anecdote": null,
     "where": "Stinkweeds",

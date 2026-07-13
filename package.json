@@ -12,7 +12,8 @@
     "astro": "astro",
     "enrich": "node scripts/enrich_records.mjs",
     "localize-covers": "node scripts/localize_covers.mjs",
-    "refresh-genres": "node scripts/refresh_genres.mjs"
+    "refresh-genres": "node scripts/refresh_genres.mjs",
+    "fix-artwork": "node scripts/fix_artwork.mjs"
   },
   "dependencies": {
     "astro": "^6.2.1"
