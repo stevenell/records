@@ -1,0 +1,100 @@
+{
+  "Rock": [
+    "Alternative",
+    "Indie Rock",
+    "Indie",
+    "Classic Rock",
+    "Hard Rock",
+    "Psychedelic",
+    "Garage Rock",
+    "Art Rock",
+    "Prog Rock",
+    "Post-Rock",
+    "Math Rock",
+    "Noise Rock",
+    "Grunge",
+    "Punk",
+    "Post-Punk",
+    "New Wave",
+    "Shoegaze",
+    "Noise Pop",
+    "Britpop",
+    "Power Pop",
+    "Pop Rock",
+    "Blues Rock",
+    "Folk Rock",
+    "Soft Rock",
+    "Glam Rock",
+    "Space Rock",
+    "Krautrock",
+    "Stoner Rock",
+    "Goth",
+    "Emo"
+  ],
+  "Metal": [
+    "Doom Metal",
+    "Death Metal",
+    "Black Metal",
+    "Thrash Metal",
+    "Sludge Metal"
+  ],
+  "Pop": [
+    "Indie Pop",
+    "Art Pop",
+    "Chamber Pop",
+    "Baroque Pop",
+    "Dream Pop",
+    "Synth-Pop",
+    "Electro-Pop",
+    "Singer-Songwriter"
+  ],
+  "Electronic": [
+    "Electro",
+    "Ambient",
+    "Downtempo",
+    "Trip-Hop",
+    "IDM",
+    "Techno",
+    "House",
+    "Disco",
+    "Dance",
+    "Industrial",
+    "Drum & Bass",
+    "Lo-Fi"
+  ],
+  "Folk": [
+    "Indie Folk",
+    "Americana",
+    "Bluegrass",
+    "Alt-Country",
+    "Country"
+  ],
+  "Jazz": [
+    "Acid Jazz",
+    "Blues"
+  ],
+  "Soul / R&B": [
+    "Soul",
+    "Funk",
+    "R&B",
+    "Gospel"
+  ],
+  "Hip-Hop": [],
+  "Reggae": [
+    "Dub",
+    "Ska"
+  ],
+  "World": [
+    "Latin",
+    "Afrobeat",
+    "African"
+  ],
+  "Soundtrack": [],
+  "Other": [
+    "Experimental",
+    "Polka",
+    "Classical",
+    "Spoken Word",
+    "Comedy"
+  ]
+}

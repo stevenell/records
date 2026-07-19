@@ -1,11 +1,18 @@
 ---
 import RecordsLayout from "../layouts/RecordsLayout.astro";
 import recordsData from "../data/records.json";
+import {
+  buildGenreFilterOptions,
+  genrePaths,
+  genresOf as genresOfRecord,
+  parentOf,
+} from "../lib/genreTree";
 
 export interface RecordItem {
   artist: string;
   album: string;
   genre: string | null;
+  genres?: string[] | null;
   purchased: string | null;
   anecdote: string | null;
   where: string | null;
@@ -17,13 +24,15 @@ export interface RecordItem {
 }
 
 const records = recordsData as RecordItem[];
-const genres = [
-  ...new Set(
-    records
-      .map((r) => (r.genre || "").trim())
-      .filter(Boolean)
-  ),
-].sort((a, b) => a.localeCompare(b));
+const presentGenres = [...new Set(records.flatMap((r) => genresOfRecord(r)))];
+const genreGroups = buildGenreFilterOptions(presentGenres);
+
+/** leaf → family, for client-side filtering */
+const parentByGenre: Record<string, string> = {};
+for (const g of presentGenres) {
+  const p = parentOf(g);
+  if (p) parentByGenre[g] = p;
+}
 ---
 
 <RecordsLayout>
@@ -34,11 +43,24 @@ const genres = [
     </header>
 
     <div class="records__controls" role="search">
-      <label class="control">
+      <div class="control">
+        <span class="control__label">View</span>
+        <div class="view-toggle" role="group" aria-label="View mode">
+          <button type="button" class="view-toggle__btn is-active" id="view-flip" aria-pressed="true">Flip</button>
+          <button type="button" class="view-toggle__btn" id="view-list" aria-pressed="false">List</button>
+        </div>
+      </div>
+      <label class="control control--genre">
         <span class="control__label">Genre</span>
         <select id="filter-genre" class="control__select">
           <option value="">All genres</option>
-          {genres.map((g) => <option value={g}>{g}</option>)}
+          {genreGroups.map((group) => (
+            <optgroup label={group.family}>
+              {group.options.map((opt) => (
+                <option value={opt.value}>{opt.label}</option>
+              ))}
+            </optgroup>
+          ))}
         </select>
       </label>
       <label class="control">
@@ -57,7 +79,7 @@ const genres = [
       </button>
     </div>
 
-    <div class="records__stage">
+    <div class="records__stage" id="view-stage">
       <div class="sleeve is-open" id="sleeve" style="width:min(480px, 100%); aspect-ratio:1; overflow:hidden;">
         <div class="sleeve__vinyl" id="vinyl" aria-hidden="true"></div>
         <div class="sleeve__cover" id="cover" style="position:relative; z-index:2; width:82%; aspect-ratio:1;">
@@ -83,7 +105,12 @@ const genres = [
       </aside>
     </div>
 
-    <nav class="records__nav" aria-label="Browse records">
+    <div class="records__list-wrap" id="view-list-panel" hidden>
+      <p class="list-count" id="list-count"></p>
+      <div class="records__list" id="records-list" role="list"></div>
+    </div>
+
+    <nav class="records__nav" id="flip-nav" aria-label="Browse records">
       <button type="button" class="nav-arrow" id="btn-prev" aria-label="Previous record">
         <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"></path></svg>
       </button>
@@ -94,8 +121,9 @@ const genres = [
     </nav>
   </div>
 
-  <script define:vars={{ records }}>
+  <script define:vars={{ records, parentByGenre }}>
     const allRecords = Array.isArray(records) ? records : [];
+    const parents = parentByGenre && typeof parentByGenre === "object" ? parentByGenre : {};
 
     const sleeve = document.getElementById("sleeve");
     const cover = document.getElementById("cover");
@@ -114,10 +142,19 @@ const genres = [
     const filterGenre = document.getElementById("filter-genre");
     const sortBy = document.getElementById("sort-by");
     const btnShuffle = document.getElementById("btn-shuffle");
+    const viewFlipBtn = document.getElementById("view-flip");
+    const viewListBtn = document.getElementById("view-list");
+    const viewStage = document.getElementById("view-stage");
+    const viewListPanel = document.getElementById("view-list-panel");
+    const recordsList = document.getElementById("records-list");
+    const listCount = document.getElementById("list-count");
+    const flipNav = document.getElementById("flip-nav");
+    const app = document.getElementById("records-app");
 
     let deck = [];
     let index = 0;
     let animating = false;
+    let viewMode = "flip"; // flip | list
     const audio = new Audio();
     audio.preload = "none";
     let scrubTimer = null;
@@ -146,9 +183,41 @@ const genres = [
       });
     }
 
+    function genresOf(rec) {
+      if (Array.isArray(rec?.genres) && rec.genres.length) {
+        return rec.genres.filter(Boolean);
+      }
+      return rec?.genre ? [rec.genre] : [];
+    }
+
+    function parentOf(genre) {
+      return parents[genre] || "Other";
+    }
+
+    function genrePathsOf(rec) {
+      const seen = new Set();
+      const paths = [];
+      for (const g of genresOf(rec)) {
+        if (!g || seen.has(g)) continue;
+        seen.add(g);
+        const p = parentOf(g);
+        paths.push(p && p !== g ? `${p} › ${g}` : g);
+      }
+      return paths;
+    }
+
+    function matchesGenreFilter(recGenres, filter) {
+      if (!filter) return true;
+      if (filter.startsWith("family:")) {
+        const family = filter.slice(7);
+        return recGenres.some((g) => g === family || parentOf(g) === family);
+      }
+      return recGenres.includes(filter);
+    }
+
     function buildDeck() {
       const genre = filterGenre?.value || "";
-      let list = allRecords.filter((r) => !genre || r.genre === genre);
+      let list = allRecords.filter((r) => matchesGenreFilter(genresOf(r), genre));
       const mode = sortBy?.value || "random";
       if (mode === "random") {
         list = shuffle(list);
@@ -250,7 +319,8 @@ const genres = [
       if (!infoMeta) return;
       const bits = [];
       if (rec.year) bits.push(["Year", String(rec.year)]);
-      if (rec.genre) bits.push(["Genre", rec.genre]);
+      const paths = genrePathsOf(rec);
+      if (paths.length) bits.push(["Genre", paths.join(" · ")]);
       if (rec.where) bits.push(["From", rec.where]);
       if (rec.purchased) bits.push(["Got", rec.purchased]);
       infoMeta.innerHTML = bits
@@ -329,6 +399,55 @@ const genres = [
       show(index + delta, delta > 0 ? 1 : -1);
     }
 
+    function renderList() {
+      if (!recordsList) return;
+      if (listCount) {
+        listCount.textContent = deck.length
+          ? `${deck.length} record${deck.length === 1 ? "" : "s"}`
+          : "No matches";
+      }
+      if (!deck.length) {
+        recordsList.innerHTML = `<p class="list-empty">Try another genre or sort.</p>`;
+        return;
+      }
+      recordsList.innerHTML = deck
+        .map((rec, i) => {
+          const art = rec.artwork
+            ? `<img src="${esc(rec.artwork)}" alt="" loading="lazy" referrerpolicy="no-referrer" />`
+            : `<span class="list-row__thumb-fallback" aria-hidden="true"></span>`;
+          return `<button type="button" class="list-row${i === index ? " is-active" : ""}" role="listitem" data-index="${i}">
+            <span class="list-row__thumb">${art}</span>
+            <span class="list-row__text">
+              <span class="list-row__artist">${esc(rec.artist || "—")}</span>
+              <span class="list-row__album">${esc(rec.album || "—")}</span>
+              <span class="list-row__meta">${esc([rec.year, ...genrePathsOf(rec).slice(0, 2)].filter(Boolean).join(" · "))}</span>
+            </span>
+          </button>`;
+        })
+        .join("");
+    }
+
+    function setView(mode) {
+      viewMode = mode === "list" ? "list" : "flip";
+      const isList = viewMode === "list";
+      app?.classList.toggle("is-list", isList);
+      if (viewStage) viewStage.hidden = isList;
+      if (viewListPanel) viewListPanel.hidden = !isList;
+      if (flipNav) flipNav.hidden = isList;
+      viewFlipBtn?.classList.toggle("is-active", !isList);
+      viewListBtn?.classList.toggle("is-active", isList);
+      viewFlipBtn?.setAttribute("aria-pressed", String(!isList));
+      viewListBtn?.setAttribute("aria-pressed", String(isList));
+      if (isList) {
+        stopPreview();
+        renderList();
+        const active = recordsList?.querySelector(".list-row.is-active");
+        active?.scrollIntoView({ block: "nearest" });
+      } else {
+        show(index, 0);
+      }
+    }
+
     function rebuild(keepPosition) {
       const currentKey = keepPosition && deck[index]
         ? `${deck[index].artist}|${deck[index].album}`
@@ -340,7 +459,8 @@ const genres = [
         );
         index = found >= 0 ? found : 0;
       }
-      show(index, 0);
+      if (viewMode === "list") renderList();
+      else show(index, 0);
     }
 
     function norm(s) {
@@ -475,10 +595,39 @@ const genres = [
       if (sortBy) sortBy.value = "random";
       rebuild(false);
     });
+    viewFlipBtn?.addEventListener("click", () => setView("flip"));
+    viewListBtn?.addEventListener("click", () => setView("list"));
+    recordsList?.addEventListener("click", (e) => {
+      const row = e.target?.closest?.(".list-row");
+      if (!row) return;
+      const i = parseInt(row.dataset.index || "", 10);
+      if (!Number.isFinite(i)) return;
+      index = i;
+      setView("flip");
+    });
 
     window.addEventListener("keydown", (e) => {
       const tag = (e.target && e.target.tagName) || "";
       if (tag === "SELECT" || tag === "INPUT" || tag === "TEXTAREA") return;
+      if (viewMode === "list") {
+        if (e.key === "ArrowDown") {
+          e.preventDefault();
+          if (!deck.length) return;
+          index = Math.min(deck.length - 1, index + 1);
+          renderList();
+          recordsList?.querySelector(".list-row.is-active")?.scrollIntoView({ block: "nearest" });
+        } else if (e.key === "ArrowUp") {
+          e.preventDefault();
+          if (!deck.length) return;
+          index = Math.max(0, index - 1);
+          renderList();
+          recordsList?.querySelector(".list-row.is-active")?.scrollIntoView({ block: "nearest" });
+        } else if (e.key === "Enter") {
+          e.preventDefault();
+          setView("flip");
+        }
+        return;
+      }
       if (e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
       else if (e.key === "ArrowRight") { e.preventDefault(); go(1); }
       else if (e.key === " " && !btnPreview?.disabled) {
@@ -492,7 +641,7 @@ const genres = [
       touchX = e.changedTouches[0]?.clientX ?? null;
     }, { passive: true });
     sleeve?.addEventListener("touchend", (e) => {
-      if (touchX == null) return;
+      if (viewMode !== "flip" || touchX == null) return;
       const dx = (e.changedTouches[0]?.clientX ?? touchX) - touchX;
       touchX = null;
       if (Math.abs(dx) < 40) return;

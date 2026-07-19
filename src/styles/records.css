@@ -128,9 +128,13 @@ button:disabled {
 .control__select:focus {
   border-color: rgba(212, 165, 116, 0.55);
 }
-.control__select option {
-  color: #111;
-  background: #fff;
+.control--genre {
+  min-width: min(220px, 52vw);
+}
+.control__select optgroup {
+  font-style: normal;
+  font-weight: 600;
+  color: #333;
 }
 .btn--ghost {
   min-height: 40px;
@@ -148,6 +152,129 @@ button:disabled {
   color: var(--ink);
   border-color: rgba(255,255,255,0.22);
   background: rgba(255,255,255,0.07);
+}
+
+.view-toggle {
+  display: inline-flex;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.03);
+  min-height: 40px;
+}
+.view-toggle__btn {
+  padding: 0 16px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--ink-soft);
+  border-right: 1px solid var(--line);
+}
+.view-toggle__btn:last-child { border-right: 0; }
+.view-toggle__btn:hover { color: var(--ink); background: rgba(255,255,255,0.05); }
+.view-toggle__btn.is-active {
+  color: var(--accent-hot);
+  background: rgba(212, 165, 116, 0.16);
+}
+
+.records__list-wrap {
+  max-width: 920px;
+  width: 100%;
+  margin: 0 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.list-count {
+  margin: 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  text-align: center;
+}
+.records__list {
+  overflow: auto;
+  max-height: calc(100dvh - 220px);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 4px 0;
+  -webkit-overflow-scrolling: touch;
+}
+.list-empty {
+  margin: 24px 0;
+  text-align: center;
+  color: var(--ink-soft);
+}
+.list-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+  padding: 10px 8px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  transition: background 0.15s ease;
+}
+.list-row:hover {
+  background: rgba(255,255,255,0.04);
+}
+.list-row.is-active {
+  background: rgba(212, 165, 116, 0.1);
+}
+.list-row__thumb {
+  width: 56px;
+  height: 56px;
+  border-radius: 3px;
+  overflow: hidden;
+  background: var(--bg-wash);
+  box-shadow: 0 0 0 1px rgba(255,255,255,0.06);
+}
+.list-row__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.list-row__thumb-fallback {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(145deg, #1c2233, #0d1018);
+}
+.list-row__text {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.list-row__artist {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.list-row__album {
+  color: var(--accent-hot);
+  font-size: 0.92rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.list-row__meta {
+  color: var(--ink-faint);
+  font-size: 0.78rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.records.is-list {
+  grid-template-rows: auto auto 1fr;
 }
 
 .records__stage {

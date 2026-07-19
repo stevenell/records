@@ -13,6 +13,7 @@
     "enrich": "node scripts/enrich_records.mjs",
     "localize-covers": "node scripts/localize_covers.mjs",
     "refresh-genres": "node scripts/refresh_genres.mjs",
+    "enrich-genres": "node scripts/enrich_genres.mjs",
     "fix-artwork": "node scripts/fix_artwork.mjs"
   },
   "dependencies": {

@@ -22,3 +22,4 @@ pnpm-debug.log*
 # enrichment checkpoints / backups
 src/data/*.checkpoint.json
 src/data/*-backup.json
+src/data/genres.checkpoint.json

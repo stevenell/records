@@ -10,12 +10,15 @@
     "releaseDate": "2022-05-06",
     "previewUrl": null,
     "year": 2022,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/46/4c/3f/464c3f16-b740-ef33-b936-be90e79a64dc/0801061033934.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/46/4c/3f/464c3f16-b740-ef33-b936-be90e79a64dc/0801061033934.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Alternative"
+    ]
   },
   {
     "artist": "A Place to Bury Strangers",
     "album": "Exploding Head",
-    "genre": "Rock",
+    "genre": "Shoegaze",
     "purchased": null,
     "anecdote": "Concert at Valley Bar - band come onto the floor with drums, everyone circled around - epic concert",
     "where": "Concert",
@@ -23,7 +26,14 @@
     "releaseDate": "2026-01-28",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/1/0/7b12257f1672d36c5a3cf5cbe0017367.mp3?hdnea=exp=1783936446~acl=/api/1/1/7/b/1/0/7b12257f1672d36c5a3cf5cbe0017367.mp3*~data=user_id=0,application_id=42~hmac=c12e18c7d0b87729781912890f029e2a40c8d52a22c37d3f9d9dd371c4046f94",
     "year": 2026,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/9698b2165783c6838089d23c0e6bd0b7/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/9698b2165783c6838089d23c0e6bd0b7/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Shoegaze",
+      "Experimental",
+      "Post-Punk",
+      "Punk",
+      "Rock"
+    ]
   },
   {
     "artist": "A Place to Bury Strangers",
@@ -36,12 +46,15 @@
     "releaseDate": "2024-10-04",
     "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/0c/56/c90c56fc-5ff3-14b4-119b-cec953eabb34/mzaf_5315395606665794631.plus.aac.p.m4a",
     "year": 2024,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/f2/2d/24f22dca-e0a1-ee8f-95d8-6da665446575/103446.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/f2/2d/24f22dca-e0a1-ee8f-95d8-6da665446575/103446.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Alternative"
+    ]
   },
   {
     "artist": "Air",
     "album": "Moon Safari",
-    "genre": "Electro",
+    "genre": "Downtempo",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -49,7 +62,14 @@
     "releaseDate": "1998-01-16",
     "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/65/30/ab65300f-3134-9391-4f1a-329e2bbd946b/mzaf_743568926842265821.plus.aac.p.m4a",
     "year": 1998,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d1/f9/26/d1f926e7-e996-7166-3744-0710a82177ac/017046664455.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d1/f9/26/d1f926e7-e996-7166-3744-0710a82177ac/017046664455.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Downtempo",
+      "Electronic",
+      "Ambient",
+      "Rock",
+      "Electro"
+    ]
   },
   {
     "artist": "Alt-J",
@@ -62,12 +82,19 @@
     "releaseDate": "2012-05-28",
     "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/46/c7/7446c74e-36eb-75a0-f95e-a689282a5744/mzaf_771359046077069774.plus.aac.p.m4a",
     "year": 2012,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/14/ce/32/14ce329f-ce30-569a-725b-1b2feefdcdfc/075679959959.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/14/ce/32/14ce329f-ce30-569a-725b-1b2feefdcdfc/075679959959.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Alternative",
+      "Indie Rock",
+      "Electronic",
+      "Indie Pop",
+      "Rock"
+    ]
   },
   {
     "artist": "Ani DiFranco",
     "album": "Ani Difranco",
-    "genre": "Alternative",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": "Concert at Van Buren",
     "where": "Concert",
@@ -75,7 +102,14 @@
     "releaseDate": "1990-11-01",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/1/0/971dbdd68e8d44a17aa83567085036d8.mp3?hdnea=exp=1783936450~acl=/api/1/1/9/7/1/0/971dbdd68e8d44a17aa83567085036d8.mp3*~data=user_id=0,application_id=42~hmac=5e86a70ddcb5953461aa83ca69a7b146729c79e2fec542c74d40395865ea993d",
     "year": 1990,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/f7/a0/4bf7a0ad-6bb6-b43e-286f-7d2d442c2a41/748731700126_cover.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/f7/a0/4bf7a0ad-6bb6-b43e-286f-7d2d442c2a41/748731700126_cover.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Rock",
+      "Folk Rock",
+      "Folk",
+      "Indie Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Ani DiFranco",
@@ -88,12 +122,15 @@
     "releaseDate": null,
     "previewUrl": null,
     "year": null,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/bb211683c0d4582fb363d741685d5eca/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/bb211683c0d4582fb363d741685d5eca/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative"
+    ]
   },
   {
     "artist": "Animal Collective",
     "album": "Merriweather Post Pavilion",
-    "genre": "Alternative",
+    "genre": "Experimental",
     "purchased": null,
     "anecdote": "Gift from David",
     "where": "Gift",
@@ -101,12 +138,19 @@
     "releaseDate": "2009-01-10",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/d/0/9fd18719b6b13122337d69f222d6f18a.mp3?hdnea=exp=1783936451~acl=/api/1/1/9/f/d/0/9fd18719b6b13122337d69f222d6f18a.mp3*~data=user_id=0,application_id=42~hmac=354f2c99f1a36e55c2403830f1e6a98fd2c6ee879bfa8c2046f8267c1cdfd177",
     "year": 2009,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/57660f9ee356337b3802fd2cf9276198/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/57660f9ee356337b3802fd2cf9276198/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Experimental",
+      "Electronic",
+      "Art Pop",
+      "Art Rock",
+      "Indie Rock"
+    ]
   },
   {
     "artist": "Anna Von HaussWolff",
     "album": "Dead Magic",
-    "genre": "Alternative",
+    "genre": "Experimental",
     "purchased": null,
     "anecdote": "Gift from Dan - surprise",
     "where": "Gift",
@@ -114,12 +158,19 @@
     "releaseDate": "2018-03-02",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/c/0/46c21855b7b31a60c1e0e1a8415b5e3a.mp3?hdnea=exp=1783936453~acl=/api/1/1/4/6/c/0/46c21855b7b31a60c1e0e1a8415b5e3a.mp3*~data=user_id=0,application_id=42~hmac=11d55b411a712ad24867a295cfc83cfd1d4f0b61b4327a081dd9cf347717d625",
     "year": 2018,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/53ce67b6881f291ac5c626d6842e16a4/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/53ce67b6881f291ac5c626d6842e16a4/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Experimental",
+      "Ambient",
+      "Art Rock",
+      "Doom Metal",
+      "Metal"
+    ]
   },
   {
     "artist": "Bauhaus",
     "album": "In the Flat Field",
-    "genre": "Alternative",
+    "genre": "Goth",
     "purchased": null,
     "anecdote": "Bought at Xmas in Fargo, ND record store",
     "where": null,
@@ -127,7 +178,12 @@
     "releaseDate": "1980-11-03",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/1/0/4d1142f3ad223897ede8cdd926192029.mp3?hdnea=exp=1783936454~acl=/api/1/1/4/d/1/0/4d1142f3ad223897ede8cdd926192029.mp3*~data=user_id=0,application_id=42~hmac=fdb1b1d63deffe8cb43b4651adcdc16c01ecf6eb5297c292d1b25be4c7731ebf",
     "year": 1980,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/77807d5d529506462946ce65a1fb3daf/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/77807d5d529506462946ce65a1fb3daf/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Goth",
+      "Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Beck",
@@ -140,12 +196,19 @@
     "releaseDate": "2015-05-20",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/f/0/76fd4e04cc6ea6274f340f1d41a2d6cd.mp3?hdnea=exp=1783936455~acl=/api/1/1/7/6/f/0/76fd4e04cc6ea6274f340f1d41a2d6cd.mp3*~data=user_id=0,application_id=42~hmac=54d8ce0b684c01aecf53cbb5555a73dfe804eea99c9b3dc739e3a9d899e16783",
     "year": 2015,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/476d1b879235fe0b630ec5b90400d98c/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/476d1b879235fe0b630ec5b90400d98c/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Rock",
+      "Folk Rock",
+      "Alt-Country",
+      "Chamber Pop"
+    ]
   },
   {
     "artist": "Beth Gibbons",
     "album": "Lives Outgrown",
-    "genre": "Alternative",
+    "genre": "Art Rock",
     "purchased": "2025-11-01",
     "anecdote": null,
     "where": "Amazon",
@@ -153,7 +216,12 @@
     "releaseDate": "2024-05-17",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/c/0/56cdd02f963d5aaac04b7da54068c43e.mp3?hdnea=exp=1783936456~acl=/api/1/1/5/6/c/0/56cdd02f963d5aaac04b7da54068c43e.mp3*~data=user_id=0,application_id=42~hmac=89a06da49eb6933855205886a93b1b85a1f6d2b2ac0dfcdd113f1fa2c4eecbaf",
     "year": 2024,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f7701c71298c4daebbbe3bc0365e644c/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f7701c71298c4daebbbe3bc0365e644c/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Art Rock",
+      "Singer-Songwriter",
+      "Alternative"
+    ]
   },
   {
     "artist": "Bev Rage & The Drinks",
@@ -166,12 +234,15 @@
     "releaseDate": "2022-07-28",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/9/0/719565785f0128413d1f3a90d7c473d2.mp3?hdnea=exp=1783936457~acl=/api/1/1/7/1/9/0/719565785f0128413d1f3a90d7c473d2.mp3*~data=user_id=0,application_id=42~hmac=2a2a9584f523c5fbed7f51040b8ccd1b1879fb19b8383fee315523811418c002",
     "year": 2022,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a9a8a858050f6f1bc7fb06676bb82069/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a9a8a858050f6f1bc7fb06676bb82069/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative"
+    ]
   },
   {
     "artist": "Billie Holiday",
     "album": "Lady Sings the Blues",
-    "genre": "Jazz",
+    "genre": "Blues",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -179,12 +250,16 @@
     "releaseDate": "2012-01-25",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/6/0/a265dd0fe9ef5c239a75f1a1c8398919.mp3?hdnea=exp=1783936458~acl=/api/1/1/a/2/6/0/a265dd0fe9ef5c239a75f1a1c8398919.mp3*~data=user_id=0,application_id=42~hmac=29ccfd1a7de9b4f984344e34b058ce9c0787129a91fda61718ca4b01a874d20d",
     "year": 2012,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/546d59145d77708fef9e73727f75ce18/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/546d59145d77708fef9e73727f75ce18/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Blues",
+      "Jazz"
+    ]
   },
   {
     "artist": "Billy Strings",
     "album": "Home",
-    "genre": "Rock",
+    "genre": "Bluegrass",
     "purchased": null,
     "anecdote": null,
     "where": "ZIA Records",
@@ -192,12 +267,16 @@
     "releaseDate": "2019-09-27",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/a/0/5ba357d4b6eb7891c10070bf9fe0532e.mp3?hdnea=exp=1783936461~acl=/api/1/1/5/b/a/0/5ba357d4b6eb7891c10070bf9fe0532e.mp3*~data=user_id=0,application_id=42~hmac=9d730a33ac2d8e5e9cb2d4b46ac76878fb90d6c3cca3bf53167869bf65d3a657",
     "year": 2019,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/2dc6551b9a87c07d1ae0026e0ab41419/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/2dc6551b9a87c07d1ae0026e0ab41419/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Bluegrass",
+      "Rock"
+    ]
   },
   {
     "artist": "Billy Strings",
     "album": "Turmoil & Tinfoil",
-    "genre": "Country",
+    "genre": "Bluegrass",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -205,12 +284,16 @@
     "releaseDate": "2017-09-22",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/2/0/d6279a5580db010eadc74b60e01f1b11.mp3?hdnea=exp=1783936460~acl=/api/1/1/d/6/2/0/d6279a5580db010eadc74b60e01f1b11.mp3*~data=user_id=0,application_id=42~hmac=4fe28ad6b746508a9c07c59e675f7c79b9248bd1c30fce61f0e364f7314d8a4c",
     "year": 2017,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/b29eaf5014ce834a3888c51ef7f0e80f/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/b29eaf5014ce834a3888c51ef7f0e80f/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Bluegrass",
+      "Country"
+    ]
   },
   {
     "artist": "Black Francis",
     "album": "Bluefinger",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -218,12 +301,17 @@
     "releaseDate": "2007-09-03",
     "previewUrl": null,
     "year": 2007,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/5b4964d37d3fe5b0b9fe302d456dadbe/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/5b4964d37d3fe5b0b9fe302d456dadbe/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Black Monolith",
     "album": "Passenger",
-    "genre": "Metal",
+    "genre": "Black Metal",
     "purchased": null,
     "anecdote": "Adventure Challenge for our Anniversary - pick an album based ONLY on cover art",
     "where": "Stinkweeds",
@@ -231,12 +319,17 @@
     "releaseDate": "2014-04-29",
     "previewUrl": null,
     "year": 2014,
-    "artworkRemote": "https://archive.org/download/mbid-e136e843-d1e4-448b-9dfe-fb7d85be9057/mbid-e136e843-d1e4-448b-9dfe-fb7d85be9057-8152218307_thumb1200.jpg"
+    "artworkRemote": "https://archive.org/download/mbid-e136e843-d1e4-448b-9dfe-fb7d85be9057/mbid-e136e843-d1e4-448b-9dfe-fb7d85be9057-8152218307_thumb1200.jpg",
+    "genres": [
+      "Black Metal",
+      "Metal",
+      "Punk"
+    ]
   },
   {
     "artist": "Black Rebel Motorcycle Club",
     "album": "Howl",
-    "genre": "Rock",
+    "genre": "Alternative",
     "purchased": null,
     "anecdote": null,
     "where": "Stinkweeds",
@@ -244,12 +337,19 @@
     "releaseDate": "2005-08-23",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/9/0/ed9cd501afffa4e4e83c3077ac0c878d.mp3?hdnea=exp=1783936463~acl=/api/1/1/e/d/9/0/ed9cd501afffa4e4e83c3077ac0c878d.mp3*~data=user_id=0,application_id=42~hmac=9d3838b2a3f816ef13db2b99078df2875dc4743689d3a7a3b678d8feacbd4180",
     "year": 2005,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/df1393120941198e27811cef1f5fcd5f/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/df1393120941198e27811cef1f5fcd5f/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Indie Rock",
+      "Rock",
+      "Americana",
+      "Blues Rock"
+    ]
   },
   {
     "artist": "Black Sabbath",
     "album": "Master of Reality",
-    "genre": "Pop",
+    "genre": "Metal",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -257,7 +357,14 @@
     "releaseDate": "2010-03-23",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/b/0/5bb4b2c1b4c1f78d6c850b6cc0b38b99.mp3?hdnea=exp=1783936464~acl=/api/1/1/5/b/b/0/5bb4b2c1b4c1f78d6c850b6cc0b38b99.mp3*~data=user_id=0,application_id=42~hmac=9d0eb97aca9e997e09c21834ff1c26e7d8695a6dae85f096078c7b40dbbd3858",
     "year": 2010,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/254c4fec46bb83a9ef4e3a63f4ca3af8/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/254c4fec46bb83a9ef4e3a63f4ca3af8/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Metal",
+      "Doom Metal",
+      "Hard Rock",
+      "Rock",
+      "Blues Rock"
+    ]
   },
   {
     "artist": "Blonde Redhead",
@@ -270,12 +377,15 @@
     "releaseDate": "2023-09-29",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/4/0/a2401e736a1a48e277e5588a5a922a74.mp3?hdnea=exp=1783936466~acl=/api/1/1/a/2/4/0/a2401e736a1a48e277e5588a5a922a74.mp3*~data=user_id=0,application_id=42~hmac=24d54e013cee32cdd9770cfadb1788f9dfc74d1b2c225097063dbf727a8eb1ff",
     "year": 2023,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f01170d6a6247b9d4baa8ce42436bb1a/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f01170d6a6247b9d4baa8ce42436bb1a/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative"
+    ]
   },
   {
     "artist": "Blossom Dearie",
     "album": "Blossom Dearie",
-    "genre": "Pop",
+    "genre": "Jazz",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -283,12 +393,16 @@
     "releaseDate": "1989-06-20",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/e/0/05e66a8ff280f8a8461ebf1a7d4a11ea.mp3?hdnea=exp=1783936467~acl=/api/1/1/0/5/e/0/05e66a8ff280f8a8461ebf1a7d4a11ea.mp3*~data=user_id=0,application_id=42~hmac=60f0952931dceae8569901138a7a92c37e607aefd946155892e34ac4e8f48d6a",
     "year": 1989,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/5ccd19984337889035e7a1e18de99a2c/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/5ccd19984337889035e7a1e18de99a2c/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Jazz",
+      "Pop"
+    ]
   },
   {
     "artist": "Bob Dylan",
     "album": "Blonde on Blonde",
-    "genre": "Rock",
+    "genre": "Folk Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -296,7 +410,14 @@
     "releaseDate": "1966-06-17",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/e/0/d7e08cc0584e8d60ba5ee5a8504c61e8.mp3?hdnea=exp=1783936468~acl=/api/1/1/d/7/e/0/d7e08cc0584e8d60ba5ee5a8504c61e8.mp3*~data=user_id=0,application_id=42~hmac=ec965fb59d0b3c23a94e282aa03331a3ad40b0b6eba5cf4e0df1d39d44883569",
     "year": 1966,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/0a59ebd1192454bac7b5d273f0b017c9/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/0a59ebd1192454bac7b5d273f0b017c9/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Folk Rock",
+      "Rock",
+      "Blues Rock",
+      "Folk",
+      "Singer-Songwriter"
+    ]
   },
   {
     "artist": "Brian Jonestown Massacre",
@@ -309,12 +430,18 @@
     "releaseDate": "2022-06-24",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/8/0/66813fdca37ae844139ac8c388681ad6.mp3?hdnea=exp=1783936471~acl=/api/1/1/6/6/8/0/66813fdca37ae844139ac8c388681ad6.mp3*~data=user_id=0,application_id=42~hmac=f1649baa0cdf7969fce99c38f4646e79e89d319d503b7f98d1f5b95b391fb450",
     "year": 2022,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/cb3a1c7c2db2bc2fb5e100c24672db70/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/cb3a1c7c2db2bc2fb5e100c24672db70/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Indie Rock",
+      "Lo-Fi",
+      "Rock"
+    ]
   },
   {
     "artist": "Brian Jonestown Massacre",
     "album": "Revelation",
-    "genre": "Rock",
+    "genre": "Psychedelic",
     "purchased": null,
     "anecdote": "Concert at the Van Buren",
     "where": "Concert",
@@ -322,12 +449,16 @@
     "releaseDate": "2014-05-19",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/b/0/7ab868cc2314d0f408c07a479f46e00b.mp3?hdnea=exp=1783936470~acl=/api/1/1/7/a/b/0/7ab868cc2314d0f408c07a479f46e00b.mp3*~data=user_id=0,application_id=42~hmac=f2adda6535165f2dd4071892582797efacbf1de96d50b2223403ce70c9bd52d0",
     "year": 2014,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f28b6c6cfea872519fd3c56de9bb5192/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f28b6c6cfea872519fd3c56de9bb5192/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Psychedelic",
+      "Rock"
+    ]
   },
   {
     "artist": "Brian Jonestown Massacre",
     "album": "Thank God for Mental Illness",
-    "genre": "Rock",
+    "genre": "Psychedelic",
     "purchased": null,
     "anecdote": "Concert at the Van Buren",
     "where": "Concert",
@@ -335,12 +466,18 @@
     "releaseDate": "2008-06-09",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/d/0/12d04de52be13ad9c637902088d151cc.mp3?hdnea=exp=1783936469~acl=/api/1/1/1/2/d/0/12d04de52be13ad9c637902088d151cc.mp3*~data=user_id=0,application_id=42~hmac=db7b0c215c6dfc2b26cb8cb94efbdc60c7a7b53736c7ab2590245027519323ae",
     "year": 2008,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/6888356dc97a7372ea276dd3829218c4/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/6888356dc97a7372ea276dd3829218c4/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Psychedelic",
+      "Garage Rock",
+      "Indie Rock",
+      "Rock"
+    ]
   },
   {
     "artist": "Bright Eyes",
     "album": "I'm Wide Awake, It's Morning",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -348,12 +485,19 @@
     "releaseDate": "2016-11-11",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/2/0/d02d59f74a30fd2c7f217f57f770b6df.mp3?hdnea=exp=1783936472~acl=/api/1/1/d/0/2/0/d02d59f74a30fd2c7f217f57f770b6df.mp3*~data=user_id=0,application_id=42~hmac=6af66547fe52ce3b51542b3ac77497670a05e9eab7e5e4ad86161c05283e986f",
     "year": 2016,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/51dd6bfbb537477480e482d0f265edb6/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/51dd6bfbb537477480e482d0f265edb6/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Rock",
+      "Country",
+      "Indie",
+      "Indie Folk"
+    ]
   },
   {
     "artist": "Broken Bells",
     "album": "Broken Bells",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -361,12 +505,18 @@
     "releaseDate": "2010-03-05",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/0/0/9d0f878998189510a8ff7d227edc0b59.mp3?hdnea=exp=1783936474~acl=/api/1/1/9/d/0/0/9d0f878998189510a8ff7d227edc0b59.mp3*~data=user_id=0,application_id=42~hmac=6c930bbbf65441dd881b5cc50600470e8a2f783e59be4a3efc91771ea9193be1",
     "year": 2010,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/3837a41f0914b95073e376ed5317c5ff/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/3837a41f0914b95073e376ed5317c5ff/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Indie Pop",
+      "Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Built to Spill",
     "album": "When the Wind Forgets Your Name",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -374,12 +524,17 @@
     "releaseDate": "2022-09-09",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/9/0/7398dd1bbf32f650926834baee7f4f71.mp3?hdnea=exp=1783936475~acl=/api/1/1/7/3/9/0/7398dd1bbf32f650926834baee7f4f71.mp3*~data=user_id=0,application_id=42~hmac=64167e83440ed19521e8d0cce87008c0f9e4be942778267e58746bd8ccac83b7",
     "year": 2022,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/374da615ca8d88ec9b961dd91054729f/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/374da615ca8d88ec9b961dd91054729f/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Bully",
     "album": "Lucky For You",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": "Purchased at Bully concert in Tucson, AZ at the Hotel Congress",
     "where": "Concert",
@@ -387,7 +542,11 @@
     "releaseDate": "2023-06-02",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/a/0/d4ad3721b0e32498d2e1b39895ad755f.mp3?hdnea=exp=1783936476~acl=/api/1/1/d/4/a/0/d4ad3721b0e32498d2e1b39895ad755f.mp3*~data=user_id=0,application_id=42~hmac=d9961f51a57f00cddd68f85cfb9364f119d55b7f7a902de3d9c10ca561f96fe4",
     "year": 2023,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/203c38a85d370d863de3c1419976544d/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/203c38a85d370d863de3c1419976544d/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Cage the Elephant",
@@ -400,7 +559,14 @@
     "releaseDate": "2013-10-08",
     "previewUrl": null,
     "year": 2013,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/d2/e2/02d2e290-82c9-bcf4-73fa-4cd06f65f4b9/886444143073.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/d2/e2/02d2e290-82c9-bcf4-73fa-4cd06f65f4b9/886444143073.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Alternative",
+      "Blues Rock",
+      "Garage Rock",
+      "Indie Rock",
+      "Psychedelic"
+    ]
   },
   {
     "artist": "Cage the Elephant",
@@ -413,7 +579,10 @@
     "releaseDate": "2013-10-08",
     "previewUrl": null,
     "year": 2013,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/d2/e2/02d2e290-82c9-bcf4-73fa-4cd06f65f4b9/886444143073.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/d2/e2/02d2e290-82c9-bcf4-73fa-4cd06f65f4b9/886444143073.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Alternative"
+    ]
   },
   {
     "artist": "Cage the Elephant",
@@ -426,12 +595,19 @@
     "releaseDate": "2015-12-18",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/8/0/b8874940c3d58129372d16a7cfed2489.mp3?hdnea=exp=1783936479~acl=/api/1/1/b/8/8/0/b8874940c3d58129372d16a7cfed2489.mp3*~data=user_id=0,application_id=42~hmac=ba50e23da4bdb65806bf79c7134e3f3d2780ccc0c980c40ba5f2a2b2aa5ea062",
     "year": 2015,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f6249b7c4792b5b9db63095085356ad5/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f6249b7c4792b5b9db63095085356ad5/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Indie Rock",
+      "Pop",
+      "Pop Rock",
+      "Rock"
+    ]
   },
   {
     "artist": "Cage the Elephant",
     "album": "Thank You Happy Birthday",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": "Purchased at Innings Fest for Steven's birthday at ZIA records tent with David & Randi",
     "where": "ZIA Records",
@@ -439,7 +615,14 @@
     "releaseDate": "2011-01-10",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/9/a/0/89a444729eeb8aeba2c211bb754b2091.mp3?hdnea=exp=1783936477~acl=/api/1/1/8/9/a/0/89a444729eeb8aeba2c211bb754b2091.mp3*~data=user_id=0,application_id=42~hmac=c310543194f4ead506ce263746021f2a0b56c9cc59e2ddea8537caaf18da360e",
     "year": 2011,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/7c57ed5505d84c54ebb2378213a996d4/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/7c57ed5505d84c54ebb2378213a996d4/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Alternative",
+      "Electronic",
+      "Pop",
+      "Pop Rock"
+    ]
   },
   {
     "artist": "Caleb Landry Jones",
@@ -452,7 +635,10 @@
     "releaseDate": "2022-11-04",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/c/0/b5c0d61a47b6d4ab82201171f6c1c9bb.mp3?hdnea=exp=1783936480~acl=/api/1/1/b/5/c/0/b5c0d61a47b6d4ab82201171f6c1c9bb.mp3*~data=user_id=0,application_id=42~hmac=a82e02ee867a99d9f1c040cc79a2978b93d521059cd38a38d0f7814b0ed078b7",
     "year": 2022,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/92b6c2aa3f6fe598d5a10d777190c4f3/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/92b6c2aa3f6fe598d5a10d777190c4f3/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative"
+    ]
   },
   {
     "artist": "Caleb Landry Jones",
@@ -465,12 +651,18 @@
     "releaseDate": "2020-05-01",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/e/0/08e01cbb09ba072aeb0ad20244f1fb7e.mp3?hdnea=exp=1783936481~acl=/api/1/1/0/8/e/0/08e01cbb09ba072aeb0ad20244f1fb7e.mp3*~data=user_id=0,application_id=42~hmac=44be43285c590ecf53daee681b8e55296b2e4f023c17b53ba0d316ae3c8772c3",
     "year": 2020,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/d0fe87c3c3f1efc9fad77395bd9a9452/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/d0fe87c3c3f1efc9fad77395bd9a9452/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Indie Rock",
+      "Psychedelic",
+      "Rock"
+    ]
   },
   {
     "artist": "Car Seat Headrest",
     "album": "Twin Fantasy",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": "Christmas Gift for Steven - from Tallulah",
     "where": "Gift",
@@ -478,12 +670,18 @@
     "releaseDate": "2018-02-16",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/9/0/8098cfb3fea19200067f78ad568b8b5c.mp3?hdnea=exp=1783936483~acl=/api/1/1/8/0/9/0/8098cfb3fea19200067f78ad568b8b5c.mp3*~data=user_id=0,application_id=42~hmac=8d10a1d6ed133925c6baa3f04cc9fad90e52f3b2a065634d35748c4da93f2c0a",
     "year": 2018,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/0cb3d4d249f2699baae9a66b9730060f/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/0cb3d4d249f2699baae9a66b9730060f/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Rock",
+      "Alternative",
+      "Indie"
+    ]
   },
   {
     "artist": "Clap Your Hands Say Yeah",
     "album": "Clap Your Hands Say Yeah",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": "Purchased for Steven for his Birthday",
     "where": "Band Website",
@@ -491,12 +689,19 @@
     "releaseDate": "2005-06-07",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/4/0/ea4990c7ef997ba7bbead192ee4ec8a5.mp3?hdnea=exp=1783936484~acl=/api/1/1/e/a/4/0/ea4990c7ef997ba7bbead192ee4ec8a5.mp3*~data=user_id=0,application_id=42~hmac=3935646b817b11296c1f4bb410b7c404b5869fdc2d4bb2e7151e729ea2ded90b",
     "year": 2005,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f73dcb8b8d9a95e39dae2d982c627623/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f73dcb8b8d9a95e39dae2d982c627623/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Indie",
+      "Rock",
+      "Alternative",
+      "Pop"
+    ]
   },
   {
     "artist": "Clap Your Hands Say Yeah",
     "album": "New Fragility",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": "Purchased for Steven for his Birthday",
     "where": "Band Website",
@@ -504,7 +709,14 @@
     "releaseDate": "2021-02-12",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/7/0/1e7cdc50aacdb602b5e6b0774f43aa87.mp3?hdnea=exp=1783936485~acl=/api/1/1/1/e/7/0/1e7cdc50aacdb602b5e6b0774f43aa87.mp3*~data=user_id=0,application_id=42~hmac=9d1c683bfdd0fbb96c524fb2857c098ebe343273c6243c80e65ed422a146fd39",
     "year": 2021,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/d5ad4d43349315b098292d8b59f08f90/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/d5ad4d43349315b098292d8b59f08f90/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Rock",
+      "Alternative",
+      "Folk Rock",
+      "Indie"
+    ]
   },
   {
     "artist": "Courtney Barnett",
@@ -517,12 +729,18 @@
     "releaseDate": "2014-04-15",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/e/0/6de9aafaab6bad70e36b4538516c70f8.mp3?hdnea=exp=1783936486~acl=/api/1/1/6/d/e/0/6de9aafaab6bad70e36b4538516c70f8.mp3*~data=user_id=0,application_id=42~hmac=07d5d248c5fb38d1d3c3123c948b9bd407aaeeb790c90ccd35fc70d0d27ba64a",
     "year": 2014,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/bacb098a6a2d27fc69d3b0890a06f505/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/bacb098a6a2d27fc69d3b0890a06f505/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Indie Rock",
+      "Lo-Fi",
+      "Rock"
+    ]
   },
   {
     "artist": "Cream",
     "album": "Heavy Cream",
-    "genre": "Rock",
+    "genre": "Blues Rock",
     "purchased": null,
     "anecdote": "Purchased at HooDoo Records (USED) in Yucca Valley, CA - night run in Joshua Tree Nat. Park",
     "where": "HooDoo Records",
@@ -530,12 +748,18 @@
     "releaseDate": "1972-10-09",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/b/0/b2b629cf8d2516937b1d933056a39c28.mp3?hdnea=exp=1783936487~acl=/api/1/1/b/2/b/0/b2b629cf8d2516937b1d933056a39c28.mp3*~data=user_id=0,application_id=42~hmac=6d4499dc7dfaa30bef5524708e9b0a58f9c216ff3fe96ab5291de7d59fca679b",
     "year": 1972,
-    "artworkRemote": "https://coverartarchive.org/release/260ebeb0-b772-496f-87fb-0a6e71efa4bb/front-500"
+    "artworkRemote": "https://coverartarchive.org/release/260ebeb0-b772-496f-87fb-0a6e71efa4bb/front-500",
+    "genres": [
+      "Blues Rock",
+      "Hard Rock",
+      "Psychedelic",
+      "Rock"
+    ]
   },
   {
     "artist": "Dan Auerbach",
     "album": "Keep it Hid",
-    "genre": "Rock",
+    "genre": "Blues Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -543,7 +767,14 @@
     "releaseDate": "2009-02-10",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/d/0/92df00d22d9cb31dd2d6c7d207fdf470.mp3?hdnea=exp=1783936488~acl=/api/1/1/9/2/d/0/92df00d22d9cb31dd2d6c7d207fdf470.mp3*~data=user_id=0,application_id=42~hmac=58ebc68d149a8cec5ae9cc40948a24aa32a03c97a51f0671bdb7f68a47b9b2eb",
     "year": 2009,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a06177a12165ca45ea0611a08919c0f2/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a06177a12165ca45ea0611a08919c0f2/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Blues Rock",
+      "Alternative",
+      "Blues",
+      "Garage Rock",
+      "Rock"
+    ]
   },
   {
     "artist": "Daniel Rossen",
@@ -556,12 +787,15 @@
     "releaseDate": "2022-04-08",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/1/0/421934004e4474ada2723f749024ba1f.mp3?hdnea=exp=1783936490~acl=/api/1/1/4/2/1/0/421934004e4474ada2723f749024ba1f.mp3*~data=user_id=0,application_id=42~hmac=56cf8519999bdd04234a94108b94949c6aba0d88f7bd825385914ffb65f611fd",
     "year": 2022,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/9d08ba3e436f5443244edd80cf5b6a73/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/9d08ba3e436f5443244edd80cf5b6a73/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative"
+    ]
   },
   {
     "artist": "Darkside",
     "album": "Psychic",
-    "genre": "Electro",
+    "genre": "Electronic",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -569,12 +803,19 @@
     "releaseDate": "2013-10-07",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/6/0/7a6a12d1d86391a29bae8966f3608346.mp3?hdnea=exp=1783936491~acl=/api/1/1/7/a/6/0/7a6a12d1d86391a29bae8966f3608346.mp3*~data=user_id=0,application_id=42~hmac=631cb916d84fa53ce0db04e593cd39639b98b1c71d3d63405fc19eb1d06f2f50",
     "year": 2013,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/8bfdd790114e91d51ce8bf6c58f11b79/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/8bfdd790114e91d51ce8bf6c58f11b79/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Electronic",
+      "Ambient",
+      "Art Rock",
+      "Downtempo",
+      "Rock"
+    ]
   },
   {
     "artist": "David Bowie",
     "album": "Aladdin Sane",
-    "genre": "Rock",
+    "genre": "Glam Rock",
     "purchased": null,
     "anecdote": null,
     "where": "ZIA Records",
@@ -582,12 +823,19 @@
     "releaseDate": "1973-04-19",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/7/0/257a8aaa938330e94145311d75422faa.mp3?hdnea=exp=1783936492~acl=/api/1/1/2/5/7/0/257a8aaa938330e94145311d75422faa.mp3*~data=user_id=0,application_id=42~hmac=1748cac5096d128a535f53faf2bc4fa12636a15ae1d764a1545c3ed144575175",
     "year": 1973,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c3353282382a26c00787ff239cba0eb8/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c3353282382a26c00787ff239cba0eb8/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Glam Rock",
+      "Rock",
+      "Art Rock",
+      "Hard Rock",
+      "Classic Rock"
+    ]
   },
   {
     "artist": "David Bowie",
     "album": "Blackstar",
-    "genre": "Rock",
+    "genre": "Jazz",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -595,7 +843,11 @@
     "releaseDate": "2016-01-08",
     "previewUrl": null,
     "year": 2016,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/e7f5c20601c7c30cd34968ab44e6f55c/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/e7f5c20601c7c30cd34968ab44e6f55c/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Jazz",
+      "Rock"
+    ]
   },
   {
     "artist": "David Byrne & St. Vincent",
@@ -608,12 +860,19 @@
     "releaseDate": "2012-09-10",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/b/0/a1ba8a52f2ef19e068f2dcefeaf33494.mp3?hdnea=exp=1783936494~acl=/api/1/1/a/1/b/0/a1ba8a52f2ef19e068f2dcefeaf33494.mp3*~data=user_id=0,application_id=42~hmac=5c26c7a9a389e016256f2f5420cdc350188e15169673d7a004fd9340303c8b6f",
     "year": 2012,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/4d0ca1eb3449253a3aefb7cef728efe7/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/4d0ca1eb3449253a3aefb7cef728efe7/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Art Pop",
+      "Art Rock",
+      "Chamber Pop",
+      "Indie Rock"
+    ]
   },
   {
     "artist": "Death",
     "album": "The Sound of Perseverance",
-    "genre": "Metal",
+    "genre": "Death Metal",
     "purchased": null,
     "anecdote": "Gift from Dan - surprise",
     "where": "Gift",
@@ -621,12 +880,16 @@
     "releaseDate": "1999-02-16",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/3/0/013f50ed39457b6d69f104c0af556a24.mp3?hdnea=exp=1783936495~acl=/api/1/1/0/1/3/0/013f50ed39457b6d69f104c0af556a24.mp3*~data=user_id=0,application_id=42~hmac=ef270e8d9b1ea0668a81ffe867dccf9ee72ea34c52eaddac84dde50669e8ebbb",
     "year": 1999,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/d0cb9616fb23c55b2d477a3724e12985/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/d0cb9616fb23c55b2d477a3724e12985/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Death Metal",
+      "Metal"
+    ]
   },
   {
     "artist": "Death Cab for Cutie",
     "album": "Transatlanticism",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -634,12 +897,17 @@
     "releaseDate": "2013-10-08",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/c/0/0/1c0a71619769ec877cd2b122491b4730.mp3?hdnea=exp=1783936496~acl=/api/1/1/1/c/0/0/1c0a71619769ec877cd2b122491b4730.mp3*~data=user_id=0,application_id=42~hmac=ff5b565c57367406e32269246c8e6ed5fb353303ddb3905fa4b05dabe99e699f",
     "year": 2013,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/69ba5cb426c76459063b84b17b3f327f/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/69ba5cb426c76459063b84b17b3f327f/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Alternative",
+      "Rock"
+    ]
   },
   {
     "artist": "Deerhoof",
     "album": "Friend Opportunity",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": "2026-02-01",
     "anecdote": "Bought with David & Randi when they were in town for Innings Fest concert",
     "where": "Stinkweeds",
@@ -647,7 +915,14 @@
     "releaseDate": "2007-01-23",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/2/0/0a2ce8379e857b5a8f6b1b8acd4402c3.mp3?hdnea=exp=1783936497~acl=/api/1/1/0/a/2/0/0a2ce8379e857b5a8f6b1b8acd4402c3.mp3*~data=user_id=0,application_id=42~hmac=c9ce32d97fb32d85bc7c2b4d5321c4fc0d508170b9e2cf10bdfae3bced9411af",
     "year": 2007,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/017d0c0560123db71772264533d69366/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/017d0c0560123db71772264533d69366/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Experimental",
+      "Noise Pop",
+      "Noise Rock",
+      "Pop"
+    ]
   },
   {
     "artist": "Desaparecidos",
@@ -660,12 +935,15 @@
     "releaseDate": "2007-07-10",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/2/0/072ab7dfa98e4f786e6a051d7e06391d.mp3?hdnea=exp=1783936498~acl=/api/1/1/0/7/2/0/072ab7dfa98e4f786e6a051d7e06391d.mp3*~data=user_id=0,application_id=42~hmac=2341428d2fe7b04c64a6a3b1e78ca1ac8037ce687cd53efa1f5e016771ffd528",
     "year": 2007,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/ed46256a2e174122ef2996146c1309b6/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/ed46256a2e174122ef2996146c1309b6/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative"
+    ]
   },
   {
     "artist": "Destroyer",
     "album": "Dan's Boogie",
-    "genre": "Alternative",
+    "genre": "Art Pop",
     "purchased": null,
     "anecdote": "Concert at Rebel Lounge",
     "where": "Concert",
@@ -673,7 +951,12 @@
     "releaseDate": "2025-03-28",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/b/f/0/bbfc8ff79b52f15509d41037ffd8fe46.mp3?hdnea=exp=1783936500~acl=/api/1/1/b/b/f/0/bbfc8ff79b52f15509d41037ffd8fe46.mp3*~data=user_id=0,application_id=42~hmac=38977121898b6458cabdc739335d095028092baa0a9f5d8687324053f2bef473",
     "year": 2025,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/603681b61200f7e4d190e23ab8e00745/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/603681b61200f7e4d190e23ab8e00745/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Art Pop",
+      "Art Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Destroyer",
@@ -686,12 +969,16 @@
     "releaseDate": "2022-03-25",
     "previewUrl": null,
     "year": 2022,
-    "artworkRemote": "https://archive.org/download/mbid-090a0275-77d8-4d40-9483-beb68a8cec73/mbid-090a0275-77d8-4d40-9483-beb68a8cec73-31898574030_thumb1200.jpg"
+    "artworkRemote": "https://archive.org/download/mbid-090a0275-77d8-4d40-9483-beb68a8cec73/mbid-090a0275-77d8-4d40-9483-beb68a8cec73-31898574030_thumb1200.jpg",
+    "genres": [
+      "Indie Rock",
+      "Rock"
+    ]
   },
   {
     "artist": "Destroyer",
     "album": "Trouble in Dreams",
-    "genre": "Alternative",
+    "genre": "Chamber Pop",
     "purchased": null,
     "anecdote": "Concert at Rebel Lounge",
     "where": "Concert",
@@ -699,12 +986,18 @@
     "releaseDate": "2008-03-16",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/b/8/0/1b8c1e4ab2f105130985fff5ccb010f7.mp3?hdnea=exp=1783936499~acl=/api/1/1/1/b/8/0/1b8c1e4ab2f105130985fff5ccb010f7.mp3*~data=user_id=0,application_id=42~hmac=2ec917b0ec84486d8070ae91ef2cad2a0aa5540f7fafdb7afc5d022f49ffa2d6",
     "year": 2008,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/9a9952bc66e7e4138b4741a035bb6cc9/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/9a9952bc66e7e4138b4741a035bb6cc9/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Chamber Pop",
+      "Indie Rock",
+      "Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Devendra Banhart",
     "album": "Ma",
-    "genre": "Alternative",
+    "genre": "Folk",
     "purchased": null,
     "anecdote": null,
     "where": "Stinkweeds",
@@ -712,12 +1005,16 @@
     "releaseDate": "2019-09-13",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/6/3/0/c6304ef1caf3d19b4a8b1f8c04461ae9.mp3?hdnea=exp=1783936502~acl=/api/1/1/c/6/3/0/c6304ef1caf3d19b4a8b1f8c04461ae9.mp3*~data=user_id=0,application_id=42~hmac=d9088f48b51bc64042d3abe1f7aa1130e60309d49ecea04391728a5721daad47",
     "year": 2019,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/9bddc16d111c90dd183cfcb90e9e3e12/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/9bddc16d111c90dd183cfcb90e9e3e12/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Folk",
+      "Alternative"
+    ]
   },
   {
     "artist": "Dirty Projectors",
     "album": "Bitte Orca",
-    "genre": "Alternative",
+    "genre": "Indie",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -725,7 +1022,14 @@
     "releaseDate": "2009-06-03",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/0/0/2f0cc6ecdd558f0362ab18358eaabe5c.mp3?hdnea=exp=1783936503~acl=/api/1/1/2/f/0/0/2f0cc6ecdd558f0362ab18358eaabe5c.mp3*~data=user_id=0,application_id=42~hmac=d2a9b7f0a60dd459f33580cd8e040a779484e07e9a5747d762c0df7f7d206631",
     "year": 2009,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/25e3a9e6953aef4ac00d655d04d2cbf6/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/25e3a9e6953aef4ac00d655d04d2cbf6/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie",
+      "Alternative",
+      "Electronic",
+      "Indie Rock",
+      "Pop"
+    ]
   },
   {
     "artist": "Dolly Parton",
@@ -738,12 +1042,15 @@
     "releaseDate": "1971-10-04",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/b/b/0/9bb6718b20c57c7c50ceff9dd7aba788.mp3?hdnea=exp=1783936504~acl=/api/1/1/9/b/b/0/9bb6718b20c57c7c50ceff9dd7aba788.mp3*~data=user_id=0,application_id=42~hmac=7adaf66f58f3beaecac8cc8773387a9e63bdf526571ae0391d7c768312d6af2c",
     "year": 1971,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/587d8fe88e6412339c85c9be64684a5a/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/587d8fe88e6412339c85c9be64684a5a/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Country"
+    ]
   },
   {
     "artist": "Drive By Truckers",
     "album": "Brighter Than Creation's Dark",
-    "genre": "Rock",
+    "genre": "Hard Rock",
     "purchased": null,
     "anecdote": "Concert at the Van Buren with Lauren",
     "where": "Concert",
@@ -751,12 +1058,17 @@
     "releaseDate": "2008-12-15",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/b/0/0/0b03c6562fb64a662c882b7430f060da.mp3?hdnea=exp=1783936505~acl=/api/1/1/0/b/0/0/0b03c6562fb64a662c882b7430f060da.mp3*~data=user_id=0,application_id=42~hmac=3b8635aa81d0964112e28db8c8e5b7094e32191b61aee10bbe662d6899d2e5ec",
     "year": 2008,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/77e279aa7fdad8baaa21212cb21498de/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/77e279aa7fdad8baaa21212cb21498de/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Hard Rock",
+      "Pop Rock",
+      "Rock"
+    ]
   },
   {
     "artist": "Drugdealer",
     "album": "The End of Comedy",
-    "genre": "Alternative",
+    "genre": "Pop",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -764,12 +1076,18 @@
     "releaseDate": "2016-09-09",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/b/0/36b5b5366586a559146ef261d35e3c45.mp3?hdnea=exp=1783936506~acl=/api/1/1/3/6/b/0/36b5b5366586a559146ef261d35e3c45.mp3*~data=user_id=0,application_id=42~hmac=3081458bc75efcda25bdd034e12860b2a61ae0195565868571b90902e36994a5",
     "year": 2016,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/318ee09d8e8b63f4cacd5e571585f372/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/318ee09d8e8b63f4cacd5e571585f372/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Pop",
+      "Psychedelic",
+      "Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Durand Jones",
     "album": "Wait Til I Get Over",
-    "genre": "R&B",
+    "genre": "Funk",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -777,12 +1095,17 @@
     "releaseDate": "2023-05-05",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/a/0/d9a399aa378700d12fb301cd7f2ec737.mp3?hdnea=exp=1783936507~acl=/api/1/1/d/9/a/0/d9a399aa378700d12fb301cd7f2ec737.mp3*~data=user_id=0,application_id=42~hmac=179803fd8e7df8b745a1dca36cd705877ee4a5fab9c912317ada8cfaa6f27e28",
     "year": 2023,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/95e409f898de3d7c48e750a2936ec8b9/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/95e409f898de3d7c48e750a2936ec8b9/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Funk",
+      "Soul",
+      "R&B"
+    ]
   },
   {
     "artist": "Eels",
     "album": "Souljacker",
-    "genre": "Rock",
+    "genre": "Alternative",
     "purchased": null,
     "anecdote": null,
     "where": "Band Website",
@@ -790,7 +1113,11 @@
     "releaseDate": "2002-01-01",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/c/7/0/5c703f2374743d9745cfeec048e3759b.mp3?hdnea=exp=1783936508~acl=/api/1/1/5/c/7/0/5c703f2374743d9745cfeec048e3759b.mp3*~data=user_id=0,application_id=42~hmac=ca5b7794066d26f51c874e488dce9500f8f137a6497f16ece1ed9df2f498bcbc",
     "year": 2002,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/b175170829c0398ab4a7ba8f8fb3b2f6/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/b175170829c0398ab4a7ba8f8fb3b2f6/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Rock"
+    ]
   },
   {
     "artist": "Elbow",
@@ -803,12 +1130,19 @@
     "releaseDate": "2018-03-30",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/0/0/970f8800b6653a279d545f0dafcd9fd7.mp3?hdnea=exp=1783936510~acl=/api/1/1/9/7/0/0/970f8800b6653a279d545f0dafcd9fd7.mp3*~data=user_id=0,application_id=42~hmac=351f2c1b2a9bb541cc7d9fb8cd531131b7c45805bd8f776db405f478e3186a51",
     "year": 2018,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/099ecb4b21c8832530ddc04e781d16e4/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/099ecb4b21c8832530ddc04e781d16e4/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Rock",
+      "Art Rock",
+      "Dream Pop",
+      "Indie Rock"
+    ]
   },
   {
     "artist": "Elbow",
     "album": "The Seldom Seen Kid",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": "Steven picked out",
     "where": null,
@@ -816,12 +1150,19 @@
     "releaseDate": "2008-03-17",
     "previewUrl": null,
     "year": 2008,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/a0/a9/20a0a9a1-270f-785c-e11c-efc8be4826e8/08UMGIM02730.rgb.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/a0/a9/20a0a9a1-270f-785c-e11c-efc8be4826e8/08UMGIM02730.rgb.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Indie Rock",
+      "Rock",
+      "Alternative",
+      "Dream Pop",
+      "Indie"
+    ]
   },
   {
     "artist": "Elliott Smith",
     "album": "An Introduction to… Elliott Smith",
-    "genre": "Alternative",
+    "genre": "Blues",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -829,7 +1170,14 @@
     "releaseDate": "2010-11-02",
     "previewUrl": null,
     "year": 2010,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music/12/d6/67/mzi.upwuvapo.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music/12/d6/67/mzi.upwuvapo.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Blues",
+      "Indie Pop",
+      "Indie Rock",
+      "Lo-Fi",
+      "Pop"
+    ]
   },
   {
     "artist": "Elvis Presley",
@@ -842,12 +1190,16 @@
     "releaseDate": "1963-08-11",
     "previewUrl": null,
     "year": 1963,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c8/94/6d/c8946d44-19ef-d662-9a76-2373c03d19ba/886445009880.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c8/94/6d/c8946d44-19ef-d662-9a76-2373c03d19ba/886445009880.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Rock",
+      "Pop"
+    ]
   },
   {
     "artist": "Erykah Badu",
     "album": "Mama's Gun",
-    "genre": "R&B",
+    "genre": "Jazz",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -855,12 +1207,18 @@
     "releaseDate": "2000-01-01",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/1/0/391252852fb09ccc6d6432f134f3cd8a.mp3?hdnea=exp=1783936513~acl=/api/1/1/3/9/1/0/391252852fb09ccc6d6432f134f3cd8a.mp3*~data=user_id=0,application_id=42~hmac=fad5d5491be961674786e120c42bd019f6a07c290c62c0414ba8edeebb09c55c",
     "year": 2000,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/362b626099fff89887b04c8ab35feba7/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/362b626099fff89887b04c8ab35feba7/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Jazz",
+      "Downtempo",
+      "Hip-Hop",
+      "R&B"
+    ]
   },
   {
     "artist": "Father John Misty",
     "album": "Mahashmashana",
-    "genre": "Folk",
+    "genre": "Folk Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -868,12 +1226,19 @@
     "releaseDate": "2024-11-22",
     "previewUrl": null,
     "year": 2024,
-    "artworkRemote": "https://archive.org/download/mbid-52cc56c0-1d35-41c8-bc9e-130efa002a05/mbid-52cc56c0-1d35-41c8-bc9e-130efa002a05-40500596407_thumb1200.jpg"
+    "artworkRemote": "https://archive.org/download/mbid-52cc56c0-1d35-41c8-bc9e-130efa002a05/mbid-52cc56c0-1d35-41c8-bc9e-130efa002a05-40500596407_thumb1200.jpg",
+    "genres": [
+      "Folk Rock",
+      "Folk",
+      "Alternative",
+      "Indie Rock",
+      "Rock"
+    ]
   },
   {
     "artist": "Fiona Apple",
     "album": "Extraordinary Machine",
-    "genre": "Pop",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -881,7 +1246,14 @@
     "releaseDate": "2018-02-08",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/4/9/0/549ba9b47b54830eb4c824a3bfd9263a.mp3?hdnea=exp=1783936517~acl=/api/1/1/5/4/9/0/549ba9b47b54830eb4c824a3bfd9263a.mp3*~data=user_id=0,application_id=42~hmac=c1c48de181b40e658c6f92947abd096aa6d1da8a297ec709d8b13c2d312d7991",
     "year": 2018,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f4e3cce9627fdcddca82f7ece5190020/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f4e3cce9627fdcddca82f7ece5190020/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock",
+      "Indie Rock",
+      "Pop Rock",
+      "Alternative",
+      "Baroque Pop"
+    ]
   },
   {
     "artist": "Fiona Apple",
@@ -894,7 +1266,14 @@
     "releaseDate": "2020-04-17",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/c/0/7bc1c564c9f1051038dc9770ff7f8e5c.mp3?hdnea=exp=1783936518~acl=/api/1/1/7/b/c/0/7bc1c564c9f1051038dc9770ff7f8e5c.mp3*~data=user_id=0,application_id=42~hmac=aa3deab8449ffff01ceed3ec46b629f39c60aff639f65589a78cb44cf07cf5d6",
     "year": 2020,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f0ccd157f390a6aadc0f61e245138f1c/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f0ccd157f390a6aadc0f61e245138f1c/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Art Pop",
+      "Art Rock",
+      "Rock",
+      "Experimental"
+    ]
   },
   {
     "artist": "Fiona Apple",
@@ -907,12 +1286,19 @@
     "releaseDate": "2012-06-15",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/8/0/1f8d17c675568059ec82ebce2800d48c.mp3?hdnea=exp=1783936514~acl=/api/1/1/1/f/8/0/1f8d17c675568059ec82ebce2800d48c.mp3*~data=user_id=0,application_id=42~hmac=48d95e3913b1e0d55895390a0084eb5a0f0f0f1077a32c046e91d0579fd79ac9",
     "year": 2012,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/6415422a7b5029e3444c44579c7bec88/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/6415422a7b5029e3444c44579c7bec88/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Art Pop",
+      "Baroque Pop",
+      "Indie Pop",
+      "Jazz"
+    ]
   },
   {
     "artist": "Fiona Apple",
     "album": "When the Pawn",
-    "genre": "Alternative",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -920,12 +1306,18 @@
     "releaseDate": "1999-11-05",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/a/0/eaa89614cf1d108e1c2eaa5a93cd28bd.mp3?hdnea=exp=1783936516~acl=/api/1/1/e/a/a/0/eaa89614cf1d108e1c2eaa5a93cd28bd.mp3*~data=user_id=0,application_id=42~hmac=1b245c3497b6167a9bec1cd224fcc41d41391d27a6d2696e91d50dd4219556fe",
     "year": 1999,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/7ef790b6de72f38e487c73d956894418/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/7ef790b6de72f38e487c73d956894418/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock",
+      "Pop Rock",
+      "Soft Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Fleetwood Mac",
     "album": "Fleetwood Mac",
-    "genre": "Pop",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -933,12 +1325,19 @@
     "releaseDate": "1977-09-01",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/3/0/723b6666a93925765c53c4125e468775.mp3?hdnea=exp=1783936519~acl=/api/1/1/7/2/3/0/723b6666a93925765c53c4125e468775.mp3*~data=user_id=0,application_id=42~hmac=faa9fa6f3596c3761ee8d9e612905fd046c463d280ce59ed9a8c3633cee6463f",
     "year": 1977,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/35b5526dd0df498eb85355c7427a5a3b/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/35b5526dd0df498eb85355c7427a5a3b/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock",
+      "Pop Rock",
+      "Soft Rock",
+      "Folk Rock",
+      "Pop"
+    ]
   },
   {
     "artist": "Flower Travellin' Band",
     "album": "Anywhere",
-    "genre": "Rock",
+    "genre": "Metal",
     "purchased": null,
     "anecdote": "Weekend Away - stopped at Queen B Vinyl Café in Jerome",
     "where": "Queen B Vinyl Café",
@@ -946,12 +1345,19 @@
     "releaseDate": "2006",
     "previewUrl": null,
     "year": 2006,
-    "artworkRemote": "https://coverartarchive.org/release/a07f3519-70e2-4206-9f4e-b2d3d1a72724/front-500"
+    "artworkRemote": "https://coverartarchive.org/release/a07f3519-70e2-4206-9f4e-b2d3d1a72724/front-500",
+    "genres": [
+      "Metal",
+      "Rock",
+      "Blues Rock",
+      "Classic Rock",
+      "Hard Rock"
+    ]
   },
   {
     "artist": "Franz Ferdinand",
     "album": "Franz Ferdinand",
-    "genre": "Pop",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -959,7 +1365,14 @@
     "releaseDate": "2004-02-16",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/2/0/6e231ef56eca7fb567199f17beed0fc7.mp3?hdnea=exp=1783936521~acl=/api/1/1/6/e/2/0/6e231ef56eca7fb567199f17beed0fc7.mp3*~data=user_id=0,application_id=42~hmac=121a56787246676196b1b829f9952a5a72160622261ec9c4523fecb61677f93e",
     "year": 2004,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f274cdbda80d97a785e001848378dd29/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f274cdbda80d97a785e001848378dd29/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "New Wave",
+      "Art Rock",
+      "Rock",
+      "Indie"
+    ]
   },
   {
     "artist": "Glass Animals",
@@ -972,12 +1385,19 @@
     "releaseDate": "2016-08-26",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/9/0/b89cc43a9dded4e93397275f8ec2d1b5.mp3?hdnea=exp=1783936522~acl=/api/1/1/b/8/9/0/b89cc43a9dded4e93397275f8ec2d1b5.mp3*~data=user_id=0,application_id=42~hmac=b2653ed527e7c5d67b3dbafa8eb5d2143c968bbd5511da061013857dd2d7194a",
     "year": 2016,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/dbf4b069d3f3789a28dc687186856fa2/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/dbf4b069d3f3789a28dc687186856fa2/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Indie Rock",
+      "Psychedelic",
+      "Electronic",
+      "Pop"
+    ]
   },
   {
     "artist": "Glass Animals",
     "album": "ZABA",
-    "genre": "Alternative",
+    "genre": "Electronic",
     "purchased": null,
     "anecdote": null,
     "where": "Band Website",
@@ -985,12 +1405,19 @@
     "releaseDate": "2014-06-03",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/d/0/09d0a47cc10919ea1e142e85d9474821.mp3?hdnea=exp=1783936523~acl=/api/1/1/0/9/d/0/09d0a47cc10919ea1e142e85d9474821.mp3*~data=user_id=0,application_id=42~hmac=968247b46e05bf478e7072f35d599aaf0b01d608f4e91366338322967159297b",
     "year": 2014,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/08ef06855e180d24ececb12f2d4a9ef7/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/08ef06855e180d24ececb12f2d4a9ef7/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Electronic",
+      "Indie Rock",
+      "Alternative",
+      "Pop",
+      "Rock"
+    ]
   },
   {
     "artist": "Goldfrapp",
     "album": "Felt Mountain",
-    "genre": "Alternative",
+    "genre": "Electronic",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -998,12 +1425,19 @@
     "releaseDate": "2013-08-01",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/c/d/0/ccd76a71e6f1166be8e266b11117e4b2.mp3?hdnea=exp=1783936524~acl=/api/1/1/c/c/d/0/ccd76a71e6f1166be8e266b11117e4b2.mp3*~data=user_id=0,application_id=42~hmac=29357020e087dd1b6958e57b0bc581aba738e315496391827d96d518742a89e4",
     "year": 2013,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/122007edd5200fc017413ea214a6fc44/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/122007edd5200fc017413ea214a6fc44/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Electronic",
+      "Trip-Hop",
+      "Downtempo",
+      "Baroque Pop",
+      "Art Pop"
+    ]
   },
   {
     "artist": "Gorillaz",
     "album": "Demon Days",
-    "genre": "Rap/hip Hop",
+    "genre": "Downtempo",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1011,12 +1445,19 @@
     "releaseDate": "2005-05-23",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/a/0/81ac5398b560a828ba4e19fc942ba0b5.mp3?hdnea=exp=1783936525~acl=/api/1/1/8/1/a/0/81ac5398b560a828ba4e19fc942ba0b5.mp3*~data=user_id=0,application_id=42~hmac=e8f09a2d2f1c759e741275665ae5e71f665af8c93b6b6cf55ed7aabf0ea249e5",
     "year": 2005,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/3dc29a565149240729afc08e1f251b46/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/3dc29a565149240729afc08e1f251b46/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Downtempo",
+      "Electronic",
+      "Hip-Hop",
+      "Lo-Fi",
+      "Rock"
+    ]
   },
   {
     "artist": "Grizzly Bear",
     "album": "Veckatimest",
-    "genre": "Alternative",
+    "genre": "Folk Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1024,12 +1465,19 @@
     "releaseDate": "2009-05-24",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/5/0/f554d595d1d46c7347c6bf5543b17d87.mp3?hdnea=exp=1783936527~acl=/api/1/1/f/5/5/0/f554d595d1d46c7347c6bf5543b17d87.mp3*~data=user_id=0,application_id=42~hmac=d770c7480edeec0ac43729981677638cf4157d78f40d99b5ab1519d8284861c0",
     "year": 2009,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/4e10fe980d508df16db3a075b3858f2a/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/4e10fe980d508df16db3a075b3858f2a/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Folk Rock",
+      "Indie Rock",
+      "Experimental",
+      "Indie Folk",
+      "Chamber Pop"
+    ]
   },
   {
     "artist": "GroupLove",
     "album": "Never Trust a Happy Song",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": "Gift from Mat & Ang - they had two copies and gave us the double",
     "where": "Gift",
@@ -1037,7 +1485,14 @@
     "releaseDate": "2011-09-13",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/c/0/25c00c710b591d61e1bcc95c12bae130.mp3?hdnea=exp=1783936528~acl=/api/1/1/2/5/c/0/25c00c710b591d61e1bcc95c12bae130.mp3*~data=user_id=0,application_id=42~hmac=58fa26b039d592d4920764398966c8d6db0ff983709fce4c909fd977cd950a57",
     "year": 2011,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/294bec63844291f48ba61f28ad1ca673/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/294bec63844291f48ba61f28ad1ca673/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Indie Pop",
+      "Pop",
+      "Alternative",
+      "Rock"
+    ]
   },
   {
     "artist": "GroupLove",
@@ -1050,12 +1505,17 @@
     "releaseDate": "2021-03-12",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/9/0/c99fe3829f0d6e8b1458721e2b8247d8.mp3?hdnea=exp=1783936529~acl=/api/1/1/c/9/9/0/c99fe3829f0d6e8b1458721e2b8247d8.mp3*~data=user_id=0,application_id=42~hmac=e535ce2f7a2cb353041cf8055ce684158ac710f0d4719af58fdaf0eec2e4c831",
     "year": 2021,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/deddfeeef98eedab9266a003ab67cb68/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/deddfeeef98eedab9266a003ab67cb68/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Pop",
+      "Rock"
+    ]
   },
   {
     "artist": "Harry Nilsson",
     "album": "Pussy Cats",
-    "genre": "Rock",
+    "genre": "Blues Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1063,12 +1523,16 @@
     "releaseDate": "1974-01-01",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/e/0/d6e4ddd9a60736e54dbd377a9415af41.mp3?hdnea=exp=1783936530~acl=/api/1/1/d/6/e/0/d6e4ddd9a60736e54dbd377a9415af41.mp3*~data=user_id=0,application_id=42~hmac=2a8afe520298e0723a513ae39334dc156c91bfb83e5c99c02c8bccd511305b6b",
     "year": 1974,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/cfd74e27cee1e3653bb587e327ce9bf4/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/cfd74e27cee1e3653bb587e327ce9bf4/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Blues Rock",
+      "Rock"
+    ]
   },
   {
     "artist": "Heart",
     "album": "Little Queen",
-    "genre": "Rock",
+    "genre": "Hard Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1076,12 +1540,19 @@
     "releaseDate": "1985-08-04",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/2/0/302adec90d73345a714c6f1e20dc4276.mp3?hdnea=exp=1783936531~acl=/api/1/1/3/0/2/0/302adec90d73345a714c6f1e20dc4276.mp3*~data=user_id=0,application_id=42~hmac=d77a501dccf7b5b618f8eaf289e5865e5dd6215c260ca282308f0d0cfc532a62",
     "year": 1985,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/7847bea7221d7572dab879611f710ecd/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/7847bea7221d7572dab879611f710ecd/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Hard Rock",
+      "Rock",
+      "Folk Rock",
+      "Classic Rock",
+      "Pop"
+    ]
   },
   {
     "artist": "Hermanos Gutierrez",
     "album": "El Bueno Y El Malo",
-    "genre": null,
+    "genre": "Latin",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1089,12 +1560,16 @@
     "releaseDate": "2022-10-28",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/c/0/7fcd832903f5a4977b20df662c2c5dea.mp3?hdnea=exp=1783936532~acl=/api/1/1/7/f/c/0/7fcd832903f5a4977b20df662c2c5dea.mp3*~data=user_id=0,application_id=42~hmac=51f6d31573076c685774ddd4619bec77108c109aa7c07a3ecd87b81871cf8ec8",
     "year": 2022,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/cd69cc72e9faf2724cd2c276a198c683/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/cd69cc72e9faf2724cd2c276a198c683/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Latin",
+      "World"
+    ]
   },
   {
     "artist": "Hermanos Gutierrez",
     "album": "Sonidos Cosmico",
-    "genre": null,
+    "genre": "Latin",
     "purchased": null,
     "anecdote": "Concert at the Van Buren",
     "where": "Concert",
@@ -1102,12 +1577,16 @@
     "releaseDate": "2024-06-14",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/f/0/48fffbaec91f2e9ff9f4d2c5340ea855.mp3?hdnea=exp=1783936533~acl=/api/1/1/4/8/f/0/48fffbaec91f2e9ff9f4d2c5340ea855.mp3*~data=user_id=0,application_id=42~hmac=aa11fc38757b310b6d7503d11b028fcfe3877e22e60b50fe13034deb4c4bd355",
     "year": 2024,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/79ff3781e7593f86286bf7a5b6d708b1/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/79ff3781e7593f86286bf7a5b6d708b1/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Latin",
+      "World"
+    ]
   },
   {
     "artist": "Hot Chip",
     "album": "Coming on Strong",
-    "genre": "Alternative",
+    "genre": "Electro-Pop",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -1115,12 +1594,19 @@
     "releaseDate": "2005-11-29",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/5/8/0/358696c494a21f17ad82942c9ff1cd52.mp3?hdnea=exp=1783936535~acl=/api/1/1/3/5/8/0/358696c494a21f17ad82942c9ff1cd52.mp3*~data=user_id=0,application_id=42~hmac=5b2fc2cf756f2da0b01702d77630b5d800a0d0d9b6bc65c565d967c2868f052c",
     "year": 2005,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/66/f3/ca/66f3ca46-aa53-8ea7-f29d-11db46054768/42569.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/66/f3/ca/66f3ca46-aa53-8ea7-f29d-11db46054768/42569.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Electro-Pop",
+      "Downtempo",
+      "Lo-Fi",
+      "Electronic",
+      "Rock"
+    ]
   },
   {
     "artist": "Idles",
     "album": "Crawler",
-    "genre": "Alternative",
+    "genre": "Post-Punk",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1128,12 +1614,18 @@
     "releaseDate": "2021-11-12",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/1/0/3a17c198597bb3897d048cbef7ef7d23.mp3?hdnea=exp=1783936538~acl=/api/1/1/3/a/1/0/3a17c198597bb3897d048cbef7ef7d23.mp3*~data=user_id=0,application_id=42~hmac=4227f252b7797e89d129285b6af40b50550f369da2d5cebb7b5510a6117ac133",
     "year": 2021,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/eee65a1b24d40cd47ffd1b359b6f7911/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/eee65a1b24d40cd47ffd1b359b6f7911/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Post-Punk",
+      "Art Rock",
+      "Noise Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Idles",
     "album": "Joy",
-    "genre": "Alternative",
+    "genre": "Post-Punk",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -1141,12 +1633,18 @@
     "releaseDate": "2018-08-31",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/7/0/347b30bea2a8ebc468924a2a99459875.mp3?hdnea=exp=1783936536~acl=/api/1/1/3/4/7/0/347b30bea2a8ebc468924a2a99459875.mp3*~data=user_id=0,application_id=42~hmac=7b9b3ef37e2f0dbdad60674f52a649d17e758735f005e8ea68803a746ed27aa0",
     "year": 2018,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/d9259ad6328e75692378f4f7898ca547/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/d9259ad6328e75692378f4f7898ca547/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Post-Punk",
+      "Punk",
+      "Noise Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Idles",
     "album": "Tangk",
-    "genre": "Alternative",
+    "genre": "Post-Punk",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -1154,12 +1652,19 @@
     "releaseDate": "2024-02-16",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/7/0/2f78af03367d4fab05630080aee541c0.mp3?hdnea=exp=1783936537~acl=/api/1/1/2/f/7/0/2f78af03367d4fab05630080aee541c0.mp3*~data=user_id=0,application_id=42~hmac=03b05d76589c4e90823a638f5ee741fdaa7d7e8627140451fcff62e08a9dfacf",
     "year": 2024,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c440fdd8c9ad519574c6f6a1c2935366/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c440fdd8c9ad519574c6f6a1c2935366/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Post-Punk",
+      "Art Rock",
+      "Alternative",
+      "Punk",
+      "Rock"
+    ]
   },
   {
     "artist": "Indigo De Souza",
     "album": "All of this will end",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1167,12 +1672,17 @@
     "releaseDate": "2023-04-28",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/1/0/551f7e470d49bc5c49ea1fe3856e0b34.mp3?hdnea=exp=1783936539~acl=/api/1/1/5/5/1/0/551f7e470d49bc5c49ea1fe3856e0b34.mp3*~data=user_id=0,application_id=42~hmac=f92f32ae0ba6de8ee062e3efdc6e00d44eb6627b98dde17e0e6ca9f0fe8de182",
     "year": 2023,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/caca790df58d1c9ece58db699e2c6b25/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/caca790df58d1c9ece58db699e2c6b25/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Interpol",
     "album": "Turn on the Bright Lights",
-    "genre": "Alternative",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1180,7 +1690,13 @@
     "releaseDate": "2012-01-01",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/1/0/dc197a132b712f604102884b50ae8207.mp3?hdnea=exp=1783936540~acl=/api/1/1/d/c/1/0/dc197a132b712f604102884b50ae8207.mp3*~data=user_id=0,application_id=42~hmac=ab802b8f5ace5a63fda406c2f0b02f5b5ef929f73a32fb908b580c6fb974ddd3",
     "year": 2012,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a8569e14fca86cb4d5bee8d728a08cc1/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a8569e14fca86cb4d5bee8d728a08cc1/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock",
+      "Indie Rock",
+      "Alternative",
+      "Post-Punk"
+    ]
   },
   {
     "artist": "Iron Maiden",
@@ -1193,12 +1709,16 @@
     "releaseDate": "1987-01-01",
     "previewUrl": null,
     "year": 1987,
-    "artworkRemote": "https://archive.org/download/mbid-eb8b0a99-0c1e-4cc8-9dbc-afdbb6c221ac/mbid-eb8b0a99-0c1e-4cc8-9dbc-afdbb6c221ac-10878271035_thumb1200.jpg"
+    "artworkRemote": "https://archive.org/download/mbid-eb8b0a99-0c1e-4cc8-9dbc-afdbb6c221ac/mbid-eb8b0a99-0c1e-4cc8-9dbc-afdbb6c221ac-10878271035_thumb1200.jpg",
+    "genres": [
+      "Metal",
+      "Pop"
+    ]
   },
   {
     "artist": "Jack Elliott",
     "album": "Ramblin' Jack Elliott",
-    "genre": "Country",
+    "genre": "Folk",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1206,7 +1726,11 @@
     "releaseDate": "1996-03-19",
     "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ce/bd/a1/cebda1ac-af91-f2fe-9dbb-4dddce8a1642/mzaf_18303373087762502809.plus.aac.p.m4a",
     "year": 1996,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/4c/57/114c57a8-2a45-0081-a9bd-ba64b340c3e3/888003232310.png/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/4c/57/114c57a8-2a45-0081-a9bd-ba64b340c3e3/888003232310.png/1200x1200bb.jpg",
+    "genres": [
+      "Folk",
+      "Country"
+    ]
   },
   {
     "artist": "James Booker",
@@ -1219,12 +1743,15 @@
     "releaseDate": "1997-03-11",
     "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/00/1a/1d/001a1dad-87db-dfb5-079f-7fe451274d53/mzaf_17970042898252921575.plus.aac.p.m4a",
     "year": 1997,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Features/bd/aa/e2/dj.cutyrykm.tif/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Features/bd/aa/e2/dj.cutyrykm.tif/1200x1200bb.jpg",
+    "genres": [
+      "Blues"
+    ]
   },
   {
     "artist": "Jarv Is",
     "album": "Beyond the Pale",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -1232,12 +1759,18 @@
     "releaseDate": "2020-05-01",
     "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/a0/f4/3ca0f4ef-8b6d-35f1-e1d0-21cb8a74fb10/mzaf_4218461429720247154.plus.aac.p.m4a",
     "year": 2020,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9a/85/44/9a854484-1431-e16e-7983-242e69850046/191402012958.png/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9a/85/44/9a854484-1431-e16e-7983-242e69850046/191402012958.png/1200x1200bb.jpg",
+    "genres": [
+      "Indie Rock",
+      "Alternative",
+      "Pop",
+      "Rock"
+    ]
   },
   {
     "artist": "John Denver",
     "album": "Rocky Mountain High",
-    "genre": "Country",
+    "genre": "Soft Rock",
     "purchased": null,
     "anecdote": "Purchased at HooDoo Records (USED) in Yucca Valley, CA - night run in Joshua Tree Nat. Park",
     "where": "HooDoo Records",
@@ -1245,12 +1778,19 @@
     "releaseDate": "1972-01-01",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/1/0/b71307b8c4640040dfd970b83e5cd365.mp3?hdnea=exp=1783936544~acl=/api/1/1/b/7/1/0/b71307b8c4640040dfd970b83e5cd365.mp3*~data=user_id=0,application_id=42~hmac=3875da0c2a7938e91712fededcfe8ac5b555839f2d94c476469f2aebd848df44",
     "year": 1972,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/958f7f9f6b995d65e5fdad61e9cb7b64/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/958f7f9f6b995d65e5fdad61e9cb7b64/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Soft Rock",
+      "Country",
+      "Pop Rock",
+      "Rock",
+      "Singer-Songwriter"
+    ]
   },
   {
     "artist": "John Lee Hooker",
     "album": "The Best of Friends",
-    "genre": "Rock",
+    "genre": "Blues",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1258,12 +1798,16 @@
     "releaseDate": "2014-04-29",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/3/0/80315499b94a2f4890fefab6451f873c.mp3?hdnea=exp=1783936545~acl=/api/1/1/8/0/3/0/80315499b94a2f4890fefab6451f873c.mp3*~data=user_id=0,application_id=42~hmac=1a1b497f0982fcceb6e2ff387ffa95136efc9ad01f4f9bc868519d0bc8b860da",
     "year": 2014,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/bc2bcf293da75408d9ef13e6fd8455d2/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/bc2bcf293da75408d9ef13e6fd8455d2/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Blues",
+      "Rock"
+    ]
   },
   {
     "artist": "John Prine",
     "album": "John Prine",
-    "genre": "Country",
+    "genre": "Folk",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1271,12 +1815,17 @@
     "releaseDate": "1977-12-27",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/a/0/06a85bf1b254c9443565b1960f92ce24.mp3?hdnea=exp=1783936548~acl=/api/1/1/0/6/a/0/06a85bf1b254c9443565b1960f92ce24.mp3*~data=user_id=0,application_id=42~hmac=709e7c85478f913966482a6dd88ffa035055eeb16f55521ea3a27d849b7c4974",
     "year": 1977,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/27bfe7c72ea37dc5dd4eadb1f6a5d560/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/27bfe7c72ea37dc5dd4eadb1f6a5d560/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Folk",
+      "Country",
+      "Rock"
+    ]
   },
   {
     "artist": "John Prine",
     "album": "Sweet Revenge",
-    "genre": "Rock",
+    "genre": "Country",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1284,7 +1833,13 @@
     "releaseDate": "1975-06-30",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/f/0/cefbfee621b2506ada2a7bb4689d53ad.mp3?hdnea=exp=1783936546~acl=/api/1/1/c/e/f/0/cefbfee621b2506ada2a7bb4689d53ad.mp3*~data=user_id=0,application_id=42~hmac=e231204614104a58524bfe4ae78512e5965000089b4b39faf04b65bdfb4134d9",
     "year": 1975,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/7c0851eb98fd9f20afc0e40cc5930d09/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/7c0851eb98fd9f20afc0e40cc5930d09/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Country",
+      "Folk",
+      "Pop",
+      "Rock"
+    ]
   },
   {
     "artist": "Johnny Pecon with Lou Trebar",
@@ -1296,7 +1851,10 @@
     "artwork": null,
     "releaseDate": null,
     "previewUrl": null,
-    "year": null
+    "year": null,
+    "genres": [
+      "Polka"
+    ]
   },
   {
     "artist": "Joni Mitchell",
@@ -1309,12 +1867,19 @@
     "releaseDate": "2007-11-05",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/1/0/fd1b7de7fc314e263d9a4e7d76a00bf7.mp3?hdnea=exp=1783936550~acl=/api/1/1/f/d/1/0/fd1b7de7fc314e263d9a4e7d76a00bf7.mp3*~data=user_id=0,application_id=42~hmac=673876840991ebe8518ea2fcec7557f9d0ba7e1755a92f160d068d8431ed3e46",
     "year": 2007,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/ca55378d6a4473ac77eb8bfaf34d7336/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/ca55378d6a4473ac77eb8bfaf34d7336/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Jazz",
+      "Pop",
+      "Folk Rock",
+      "Rock",
+      "Singer-Songwriter"
+    ]
   },
   {
     "artist": "Jorge Ben",
     "album": "Africa Brasil",
-    "genre": "Pop",
+    "genre": "Jazz",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1322,12 +1887,16 @@
     "releaseDate": "2006-03-07",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/c/b/0/5cb0c923479fb93fa9f89a0aaac86fbe.mp3?hdnea=exp=1783936551~acl=/api/1/1/5/c/b/0/5cb0c923479fb93fa9f89a0aaac86fbe.mp3*~data=user_id=0,application_id=42~hmac=21c30bbef502c76ab8254587be59df4df1ea92c5636515183765abb3875eb2d9",
     "year": 2006,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/1a40b97d9202678dac5439d583f717a2/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/1a40b97d9202678dac5439d583f717a2/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Jazz",
+      "Pop"
+    ]
   },
   {
     "artist": "Jose Gonzalez",
     "album": "Local Valley",
-    "genre": "Electro",
+    "genre": "Indie Folk",
     "purchased": null,
     "anecdote": null,
     "where": "Band Website",
@@ -1335,7 +1904,14 @@
     "releaseDate": "2021-09-17",
     "previewUrl": null,
     "year": 2021,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/dd/8e/2bdd8eab-e82c-afee-0be2-43500f638aa4/724596105559.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/dd/8e/2bdd8eab-e82c-afee-0be2-43500f638aa4/724596105559.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Indie Folk",
+      "Indie Pop",
+      "Indie Rock",
+      "Pop",
+      "Rock"
+    ]
   },
   {
     "artist": "Jozef Van Wissem & Squrl",
@@ -1348,12 +1924,15 @@
     "releaseDate": "2021-02-12",
     "previewUrl": null,
     "year": 2021,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ea/1b/36/ea1b366f-18cb-ce92-ee24-31ad09782e03/843563133422.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ea/1b/36/ea1b366f-18cb-ce92-ee24-31ad09782e03/843563133422.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Soundtrack"
+    ]
   },
   {
     "artist": "Kaleo",
     "album": "A/B",
-    "genre": "Alternative",
+    "genre": "Blues Rock",
     "purchased": null,
     "anecdote": "Gift from David - mailed to AZ",
     "where": "Gift",
@@ -1361,7 +1940,14 @@
     "releaseDate": "2016-06-10",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/4/0/b548196af2eade9fc9e116e95aeb7caf.mp3?hdnea=exp=1783936553~acl=/api/1/1/b/5/4/0/b548196af2eade9fc9e116e95aeb7caf.mp3*~data=user_id=0,application_id=42~hmac=20d1c77a6f7b75c9574951f8f6936ee08a25a376983a5eb3ccfe14a53f9c7dda",
     "year": 2016,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/294bbdc3f67ae550c40830185b529873/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/294bbdc3f67ae550c40830185b529873/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Blues Rock",
+      "Indie Rock",
+      "Indie Pop",
+      "Indie Folk",
+      "Alternative"
+    ]
   },
   {
     "artist": "Karen Dalton",
@@ -1374,12 +1960,15 @@
     "releaseDate": "2006-11-14",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/2/0/ad2ab6133b88288a1ad3d5b3b10e15ec.mp3?hdnea=exp=1783936554~acl=/api/1/1/a/d/2/0/ad2ab6133b88288a1ad3d5b3b10e15ec.mp3*~data=user_id=0,application_id=42~hmac=bd14494db11ad3634e076cfd4b8e30a3a37bcd57d8c64abd1e7451630b78881d",
     "year": 2006,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/661884857c0f0094de410515967ae5a6/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/661884857c0f0094de410515967ae5a6/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Folk"
+    ]
   },
   {
     "artist": "Kevin Morby",
     "album": "City Music",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1387,12 +1976,19 @@
     "releaseDate": "2017-06-16",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/d/0/abd9d928ab74a67d0e9828e5b2be9c38.mp3?hdnea=exp=1783936558~acl=/api/1/1/a/b/d/0/abd9d928ab74a67d0e9828e5b2be9c38.mp3*~data=user_id=0,application_id=42~hmac=c18508eb4aada4f2b809793a1ffc3fd9f6d2e0fba2f493507e1c061ade2e3360",
     "year": 2017,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c45517a0bc02a35b401eb8b10214d82c/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c45517a0bc02a35b401eb8b10214d82c/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Folk",
+      "Folk Rock",
+      "Indie",
+      "Rock"
+    ]
   },
   {
     "artist": "Kevin Morby",
     "album": "Singing Saw",
-    "genre": "Alternative",
+    "genre": "Folk Rock",
     "purchased": null,
     "anecdote": null,
     "where": "Band Website",
@@ -1400,12 +1996,17 @@
     "releaseDate": "2016-04-15",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/4/0/f54f5c0f7320ab02bcf3ff8d00f4533f.mp3?hdnea=exp=1783936556~acl=/api/1/1/f/5/4/0/f54f5c0f7320ab02bcf3ff8d00f4533f.mp3*~data=user_id=0,application_id=42~hmac=0fbff9d932f85e8563ca377c51a3e615e2ce5662792b9b4dd461cdf3a467e100",
     "year": 2016,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/54cd5483ce09f778d50d64fd4066b836/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/54cd5483ce09f778d50d64fd4066b836/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Folk Rock",
+      "Indie Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Kevin Morby",
     "album": "This is a Photograph",
-    "genre": "Alternative",
+    "genre": "Folk Rock",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -1413,12 +2014,17 @@
     "releaseDate": "2022-05-13",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/f/0/8ff8a95c3ee7efbcdd4857e7876000a5.mp3?hdnea=exp=1783936557~acl=/api/1/1/8/f/f/0/8ff8a95c3ee7efbcdd4857e7876000a5.mp3*~data=user_id=0,application_id=42~hmac=7fb4f49c4855f4bf18485499104727b56a2694e2986c424169ddbd2f03dd7ec1",
     "year": 2022,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/25e2b9b6c735b1045fb91b22e1c17799/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/25e2b9b6c735b1045fb91b22e1c17799/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Folk Rock",
+      "Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Kimya Dawson",
     "album": "Remember that I Love You",
-    "genre": "Alternative",
+    "genre": "Folk Rock",
     "purchased": null,
     "anecdote": "Concert with Steve Moeller, Rhea, Colleen (Alnwick mini reunion in AZ) Steven & Dan @ Darkhall Coffee - album signed by Kimya",
     "where": "Concert",
@@ -1426,12 +2032,19 @@
     "releaseDate": "2006-05-09",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/6/0/2f623dea09e031ac5914bf5339683127.mp3?hdnea=exp=1783936559~acl=/api/1/1/2/f/6/0/2f623dea09e031ac5914bf5339683127.mp3*~data=user_id=0,application_id=42~hmac=226e728fde34408bfe93837c237c6fe84a785c17ff6bbabef08f662050831224",
     "year": 2006,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/4e651f1ecced5951df7e04a2a6345c52/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/4e651f1ecced5951df7e04a2a6345c52/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Folk Rock",
+      "Rock",
+      "Folk",
+      "Lo-Fi",
+      "Alt-Country"
+    ]
   },
   {
     "artist": "King Crimson",
     "album": "In the Court of the Crimson King",
-    "genre": "Rock",
+    "genre": "Prog Rock",
     "purchased": null,
     "anecdote": "Gift from Dan - surprise",
     "where": "Gift",
@@ -1439,7 +2052,12 @@
     "releaseDate": "1969-10-10",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/5/0/da55369a89a4c988ebc9e38d95d3dcaa.mp3?hdnea=exp=1783936560~acl=/api/1/1/d/a/5/0/da55369a89a4c988ebc9e38d95d3dcaa.mp3*~data=user_id=0,application_id=42~hmac=192ff885ee67cbdd5b5535fe8c98879fe279e7d1575defe33bb76434e5c4da2a",
     "year": 1969,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/17b0fbba415a4da845de4543052cfc66/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/17b0fbba415a4da845de4543052cfc66/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Prog Rock",
+      "Art Rock",
+      "Rock"
+    ]
   },
   {
     "artist": "Kurt Vile",
@@ -1452,12 +2070,15 @@
     "releaseDate": "2013-03-28",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/3/0/1932e52acf3b328fcaa466dffde7bede.mp3?hdnea=exp=1783936561~acl=/api/1/1/1/9/3/0/1932e52acf3b328fcaa466dffde7bede.mp3*~data=user_id=0,application_id=42~hmac=4e7a2ba8cc452b9b2dcb2352ce3c6ce0ef0d9e130d390ff417706672d46b70cc",
     "year": 2013,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/5c4fcff51e8cd8f541ca7f0bb43e83b3/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/5c4fcff51e8cd8f541ca7f0bb43e83b3/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative"
+    ]
   },
   {
     "artist": "Lana Del Rey",
     "album": "Born to Die",
-    "genre": "Alternative",
+    "genre": "Pop",
     "purchased": null,
     "anecdote": "Facebook Marketplace purchase",
     "where": "Facebook Marketplace",
@@ -1465,12 +2086,19 @@
     "releaseDate": "2012-01-27",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/d/0/6edbef225252e02e6c03ce3b7f77f5ec.mp3?hdnea=exp=1783936562~acl=/api/1/1/6/e/d/0/6edbef225252e02e6c03ce3b7f77f5ec.mp3*~data=user_id=0,application_id=42~hmac=162a844777c6431f9b62797bae1f3c73bbefb95ce9672206a249c8fdc2e5b5fb",
     "year": 2012,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/4c2c6143c3e83a01ea73517c57d1d138/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/4c2c6143c3e83a01ea73517c57d1d138/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Pop",
+      "Art Pop",
+      "Chamber Pop",
+      "Indie Pop",
+      "Alternative"
+    ]
   },
   {
     "artist": "Lana Del Rey",
     "album": "Lust for Life",
-    "genre": "Alternative",
+    "genre": "Electronic",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -1478,7 +2106,14 @@
     "releaseDate": "2017-07-21",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/b/0/dfb8bc262b104131a057592d58002f0e.mp3?hdnea=exp=1783936563~acl=/api/1/1/d/f/b/0/dfb8bc262b104131a057592d58002f0e.mp3*~data=user_id=0,application_id=42~hmac=c77d9b56a1e44d6f2120a2d10f3bd069f7697935e3377ea424ce5480cc799ef4",
     "year": 2017,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/7120083b059299f380eb1fe3bca0eefb/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/7120083b059299f380eb1fe3bca0eefb/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Electronic",
+      "Hip-Hop",
+      "Alternative",
+      "Downtempo",
+      "Indie Pop"
+    ]
   },
   {
     "artist": "Leon Bridges",
@@ -1491,7 +2126,10 @@
     "releaseDate": "2015-06-15",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/9/0/8c952897cf5cbe0e61b1c4867d2487d7.mp3?hdnea=exp=1783936564~acl=/api/1/1/8/c/9/0/8c952897cf5cbe0e61b1c4867d2487d7.mp3*~data=user_id=0,application_id=42~hmac=84e968bbc3f2e4a09a0998b15f33dd0e45f3d11feca9557b37aeb09248781ce4",
     "year": 2015,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a188f1f254609cfa4bf30711c8b13b8f/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a188f1f254609cfa4bf30711c8b13b8f/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "R&B"
+    ]
   },
   {
     "artist": "Leslie Winer",
@@ -1504,7 +2142,10 @@
     "releaseDate": "2021-08-20",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/7/0/03755ec24c0fed502af67dba36c160d6.mp3?hdnea=exp=1783936566~acl=/api/1/1/0/3/7/0/03755ec24c0fed502af67dba36c160d6.mp3*~data=user_id=0,application_id=42~hmac=9a201c695235de70916a1514e2faab51c16bf315b852a8acc8870d8d7992d531",
     "year": 2021,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/d2963c82b3b1f6d77776069ee73e1e70/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/d2963c82b3b1f6d77776069ee73e1e70/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Electro"
+    ]
   },
   {
     "artist": "Little Richard",
@@ -1517,12 +2158,15 @@
     "releaseDate": "2017-11-03",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/4/c/0/84c7f826c1a77c33aa72c2ed9a1927b2.mp3?hdnea=exp=1783936567~acl=/api/1/1/8/4/c/0/84c7f826c1a77c33aa72c2ed9a1927b2.mp3*~data=user_id=0,application_id=42~hmac=ae6d3f8779a90ff5e3fca1381e72ddac02ca3ab71bb26548db5240b18071bb5c",
     "year": 2017,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/ec8bd945c894eb205a6535d16cbf25bc/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/ec8bd945c894eb205a6535d16cbf25bc/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock"
+    ]
   },
   {
     "artist": "Los Campesinos",
     "album": "We are Beautiful We are Doomed",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1530,12 +2174,18 @@
     "releaseDate": "2008-11-25",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/2/0/5b2be8222a0abf743eb7959a0712f172.mp3?hdnea=exp=1783936568~acl=/api/1/1/5/b/2/0/5b2be8222a0abf743eb7959a0712f172.mp3*~data=user_id=0,application_id=42~hmac=7e0c013edb3039564cf4871961001777b24dec40ab75199b8cfcb87052f7fc6b",
     "year": 2008,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a8153ba0b13719e6e7d278ccd37df66e/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a8153ba0b13719e6e7d278ccd37df66e/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Rock",
+      "Pop Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Lou Reed",
     "album": "Transformer",
-    "genre": "Rock",
+    "genre": "Glam Rock",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -1543,7 +2193,14 @@
     "releaseDate": "1972-11-08",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/a/0/77abbece5b94877fa2e427b447637882.mp3?hdnea=exp=1783936569~acl=/api/1/1/7/7/a/0/77abbece5b94877fa2e427b447637882.mp3*~data=user_id=0,application_id=42~hmac=c5e0158a4a3f34b0569c30adbab52759fd060e49cbb4a64769b47abf7eb2250d",
     "year": 1972,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/4abefbc7702fcdd12d5312961c0df70b/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/4abefbc7702fcdd12d5312961c0df70b/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Glam Rock",
+      "Rock",
+      "Art Rock",
+      "Pop Rock",
+      "Hard Rock"
+    ]
   },
   {
     "artist": "Louis Armstrong",
@@ -1556,12 +2213,15 @@
     "releaseDate": "1991-05-27",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/d/0/5ad49dba15f54a267bdbca418584b67a.mp3?hdnea=exp=1783936570~acl=/api/1/1/5/a/d/0/5ad49dba15f54a267bdbca418584b67a.mp3*~data=user_id=0,application_id=42~hmac=4e7f80c284287e282734a5b1a03ca68c08c43528b567b27cfa7f75c502745934",
     "year": 1991,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/e521bade4db2c78dbda6c334905f6ea9/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/e521bade4db2c78dbda6c334905f6ea9/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Jazz"
+    ]
   },
   {
     "artist": "Lump",
     "album": "Animal",
-    "genre": "Alternative",
+    "genre": "Folk",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1569,12 +2229,17 @@
     "releaseDate": "2021-07-30",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/4/a/0/a4a84c6bf809e944f261fff039e7cdd5.mp3?hdnea=exp=1783936572~acl=/api/1/1/a/4/a/0/a4a84c6bf809e944f261fff039e7cdd5.mp3*~data=user_id=0,application_id=42~hmac=c5ad072020ee78a7b98e821e41457b053a45dac3b7b2dfd12afeb8cc8a5d4be7",
     "year": 2021,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/d413fbd585f5909e17efea399d34e5ac/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/d413fbd585f5909e17efea399d34e5ac/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Folk",
+      "Electronic",
+      "Alternative"
+    ]
   },
   {
     "artist": "Mars Volta",
     "album": "de-loused in the comatorium",
-    "genre": "Alternative",
+    "genre": "Experimental",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1582,12 +2247,18 @@
     "releaseDate": "2021-02-26",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/f/0/f4fe2e3048362e0eb1993b14b51d8eef.mp3?hdnea=exp=1783936573~acl=/api/1/1/f/4/f/0/f4fe2e3048362e0eb1993b14b51d8eef.mp3*~data=user_id=0,application_id=42~hmac=3b96547d6db91a4499a4220273d1e5278044026fc437927ccc8acf76bceefe5a",
     "year": 2021,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/180fae30282b9214a63ae414d77c6c64/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/180fae30282b9214a63ae414d77c6c64/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Experimental",
+      "Rock",
+      "Prog Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Mastodon",
     "album": "Leviathan",
-    "genre": "Metal",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": "Gift from Dan - surprise",
     "where": "Gift",
@@ -1595,12 +2266,18 @@
     "releaseDate": "2004-08-31",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/d/0/cfd8101e2707ff490a7e38eb0178b822.mp3?hdnea=exp=1783936574~acl=/api/1/1/c/f/d/0/cfd8101e2707ff490a7e38eb0178b822.mp3*~data=user_id=0,application_id=42~hmac=5a2d0099ec50d1df8da0b76c42dd6e83d3491f7dbb303469714f79d04603369f",
     "year": 2004,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/8ee31df76ec6f6a905d802077fff71ef/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/8ee31df76ec6f6a905d802077fff71ef/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock",
+      "Sludge Metal",
+      "Doom Metal",
+      "Metal"
+    ]
   },
   {
     "artist": "Matthew Dear",
     "album": "Preacher's Sigh & Potion Lost Album",
-    "genre": "Alternative",
+    "genre": "Electronic",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1608,12 +2285,19 @@
     "releaseDate": "2021-06-18",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/1/0/6d10d4847940e8b249a585700b9adc47.mp3?hdnea=exp=1783936575~acl=/api/1/1/6/d/1/0/6d10d4847940e8b249a585700b9adc47.mp3*~data=user_id=0,application_id=42~hmac=f4949e76e332d451a836c9d823e71531a513e606a522e5544d2cdd47fbb82434",
     "year": 2021,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/b9ee7fc582a7ff615f9c0ca15e815824/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/b9ee7fc582a7ff615f9c0ca15e815824/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Electronic",
+      "Dance",
+      "Techno",
+      "House",
+      "Folk"
+    ]
   },
   {
     "artist": "Mdou Moctar",
     "album": "Funeral for Justice",
-    "genre": "Alternative",
+    "genre": "Psychedelic",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1621,12 +2305,16 @@
     "releaseDate": "2024-05-03",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/1/0/4916c8038f55335cb498e9bfd2d8af3c.mp3?hdnea=exp=1783936576~acl=/api/1/1/4/9/1/0/4916c8038f55335cb498e9bfd2d8af3c.mp3*~data=user_id=0,application_id=42~hmac=d919b37c4257e213f23a186a8d00007012746bf7370493186b2f85ee5025114b",
     "year": 2024,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/1bd6037ff8255df5ce70c503a8f20507/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/1bd6037ff8255df5ce70c503a8f20507/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Psychedelic",
+      "Alternative"
+    ]
   },
   {
     "artist": "Mei Semones",
     "album": "Animaru",
-    "genre": "Alternative",
+    "genre": "Chamber Pop",
     "purchased": null,
     "anecdote": "Went to concert with Devon at Valley Bar",
     "where": "Concert",
@@ -1634,7 +2322,14 @@
     "releaseDate": "2025-05-02",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/d/0/d0d8d7fcb8c8f37d217a83b62a701ed4.mp3?hdnea=exp=1783936577~acl=/api/1/1/d/0/d/0/d0d8d7fcb8c8f37d217a83b62a701ed4.mp3*~data=user_id=0,application_id=42~hmac=950670b3c2853daa720d49048835f936dbccee9b54cd456f7f8e11d5669db26d",
     "year": 2025,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/1644abe4914183fbc4aa7411e11e78ee/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/1644abe4914183fbc4aa7411e11e78ee/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Chamber Pop",
+      "Indie Folk",
+      "Indie Pop",
+      "Singer-Songwriter",
+      "Alternative"
+    ]
   },
   {
     "artist": "Miles Davis",
@@ -1647,12 +2342,15 @@
     "releaseDate": "2021-05-01",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/b/0/2fb28eeaa6a83dde6aef73085f64966b.mp3?hdnea=exp=1783936579~acl=/api/1/1/2/f/b/0/2fb28eeaa6a83dde6aef73085f64966b.mp3*~data=user_id=0,application_id=42~hmac=9e5ba160aa434b96a1460212853dbd1af86180b8fecc59f47eedfb2d08c96203",
     "year": 2021,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/88aec77a2c4a8ed8dd3c709a9fe418bc/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/88aec77a2c4a8ed8dd3c709a9fe418bc/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Jazz"
+    ]
   },
   {
     "artist": "Modest Mouse",
     "album": "The Lonesome Crowded West",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1660,7 +2358,13 @@
     "releaseDate": "1997-11-18",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/1/0/201ccd28f2114fab97cc9b684370a568.mp3?hdnea=exp=1783936580~acl=/api/1/1/2/0/1/0/201ccd28f2114fab97cc9b684370a568.mp3*~data=user_id=0,application_id=42~hmac=c3248f10c0cb100be23db58a8953b83bdee2bff42ee3fe5afabed37d083cc6f5",
     "year": 1997,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a83dfccff2ab4d4ee9bb9b117881a244/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a83dfccff2ab4d4ee9bb9b117881a244/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Rock",
+      "Alternative",
+      "Indie"
+    ]
   },
   {
     "artist": "Mountain Man",
@@ -1673,7 +2377,11 @@
     "releaseDate": "2012-03-01",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/5/0/3f5c2260a467ba1f7b6e8d7aeb385511.mp3?hdnea=exp=1783936581~acl=/api/1/1/3/f/5/0/3f5c2260a467ba1f7b6e8d7aeb385511.mp3*~data=user_id=0,application_id=42~hmac=8cdd0430a93b24b4597cd41e4c2cdddb796e1a2be95e816dae276017cec15546",
     "year": 2012,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/74efa1938a14cca2bbcf735ef2abd8ea/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/74efa1938a14cca2bbcf735ef2abd8ea/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Folk",
+      "Pop"
+    ]
   },
   {
     "artist": "Mr. Gnome",
@@ -1686,12 +2394,15 @@
     "releaseDate": "2024-09-27",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/c/9/0/1c9822bab67634988dc66404b9424ba1.mp3?hdnea=exp=1783936587~acl=/api/1/1/1/c/9/0/1c9822bab67634988dc66404b9424ba1.mp3*~data=user_id=0,application_id=42~hmac=d093b044f32473b1c518d5dfc32708bd53fc30604adaf05c78293723742f3faf",
     "year": 2024,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/1df5dc65406ad746d6a3af4c97bd91d6/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/1df5dc65406ad746d6a3af4c97bd91d6/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock"
+    ]
   },
   {
     "artist": "Mr. Gnome",
     "album": "Deliver This Creature",
-    "genre": "Rock",
+    "genre": "Psychedelic",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -1699,12 +2410,18 @@
     "releaseDate": "2008-01-01",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/4/0/1545b8cc018d559a62b8468c09e90a67.mp3?hdnea=exp=1783936584~acl=/api/1/1/1/5/4/0/1545b8cc018d559a62b8468c09e90a67.mp3*~data=user_id=0,application_id=42~hmac=aa13e347a97c28db8ef963c4a67db39a21a7ad332cd55cc9d91ead3f63fa42d8",
     "year": 2008,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/2007c16beeabb75e0e8b742dccba9150/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/2007c16beeabb75e0e8b742dccba9150/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Psychedelic",
+      "Rock",
+      "Indie",
+      "Stoner Rock"
+    ]
   },
   {
     "artist": "Mr. Gnome",
     "album": "Heave Yer Skeleton",
-    "genre": "Rock",
+    "genre": "Psychedelic",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -1712,12 +2429,19 @@
     "releaseDate": "2009-11-03",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/1/0/a11ee8156aaa18ba5ee91a1139b78f34.mp3?hdnea=exp=1783936586~acl=/api/1/1/a/1/1/0/a11ee8156aaa18ba5ee91a1139b78f34.mp3*~data=user_id=0,application_id=42~hmac=56b0f4815f731e76e2ecf7a5300ad41ccb083d0634ab3f9f6fdf8ceb54030051",
     "year": 2009,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/d9ccdf736cd6627e28f915615d7890ec/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/d9ccdf736cd6627e28f915615d7890ec/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Psychedelic",
+      "Rock",
+      "Stoner Rock",
+      "Hard Rock",
+      "Indie"
+    ]
   },
   {
     "artist": "Mr. Gnome",
     "album": "Madness in Miniature",
-    "genre": "Rock",
+    "genre": "Psychedelic",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -1725,12 +2449,18 @@
     "releaseDate": "2011-10-25",
     "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4a/7e/fa/4a7efa30-1a5c-e73a-52e3-8fa259e2deb3/mzaf_11993847938558546700.plus.aac.p.m4a",
     "year": 2011,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music/25/78/22/mzi.atewwqpn.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music/25/78/22/mzi.atewwqpn.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Psychedelic",
+      "Rock",
+      "Indie",
+      "Stoner Rock"
+    ]
   },
   {
     "artist": "Mr. Gnome",
     "album": "The Day You Flew Away",
-    "genre": "Rock",
+    "genre": "Electronic",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -1738,7 +2468,13 @@
     "releaseDate": "2020-10-16",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/9/0/119b6d53440a411c326db962cd3bc706.mp3?hdnea=exp=1783936585~acl=/api/1/1/1/1/9/0/119b6d53440a411c326db962cd3bc706.mp3*~data=user_id=0,application_id=42~hmac=2e7822815646c5ae7544d686ed16f22f7e597cf5120912b99c0c37fb7c42e13b",
     "year": 2020,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/2a0c3f9e7281c618ffa2427b7a0766d6/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/2a0c3f9e7281c618ffa2427b7a0766d6/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Electronic",
+      "Indie",
+      "Psychedelic",
+      "Rock"
+    ]
   },
   {
     "artist": "Mr. Gnome",
@@ -1751,12 +2487,15 @@
     "releaseDate": "2014-11-18",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/7/d/0/f7d417d580c6ffe47e0da16e351da90b.mp3?hdnea=exp=1783936582~acl=/api/1/1/f/7/d/0/f7d417d580c6ffe47e0da16e351da90b.mp3*~data=user_id=0,application_id=42~hmac=1ba5df97905cbb0023cc2408a01aebe9896c2fee862c948af4b13386a3bd7cb4",
     "year": 2014,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/63aefd3023728728721b583e890f1eb5/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/63aefd3023728728721b583e890f1eb5/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock"
+    ]
   },
   {
     "artist": "My Bloody Valentine",
     "album": "m b v",
-    "genre": "Alternative",
+    "genre": "Shoegaze",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -1764,7 +2503,13 @@
     "releaseDate": "2013-02-02",
     "previewUrl": null,
     "year": 2013,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/7e/6b/f97e6b94-f307-ae7f-e94c-d74860a44350/887830016094.png/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/7e/6b/f97e6b94-f307-ae7f-e94c-d74860a44350/887830016094.png/1200x1200bb.jpg",
+    "genres": [
+      "Shoegaze",
+      "Rock",
+      "Dream Pop",
+      "Alternative"
+    ]
   },
   {
     "artist": "Neil Young",
@@ -1777,12 +2522,17 @@
     "releaseDate": "1983-01-01",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/2/0/8d2848398be0308d6a3f44c6638b9e64.mp3?hdnea=exp=1783936589~acl=/api/1/1/8/d/2/0/8d2848398be0308d6a3f44c6638b9e64.mp3*~data=user_id=0,application_id=42~hmac=c850cadfec62ec7ab58c18b5b09cf74eaa6201f9d04a1ead76a1aeac0662a448",
     "year": 1983,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/3769be51c485ec90db3ac84d4f00c310/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/3769be51c485ec90db3ac84d4f00c310/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock",
+      "Blues Rock",
+      "Pop Rock"
+    ]
   },
   {
     "artist": "Neko Case",
     "album": "Fox Confessor Brings the Flood",
-    "genre": "Alternative",
+    "genre": "Alt-Country",
     "purchased": null,
     "anecdote": "Concert at Scottsdale Center for Performing Arts - Destroyer opened - all acustic set",
     "where": "Concert",
@@ -1790,12 +2540,19 @@
     "releaseDate": "2008-04-15",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/c/0/83c1e0cb8a2a06f2d1939f4a26ea545b.mp3?hdnea=exp=1783936590~acl=/api/1/1/8/3/c/0/83c1e0cb8a2a06f2d1939f4a26ea545b.mp3*~data=user_id=0,application_id=42~hmac=9c03efee9d00265ed3b9faf35ee7a796167ae1951b25bc721a53ac88cbace06d",
     "year": 2008,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/4d81fa177c80c6d583e94a3e6a35c29b/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/4d81fa177c80c6d583e94a3e6a35c29b/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alt-Country",
+      "Alternative",
+      "Rock",
+      "Americana",
+      "Indie Rock"
+    ]
   },
   {
     "artist": "Neko Case",
     "album": "Neon Grey Midnight Green",
-    "genre": "Alternative",
+    "genre": "Indie Pop",
     "purchased": null,
     "anecdote": "Concert at Scottsdale Center for Performing Arts - Destroyer opened - all acustic set",
     "where": "Concert",
@@ -1803,12 +2560,16 @@
     "releaseDate": "2025-09-26",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/0/0/3a0a4788cf040d53bcdd7135b1ff11f0.mp3?hdnea=exp=1783936591~acl=/api/1/1/3/a/0/0/3a0a4788cf040d53bcdd7135b1ff11f0.mp3*~data=user_id=0,application_id=42~hmac=188438021d6275c6f50df78d4bb8697aaead2f66923230d5629a770602467054",
     "year": 2025,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c22d1015af69d0033e26a2dfe1251bd5/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c22d1015af69d0033e26a2dfe1251bd5/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Pop",
+      "Alternative"
+    ]
   },
   {
     "artist": "Neutral Milk Hotel",
     "album": "In the Aeroplane Over The Sea",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -1816,12 +2577,19 @@
     "releaseDate": "1998-02-20",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/c/3/0/7c3e8595c46b18432ab66daae656adb5.mp3?hdnea=exp=1783936592~acl=/api/1/1/7/c/3/0/7c3e8595c46b18432ab66daae656adb5.mp3*~data=user_id=0,application_id=42~hmac=2b77de611f110b2f7087908452913308b2889f3a4b22e6182196a22c2cca227e",
     "year": 1998,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/b78c9320fa450b2d417b8facfe9e28c2/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/b78c9320fa450b2d417b8facfe9e28c2/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Indie Folk",
+      "Lo-Fi",
+      "Alternative",
+      "Folk Rock"
+    ]
   },
   {
     "artist": "Nirvana",
     "album": "Nevermind",
-    "genre": "Rock",
+    "genre": "Grunge",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -1829,12 +2597,18 @@
     "releaseDate": "2021-11-12",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/2/0/7223ff924f958594fe4e2dd4692475a0.mp3?hdnea=exp=1783936593~acl=/api/1/1/7/2/2/0/7223ff924f958594fe4e2dd4692475a0.mp3*~data=user_id=0,application_id=42~hmac=4802b7f1021fce96d5ac4204172a9114f3dc7d4f56cfd3726ad05f291c0baff2",
     "year": 2021,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/10e6b28ed3ec7c157844b3187d0ac2f4/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/10e6b28ed3ec7c157844b3187d0ac2f4/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Grunge",
+      "Alternative",
+      "Rock",
+      "Punk"
+    ]
   },
   {
     "artist": "Norma Tanega",
     "album": "I'm the Sky",
-    "genre": "Folk",
+    "genre": "Experimental",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -1842,12 +2616,17 @@
     "releaseDate": "2022-05-06",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/d/0/d9d23348e18c4ede782fd7a4a9daee16.mp3?hdnea=exp=1783936594~acl=/api/1/1/d/9/d/0/d9d23348e18c4ede782fd7a4a9daee16.mp3*~data=user_id=0,application_id=42~hmac=cf3736d864c03ac1f89c1b42a03e9e90d45b02ca63d3861d5bf9e0a400c38b3d",
     "year": 2022,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/b57d56cb55842f6d7732826f5800237e/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/b57d56cb55842f6d7732826f5800237e/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Experimental",
+      "Folk",
+      "Pop"
+    ]
   },
   {
     "artist": "Of Montreal",
     "album": "False Priest",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": "Epic concert at Crescent Ballroom",
     "where": "Concert",
@@ -1855,7 +2634,14 @@
     "releaseDate": "2010-09-14",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/7/0/0972e1b99f4b928eeca8029efe6742a7.mp3?hdnea=exp=1783936596~acl=/api/1/1/0/9/7/0/0972e1b99f4b928eeca8029efe6742a7.mp3*~data=user_id=0,application_id=42~hmac=84b335613c9053891eb534374f428e68810983dff7cd2189e6a8c18333a8ac9a",
     "year": 2010,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/07679a9f3ee5e4ea18b3445617d83101/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/07679a9f3ee5e4ea18b3445617d83101/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Electronic",
+      "Funk",
+      "Indie Pop",
+      "Pop"
+    ]
   },
   {
     "artist": "Patsy Cline",
@@ -1868,12 +2654,15 @@
     "releaseDate": "2013-08-08",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/8/5/0/785aa42efd590528a231c6913a1a8881.mp3?hdnea=exp=1783936597~acl=/api/1/1/7/8/5/0/785aa42efd590528a231c6913a1a8881.mp3*~data=user_id=0,application_id=42~hmac=16f8b5939a012bff913112bcac53078fcff4f35fcb3ad2791a3889a7ad5f1f2f",
     "year": 2013,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/e351fec242ebe5c0e5434a5f1ba9a381/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/e351fec242ebe5c0e5434a5f1ba9a381/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Country"
+    ]
   },
   {
     "artist": "Patti Smith",
     "album": "Easter",
-    "genre": "Pop",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": null,
     "where": "Stinkweeds",
@@ -1881,12 +2670,19 @@
     "releaseDate": "1996-06-17",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/f/0/6ef2e1fa1cef0ba38b260b5336d21948.mp3?hdnea=exp=1783936598~acl=/api/1/1/6/e/f/0/6ef2e1fa1cef0ba38b260b5336d21948.mp3*~data=user_id=0,application_id=42~hmac=797a010d3c3d0abbad2256a67478843363f13bc37350595619d3d37188d8e73d",
     "year": 1996,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/22b0038ff2e31574c3913a5a7a9cdd31/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/22b0038ff2e31574c3913a5a7a9cdd31/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock",
+      "Hard Rock",
+      "New Wave",
+      "Singer-Songwriter",
+      "Pop"
+    ]
   },
   {
     "artist": "Perfume Genius",
     "album": "Glory",
-    "genre": "Alternative",
+    "genre": "Indie Pop",
     "purchased": null,
     "anecdote": null,
     "where": "Amazon",
@@ -1894,12 +2690,19 @@
     "releaseDate": "2025-03-28",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/3/0/6437455e82bb304768aa03c45bc569a9.mp3?hdnea=exp=1783936599~acl=/api/1/1/6/4/3/0/6437455e82bb304768aa03c45bc569a9.mp3*~data=user_id=0,application_id=42~hmac=acd812b939398ecfe2948c879629b32627d9d0d9064016e8128d676c3617ca55",
     "year": 2025,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/cb0884b2a709fce2beb34a2c0d68ecda/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/cb0884b2a709fce2beb34a2c0d68ecda/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Pop",
+      "Singer-Songwriter",
+      "Alternative",
+      "Baroque Pop",
+      "Chamber Pop"
+    ]
   },
   {
     "artist": "Perfume Genius",
     "album": "Too Bright",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": "Band Website",
@@ -1907,7 +2710,14 @@
     "releaseDate": "2014-09-18",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/9/9/0/899189e085075a466c8a3460def2d7ce.mp3?hdnea=exp=1783936600~acl=/api/1/1/8/9/9/0/899189e085075a466c8a3460def2d7ce.mp3*~data=user_id=0,application_id=42~hmac=202bf932cde5083f072e898d8ea7d5705202dde24fbc3ddd11e670c0e4466528",
     "year": 2014,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/3bfa40ab43144fd4ab6a262bd43c4a90/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/3bfa40ab43144fd4ab6a262bd43c4a90/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Art Pop",
+      "Chamber Pop",
+      "Pop",
+      "Rock"
+    ]
   },
   {
     "artist": "Petite Noir",
@@ -1920,7 +2730,10 @@
     "releaseDate": "2023-04-14",
     "previewUrl": null,
     "year": 2023,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/f9/7c/9bf97c1e-1e0f-3d36-afee-66c90b2dc3ff/5056614704174.png/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/f9/7c/9bf97c1e-1e0f-3d36-afee-66c90b2dc3ff/5056614704174.png/1200x1200bb.jpg",
+    "genres": [
+      "Alternative"
+    ]
   },
   {
     "artist": "Phoenix",
@@ -1933,12 +2746,18 @@
     "releaseDate": "2022-11-04",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/e/9/0/3e97ef1596bc7a375d3fcc5ebfc25b94.mp3?hdnea=exp=1783936602~acl=/api/1/1/3/e/9/0/3e97ef1596bc7a375d3fcc5ebfc25b94.mp3*~data=user_id=0,application_id=42~hmac=4ff1fd7f7cecda0393b720cdc9fd640a57c0074582a2178c7359f964331565c1",
     "year": 2022,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c23cb99c99b75d2148d21f6d60750cf3/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c23cb99c99b75d2148d21f6d60750cf3/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Electronic",
+      "Indie Rock",
+      "Rock"
+    ]
   },
   {
     "artist": "Pink Floyd",
     "album": "Animals",
-    "genre": "Rock",
+    "genre": "Prog Rock",
     "purchased": null,
     "anecdote": "Gift from Dan - surprise",
     "where": "Gift",
@@ -1946,12 +2765,18 @@
     "releaseDate": "1977-01-23",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/3/0/3f397dda0ab5ec4cc7c358b8300b088b.mp3?hdnea=exp=1783936603~acl=/api/1/1/3/f/3/0/3f397dda0ab5ec4cc7c358b8300b088b.mp3*~data=user_id=0,application_id=42~hmac=dc79c1870a9d43bb5d8d0dc8658a0e24d2ed98d21a7885f9ddfdd7cdb4218d3b",
     "year": 1977,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/ede2e11516199af680b415cd42d42c28/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/ede2e11516199af680b415cd42d42c28/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Prog Rock",
+      "Art Rock",
+      "Rock",
+      "Psychedelic"
+    ]
   },
   {
     "artist": "Pissed Jeans",
     "album": "Why Love Now",
-    "genre": "Alternative",
+    "genre": "Noise Rock",
     "purchased": null,
     "anecdote": null,
     "where": "Stinkweeds",
@@ -1959,7 +2784,13 @@
     "releaseDate": "2017-02-24",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/7/0/607b87938dbacd7547cd7d915d448bf5.mp3?hdnea=exp=1783936604~acl=/api/1/1/6/0/7/0/607b87938dbacd7547cd7d915d448bf5.mp3*~data=user_id=0,application_id=42~hmac=1dbac4bd639ee091047b103c7cbdf7c947676fef368fcd109da8f93524258ae2",
     "year": 2017,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/fa6f7f66c3d148701d6e6e98fac9f942/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/fa6f7f66c3d148701d6e6e98fac9f942/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Noise Rock",
+      "Indie Rock",
+      "Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Pixies",
@@ -1972,12 +2803,15 @@
     "releaseDate": null,
     "previewUrl": null,
     "year": null,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/db2cf0ca33146ac952b59db9573883e7/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/db2cf0ca33146ac952b59db9573883e7/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative"
+    ]
   },
   {
     "artist": "PJ Harvey",
     "album": "Is This Desire",
-    "genre": "Rock",
+    "genre": "Alternative",
     "purchased": null,
     "anecdote": null,
     "where": "Stinkweeds",
@@ -1985,12 +2819,19 @@
     "releaseDate": "1998-09-28",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/5/0/b15f6c3e59919c9da0bbf58a0a5532fa.mp3?hdnea=exp=1783936606~acl=/api/1/1/b/1/5/0/b15f6c3e59919c9da0bbf58a0a5532fa.mp3*~data=user_id=0,application_id=42~hmac=10ccd97998d9c2af3b6009ac65907eacbeb8e98fb533082a85ad2fde08b25742",
     "year": 1998,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c3d5504f6bcc4aa01b551c52000599f8/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c3d5504f6bcc4aa01b551c52000599f8/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Rock",
+      "Indie Rock",
+      "Pop Rock",
+      "Folk Rock"
+    ]
   },
   {
     "artist": "Portishead",
     "album": "Dummy",
-    "genre": "Rock",
+    "genre": "Trip-Hop",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -1998,12 +2839,19 @@
     "releaseDate": "1994-08-22",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/f/e/0/afeddde658ec3d1268487b79f31b6af5.mp3?hdnea=exp=1783936607~acl=/api/1/1/a/f/e/0/afeddde658ec3d1268487b79f31b6af5.mp3*~data=user_id=0,application_id=42~hmac=189313d9a6948514dcb631603a3d6e3612483fc30fedbd3922837ec4931cef5d",
     "year": 1994,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/5942b88996f33c82790023d5d99395d3/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/5942b88996f33c82790023d5d99395d3/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Trip-Hop",
+      "Electronic",
+      "Downtempo",
+      "Acid Jazz",
+      "Rock"
+    ]
   },
   {
     "artist": "Queens of the Stone Age",
     "album": "Songs for the Deaf",
-    "genre": "Rock",
+    "genre": "Stoner Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -2011,12 +2859,18 @@
     "releaseDate": "2007-07-10",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/0/3/0/a03943599d2a3ec49d3808f7e92cc355.mp3?hdnea=exp=1783936608~acl=/api/1/1/a/0/3/0/a03943599d2a3ec49d3808f7e92cc355.mp3*~data=user_id=0,application_id=42~hmac=2c4f492a659eb4658ed17f17a886f4662814715bef611e42d2969b470a2febcd",
     "year": 2007,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/baed22f6786e84358eac16d5a29588bb/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/baed22f6786e84358eac16d5a29588bb/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Stoner Rock",
+      "Rock",
+      "Alternative",
+      "Hard Rock"
+    ]
   },
   {
     "artist": "Ray Barretto",
     "album": "Acid",
-    "genre": "Latin Music",
+    "genre": "Latin",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -2024,12 +2878,15 @@
     "releaseDate": "2019-06-01",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/2/0/592db47d4aa9d164a233316676861890.mp3?hdnea=exp=1783936609~acl=/api/1/1/5/9/2/0/592db47d4aa9d164a233316676861890.mp3*~data=user_id=0,application_id=42~hmac=237e7d4c727fc5f3917dffc531f8b07016d8f03a0dc1f5e829cb1364e1c0512e",
     "year": 2019,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/72a666d06c10ebc92323e029a4308da4/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/72a666d06c10ebc92323e029a4308da4/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Latin"
+    ]
   },
   {
     "artist": "Robert Plant & Alison Krauss",
     "album": "Raise the Roof",
-    "genre": "Country",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -2037,7 +2894,13 @@
     "releaseDate": "2021-11-19",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/a/0/46abd1516c7094a181b62aca729600f4.mp3?hdnea=exp=1783936610~acl=/api/1/1/4/6/a/0/46abd1516c7094a181b62aca729600f4.mp3*~data=user_id=0,application_id=42~hmac=d3c3cf35bef46d37899e8c9bed037a8a3e041b79250f51f300b11e9139502589",
     "year": 2021,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/b63b8b919fe0674c879915f1a9d95a20/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/b63b8b919fe0674c879915f1a9d95a20/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock",
+      "Americana",
+      "Folk",
+      "Country"
+    ]
   },
   {
     "artist": "Santigold",
@@ -2050,12 +2913,19 @@
     "releaseDate": "2008-05-09",
     "previewUrl": null,
     "year": 2008,
-    "artworkRemote": "https://archive.org/download/mbid-2777fbc5-70a4-3da0-b09a-72b80b4b7a5e/mbid-2777fbc5-70a4-3da0-b09a-72b80b4b7a5e-42850405522_thumb1200.jpg"
+    "artworkRemote": "https://archive.org/download/mbid-2777fbc5-70a4-3da0-b09a-72b80b4b7a5e/mbid-2777fbc5-70a4-3da0-b09a-72b80b4b7a5e-42850405522_thumb1200.jpg",
+    "genres": [
+      "Electronic",
+      "Indie Rock",
+      "Hip-Hop",
+      "New Wave",
+      "Rock"
+    ]
   },
   {
     "artist": "Santigold",
     "album": "Spirituals",
-    "genre": "Alternative",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": "Steven danced on stage with Santigold - concert at the Marquee Theater",
     "where": "Concert",
@@ -2063,12 +2933,19 @@
     "releaseDate": "2022-09-09",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/3/0/8b32eb4e560d2fc0c082925bdc8aeca9.mp3?hdnea=exp=1783936612~acl=/api/1/1/8/b/3/0/8b32eb4e560d2fc0c082925bdc8aeca9.mp3*~data=user_id=0,application_id=42~hmac=fff44a47d7e07d4664c1ad7b755d3940ab4cfaa58eb0fc4beebafc4876d04504",
     "year": 2022,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c7cad0e92d3f7e62d0d808b44438547a/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c7cad0e92d3f7e62d0d808b44438547a/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock",
+      "Electronic",
+      "Indie Rock",
+      "Pop",
+      "Alternative"
+    ]
   },
   {
     "artist": "Say Hi to Your Mom",
     "album": "Discosadness",
-    "genre": "Indie Pop",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": "Got as a 3 pack - discounted because lyric sheets were printed from the lead singer's home printer",
     "where": "Band Website",
@@ -2076,12 +2953,18 @@
     "releaseDate": "2002-08-06",
     "previewUrl": null,
     "year": 2002,
-    "artworkRemote": "https://archive.org/download/mbid-2d98b91e-9ad4-4d9a-a4d0-65df61391f57/mbid-2d98b91e-9ad4-4d9a-a4d0-65df61391f57-19828985177_thumb1200.jpg"
+    "artworkRemote": "https://archive.org/download/mbid-2d98b91e-9ad4-4d9a-a4d0-65df61391f57/mbid-2d98b91e-9ad4-4d9a-a4d0-65df61391f57-19828985177_thumb1200.jpg",
+    "genres": [
+      "Indie Rock",
+      "Lo-Fi",
+      "Rock",
+      "Indie Pop"
+    ]
   },
   {
     "artist": "Say Hi to Your Mom",
     "album": "Impeccable Blahs",
-    "genre": "Indie Pop",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": "Got as a 3 pack - discounted because lyric sheets were printed from the lead singer's home printer",
     "where": "Band Website",
@@ -2089,7 +2972,13 @@
     "releaseDate": "2006-07-25",
     "previewUrl": null,
     "year": 2006,
-    "artworkRemote": "https://archive.org/download/mbid-790f6c79-5e53-46f8-b75c-bb16f87fedae/mbid-790f6c79-5e53-46f8-b75c-bb16f87fedae-34789838347_thumb1200.jpg"
+    "artworkRemote": "https://archive.org/download/mbid-790f6c79-5e53-46f8-b75c-bb16f87fedae/mbid-790f6c79-5e53-46f8-b75c-bb16f87fedae-34789838347_thumb1200.jpg",
+    "genres": [
+      "Indie Rock",
+      "Lo-Fi",
+      "Rock",
+      "Indie Pop"
+    ]
   },
   {
     "artist": "Say Hi to Your Mom",
@@ -2102,7 +2991,10 @@
     "releaseDate": "2008-02-05",
     "previewUrl": null,
     "year": 2008,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d6/f2/12/d6f21246-6d2d-9b6d-c60a-1558391d3536/artwork.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d6/f2/12/d6f21246-6d2d-9b6d-c60a-1558391d3536/artwork.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Alternative"
+    ]
   },
   {
     "artist": "Screaming Females",
@@ -2115,12 +3007,16 @@
     "releaseDate": "2023-02-17",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/d/0/7fd56a45e1696d55f466ff8af894edd5.mp3?hdnea=exp=1783936616~acl=/api/1/1/7/f/d/0/7fd56a45e1696d55f466ff8af894edd5.mp3*~data=user_id=0,application_id=42~hmac=a05763e6cc5aa107a326bf00f7b5b042b943e8ad7fcc7d73a39ec72dcd943c1c",
     "year": 2023,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c04780e8da162686a8375748ddbb6976/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c04780e8da162686a8375748ddbb6976/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Indie Rock"
+    ]
   },
   {
     "artist": "Sigur Rós",
     "album": "Ágætis byrjun",
-    "genre": "Alternative",
+    "genre": "Post-Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -2128,12 +3024,19 @@
     "releaseDate": "1999-06-12",
     "previewUrl": null,
     "year": 1999,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f7/34/fd/f734fd6c-aeca-8052-825c-706d1c665a8b/190296941856.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f7/34/fd/f734fd6c-aeca-8052-825c-706d1c665a8b/190296941856.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Post-Rock",
+      "Alternative",
+      "Experimental",
+      "Ambient",
+      "Chamber Pop"
+    ]
   },
   {
     "artist": "Simon & Garfunkel",
     "album": "Simon & Garfunkel's Greatest Hits",
-    "genre": "Rock",
+    "genre": "Folk Rock",
     "purchased": null,
     "anecdote": "Facebook Marketplace purchase",
     "where": "Facebook Marketplace",
@@ -2141,12 +3044,19 @@
     "releaseDate": "1972-06-14",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/a/0/49a24942ccc576b4c263e76e6b091a3e.mp3?hdnea=exp=1783936617~acl=/api/1/1/4/9/a/0/49a24942ccc576b4c263e76e6b091a3e.mp3*~data=user_id=0,application_id=42~hmac=36d984f274972d202600b1e262af6917631467b4bead9244f06e3196a6e2e29a",
     "year": 1972,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c15e536573125f63d9f262b952d8de42/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c15e536573125f63d9f262b952d8de42/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Folk Rock",
+      "Rock",
+      "Pop",
+      "Singer-Songwriter",
+      "Blues"
+    ]
   },
   {
     "artist": "Six Organs of Admittance",
     "album": "Burning the Threshold",
-    "genre": "Pop",
+    "genre": "Folk",
     "purchased": null,
     "anecdote": "Adventure Challenge for our Anniversary - pick an album based ONLY on cover art",
     "where": "Stinkweeds",
@@ -2154,12 +3064,17 @@
     "releaseDate": "2017-02-24",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/f/0/d0feada674ee6f80705baf127af0561e.mp3?hdnea=exp=1783936619~acl=/api/1/1/d/0/f/0/d0feada674ee6f80705baf127af0561e.mp3*~data=user_id=0,application_id=42~hmac=604ac40dd88319908d5c88891b08bbff8977d629ba8c2375ce4f5ea6f637d503",
     "year": 2017,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/078942e69258349b1c4cdc37489e3185/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/078942e69258349b1c4cdc37489e3185/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Folk",
+      "Rock",
+      "Pop"
+    ]
   },
   {
     "artist": "Sleater Kinney",
     "album": "The Center Won't Hold",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -2167,7 +3082,12 @@
     "releaseDate": "2019-08-16",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/6/0/766d178f4d07638dd7adbc2e4be4be55.mp3?hdnea=exp=1783936620~acl=/api/1/1/7/6/6/0/766d178f4d07638dd7adbc2e4be4be55.mp3*~data=user_id=0,application_id=42~hmac=ae13f087869d18c411ca1208a5eb6dcedf52061b02c688f1610f5ac28e34ce3d",
     "year": 2019,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/aa614676a3be6684a64935145eabb015/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/aa614676a3be6684a64935145eabb015/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Alternative",
+      "Indie Pop"
+    ]
   },
   {
     "artist": "Smashing Pumpkins",
@@ -2180,7 +3100,14 @@
     "releaseDate": "2012-11-30",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/c/0/79c36ff8afd648935f1fd8d45a884cb8.mp3?hdnea=exp=1783936621~acl=/api/1/1/7/9/c/0/79c36ff8afd648935f1fd8d45a884cb8.mp3*~data=user_id=0,application_id=42~hmac=843be4f96ac9d9cb5355c19ec6ddad93f2e8ee2434b5057733f1b7e52cf394de",
     "year": 2012,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/eebc22076a527fa2ae9159a9b1b95649/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/eebc22076a527fa2ae9159a9b1b95649/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Rock",
+      "Grunge",
+      "Hard Rock",
+      "Dream Pop"
+    ]
   },
   {
     "artist": "Sons of Kemet",
@@ -2193,12 +3120,15 @@
     "releaseDate": "2021-05-14",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/8/0/488ff710290dfa98a04b653836ace83f.mp3?hdnea=exp=1783936622~acl=/api/1/1/4/8/8/0/488ff710290dfa98a04b653836ace83f.mp3*~data=user_id=0,application_id=42~hmac=58fe0592e189980e0774547fb1ac72f817e45444753ef22c69453f48b7cf0100",
     "year": 2021,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/8854720c2b96cb1ea41a19d148eed9a2/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/8854720c2b96cb1ea41a19d148eed9a2/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Jazz"
+    ]
   },
   {
     "artist": "Soul Asylum",
     "album": "Grave Dancers Union",
-    "genre": "Rock",
+    "genre": "Pop Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -2206,12 +3136,19 @@
     "releaseDate": "1992-10-06",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/4/0/ca4d9e310aa222b075e4fea3c452f6fe.mp3?hdnea=exp=1783936623~acl=/api/1/1/c/a/4/0/ca4d9e310aa222b075e4fea3c452f6fe.mp3*~data=user_id=0,application_id=42~hmac=cee453f1f12ee081c74b4a5aa8dc00959da3d961afcd1226d239f7200ecb34a6",
     "year": 1992,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/518b3872eb41d98ca9c78edf4e55c8f7/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/518b3872eb41d98ca9c78edf4e55c8f7/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Pop Rock",
+      "Alternative",
+      "Power Pop",
+      "Rock",
+      "Pop"
+    ]
   },
   {
     "artist": "Sparklehorse",
     "album": "Dreamt For Light Years in the Belly of a Mountain",
-    "genre": "Pop",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": "Boxset from VMP",
     "where": "VMP",
@@ -2219,12 +3156,19 @@
     "releaseDate": "2006-09-25",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/e/0/91e5d0b4b0de4e0bd34acd5878b0e225.mp3?hdnea=exp=1783936626~acl=/api/1/1/9/1/e/0/91e5d0b4b0de4e0bd34acd5878b0e225.mp3*~data=user_id=0,application_id=42~hmac=afdfff90f24f0ea721eca9921c5f52591846ff2fbd05a27d9150396845aefa41",
     "year": 2006,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/b036ac44b1954a084c3732d6994754e2/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/b036ac44b1954a084c3732d6994754e2/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Alternative",
+      "Dream Pop",
+      "Noise Pop",
+      "Rock"
+    ]
   },
   {
     "artist": "Sparklehorse",
     "album": "Good Morning Spider",
-    "genre": "Pop",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": "Boxset from VMP",
     "where": "VMP",
@@ -2232,12 +3176,18 @@
     "releaseDate": "1999-01-28",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/6/0/9861e4f72743a7327844bfbd0043cad8.mp3?hdnea=exp=1783936628~acl=/api/1/1/9/8/6/0/9861e4f72743a7327844bfbd0043cad8.mp3*~data=user_id=0,application_id=42~hmac=eacf139969758d908ae701d54a0d8a86966e7b132c35bcfbd4350c796a77344e",
     "year": 1999,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/7434b5d93ae2c36c1a3599fe0b6b2862/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/7434b5d93ae2c36c1a3599fe0b6b2862/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Alternative",
+      "Rock",
+      "Pop"
+    ]
   },
   {
     "artist": "Sparklehorse",
     "album": "It's a Wonderful Life",
-    "genre": "Rock",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": "Boxset from VMP",
     "where": "VMP",
@@ -2245,12 +3195,17 @@
     "releaseDate": "2019-05-10",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/a/0/5fad80a08550ddd38eb754844715c237.mp3?hdnea=exp=1783936625~acl=/api/1/1/5/f/a/0/5fad80a08550ddd38eb754844715c237.mp3*~data=user_id=0,application_id=42~hmac=ce0c287cb52af31b5e5dc812adfd35a207c9e2681d488d4e77137582cfeb6cc0",
     "year": 2019,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/0b56a82c3f7dc0afa3cf5581a3883527/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/0b56a82c3f7dc0afa3cf5581a3883527/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Rock",
+      "Lo-Fi"
+    ]
   },
   {
     "artist": "Sparklehorse",
     "album": "Vivadixiesubmarinetransmissionplot",
-    "genre": "Rock",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": "Boxset from VMP",
     "where": "VMP",
@@ -2258,12 +3213,17 @@
     "releaseDate": "1995-09-14",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/2/0/5823355ca3bbfc014b8a1a3650d242e0.mp3?hdnea=exp=1783936624~acl=/api/1/1/5/8/2/0/5823355ca3bbfc014b8a1a3650d242e0.mp3*~data=user_id=0,application_id=42~hmac=d92896295fffa752c50ae446fbdc11b01c578ab2761bc2c7d7b68d814846a29b",
     "year": 1995,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/4d72d0f75b4b7b48452a668d0d5cc1c6/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/4d72d0f75b4b7b48452a668d0d5cc1c6/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Alternative",
+      "Rock"
+    ]
   },
   {
     "artist": "Speedy Ortiz",
     "album": "Major Arcana",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -2271,12 +3231,17 @@
     "releaseDate": "2013-07-08",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/7/0/0/6708e0b21ae4648e187b02c43c73c3cb.mp3?hdnea=exp=1783936629~acl=/api/1/1/6/7/0/0/6708e0b21ae4648e187b02c43c73c3cb.mp3*~data=user_id=0,application_id=42~hmac=a3619abe263519bd40840da644a69b98780453a149ef98d6e36b3a2c8bd854a8",
     "year": 2013,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/e8e10b555d58017a3c9650dc0d5d1b21/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/e8e10b555d58017a3c9650dc0d5d1b21/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Spiritualized",
     "album": "Everything was Beautiful",
-    "genre": "Alternative",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": "Pre-ordered, album made during COVID",
     "where": "Band Website",
@@ -2284,7 +3249,12 @@
     "releaseDate": "2022-04-22",
     "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/c9/12/94/c9129412-ce4a-971f-12dd-8528714631ce/mzaf_15678016344112479295.plus.aac.p.m4a",
     "year": 2022,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/53/56/df/5356dfe7-4516-b315-bd85-f8ea7fca5412/196626751157.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/53/56/df/5356dfe7-4516-b315-bd85-f8ea7fca5412/196626751157.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Rock",
+      "Space Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Spiritualized",
@@ -2297,7 +3267,10 @@
     "releaseDate": "2009-11-27",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/0/0/a70be123d591fdb3938a75b329baa5f5.mp3?hdnea=exp=1783936630~acl=/api/1/1/a/7/0/0/a70be123d591fdb3938a75b329baa5f5.mp3*~data=user_id=0,application_id=42~hmac=a6ee94e84173dcc7f55f82544fd2067d93747a6c4008699099dc48cc619f0138",
     "year": 2009,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/2e9ffa8fbba953848c3b73b02cc3a1f6/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/2e9ffa8fbba953848c3b73b02cc3a1f6/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative"
+    ]
   },
   {
     "artist": "Spiritualized",
@@ -2310,12 +3283,15 @@
     "releaseDate": "2008-05-26",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/1/0/3d191ee0a735fdeb21f92fb063c24ee1.mp3?hdnea=exp=1783936632~acl=/api/1/1/3/d/1/0/3d191ee0a735fdeb21f92fb063c24ee1.mp3*~data=user_id=0,application_id=42~hmac=9cf61fab4cced7d2a83554068d34559c17f42f95c9ece3657a735daafaec25a4",
     "year": 2008,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/0a1abf9b318cda30614be9e607aec7d1/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/0a1abf9b318cda30614be9e607aec7d1/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative"
+    ]
   },
   {
     "artist": "Spiritualized",
     "album": "Sweet Heart, Sweet Light",
-    "genre": "Alternative",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -2323,12 +3299,18 @@
     "releaseDate": "2012-01-01",
     "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9f/d6/40/9fd6408f-4141-1a0d-3d20-32cee8bc5e3d/mzaf_14504471720913483838.plus.aac.p.m4a",
     "year": 2012,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/c8/be/05/c8be0592-ae4f-9a2a-73a7-3d2147de1bdc/886446283166.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/c8/be/05/c8be0592-ae4f-9a2a-73a7-3d2147de1bdc/886446283166.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Rock",
+      "Psychedelic",
+      "Space Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Squid",
     "album": "Cowards",
-    "genre": "Alternative",
+    "genre": "Art Rock",
     "purchased": null,
     "anecdote": null,
     "where": "Stinkweeds",
@@ -2336,7 +3318,13 @@
     "releaseDate": "2025-02-07",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/d/7/0/cd7009967c8176359b15b7436ad6ca90.mp3?hdnea=exp=1783936633~acl=/api/1/1/c/d/7/0/cd7009967c8176359b15b7436ad6ca90.mp3*~data=user_id=0,application_id=42~hmac=ffe0bb75e1af8112fe2ba15f6a1bffdb4ba484402a865c9232ad91dc87ed5568",
     "year": 2025,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/01268ea51be2180c59938af8d90a1aed/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/01268ea51be2180c59938af8d90a1aed/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Art Rock",
+      "Experimental",
+      "Post-Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Stevie Nicks",
@@ -2349,7 +3337,14 @@
     "releaseDate": "1981-07-27",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/1/0/701e8a1d9324120b327aa542c39ae52a.mp3?hdnea=exp=1783936635~acl=/api/1/1/7/0/1/0/701e8a1d9324120b327aa542c39ae52a.mp3*~data=user_id=0,application_id=42~hmac=6e9cb81cc9874e014bd10c1f8310cc5bc2ca2c4ea73816424eeb66ec703800ff",
     "year": 1981,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/6ff23019f5d481542c19706995c7980c/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/6ff23019f5d481542c19706995c7980c/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock",
+      "Pop Rock",
+      "Blues Rock",
+      "Soft Rock",
+      "Singer-Songwriter"
+    ]
   },
   {
     "artist": "Stevie Ray Vaughan",
@@ -2362,7 +3357,10 @@
     "releaseDate": "2013-01-25",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/4/0/c84e09594406ff0e64da2f29e484650e.mp3?hdnea=exp=1783936636~acl=/api/1/1/c/8/4/0/c84e09594406ff0e64da2f29e484650e.mp3*~data=user_id=0,application_id=42~hmac=739c19a14ff09befdd92eff128af69b33bc3f6983ccc5ab31019b3a2a26fa6ba",
     "year": 2013,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/dd0ffcb12349bc30351037441a20bacf/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/dd0ffcb12349bc30351037441a20bacf/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock"
+    ]
   },
   {
     "artist": "Stone Temple Pilots",
@@ -2375,12 +3373,15 @@
     "releaseDate": "1999-10-08",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/5/f/0/35f0d3ff1ac65e331e3e9a188837eb3d.mp3?hdnea=exp=1783936637~acl=/api/1/1/3/5/f/0/35f0d3ff1ac65e331e3e9a188837eb3d.mp3*~data=user_id=0,application_id=42~hmac=9cb52f529feca1394cf167e869e67e80c6635e2342e79c88e5a386b068558664",
     "year": 1999,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a8cc72a0902f0f44394533d8ea107b29/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a8cc72a0902f0f44394533d8ea107b29/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Pop"
+    ]
   },
   {
     "artist": "Sylvan Esso",
     "album": "No Rules Sandy",
-    "genre": "Alternative",
+    "genre": "Electronic",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -2388,7 +3389,14 @@
     "releaseDate": "2022-08-12",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/6/0/9d67136a0e0ece7c06a7ae5b30bfbd9b.mp3?hdnea=exp=1783936638~acl=/api/1/1/9/d/6/0/9d67136a0e0ece7c06a7ae5b30bfbd9b.mp3*~data=user_id=0,application_id=42~hmac=3b3d36ae0a8ac95c9a72044ba85a8df6c963d9b67ec0c0d5bdd84dc568bc8e62",
     "year": 2022,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/dc87e2c176c2689ec6678ac1932db5fd/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/dc87e2c176c2689ec6678ac1932db5fd/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Electronic",
+      "Indie Pop",
+      "Indie Rock",
+      "Pop",
+      "Rock"
+    ]
   },
   {
     "artist": "T. Rex",
@@ -2401,7 +3409,11 @@
     "releaseDate": "2016-10-25",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/6/0/d9668d8a95000b73c6002972c4e3dc99.mp3?hdnea=exp=1783936639~acl=/api/1/1/d/9/6/0/d9668d8a95000b73c6002972c4e3dc99.mp3*~data=user_id=0,application_id=42~hmac=de62ff3636f7ca05073b04fa48ea4c225b151982aeeae94ddd77e00bdb26d91d",
     "year": 2016,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f7f9f61d5fe46368056ff4b5491f607b/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f7f9f61d5fe46368056ff4b5491f607b/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock",
+      "Pop Rock"
+    ]
   },
   {
     "artist": "The Beatles",
@@ -2414,12 +3426,19 @@
     "releaseDate": "2015-12-24",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/a/0/5faae1b86de34c368e5369d2f4c24cc9.mp3?hdnea=exp=1783936640~acl=/api/1/1/5/f/a/0/5faae1b86de34c368e5369d2f4c24cc9.mp3*~data=user_id=0,application_id=42~hmac=4714539cfe6b99ee799cb1d7144c63f926656d6a26c0b3cdf46410df33a45a8e",
     "year": 2015,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/fcf05300b7c17ec77a6d01028a4bef61/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/fcf05300b7c17ec77a6d01028a4bef61/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock",
+      "Pop Rock",
+      "Pop",
+      "Classic Rock",
+      "Blues"
+    ]
   },
   {
     "artist": "The Black Angels",
     "album": "Directions to See a Ghost",
-    "genre": "Rock",
+    "genre": "Psychedelic",
     "purchased": null,
     "anecdote": null,
     "where": "ZIA Records",
@@ -2427,7 +3446,11 @@
     "releaseDate": "2008-04-15",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/5/0/c15d7029b2468ee2a1534496d9cbf6c4.mp3?hdnea=exp=1783936641~acl=/api/1/1/c/1/5/0/c15d7029b2468ee2a1534496d9cbf6c4.mp3*~data=user_id=0,application_id=42~hmac=b66fc47bb96d286f74461432d370eff520911023efac7ff9e81afbfa2c664e5e",
     "year": 2008,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c6f3ce0cecbf8ab36563d349edf9612e/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c6f3ce0cecbf8ab36563d349edf9612e/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Psychedelic",
+      "Rock"
+    ]
   },
   {
     "artist": "The Comet it Coming",
@@ -2440,12 +3463,15 @@
     "releaseDate": "2022-09-23",
     "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/0c/12/010c12f5-02ba-306f-e562-3b8bc27c8ab0/mzaf_8037058288531070417.plus.aac.p.m4a",
     "year": 2022,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e8/0b/15/e80b1567-face-82a2-a7ef-91b50964784f/22UMGIM77927.rgb.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e8/0b/15/e80b1567-face-82a2-a7ef-91b50964784f/22UMGIM77927.rgb.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Electronic"
+    ]
   },
   {
     "artist": "The Cranberries",
     "album": "No Need to Argue",
-    "genre": "Rock",
+    "genre": "Alternative",
     "purchased": null,
     "anecdote": null,
     "where": "Stinkweeds",
@@ -2453,12 +3479,19 @@
     "releaseDate": "2025-08-15",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/3/d/0/f3d386599b71dd61d5307a4732990a12.mp3?hdnea=exp=1783936643~acl=/api/1/1/f/3/d/0/f3d386599b71dd61d5307a4732990a12.mp3*~data=user_id=0,application_id=42~hmac=fc00cbe5743616ec0c7852c891828cd1aaf4de93e4bb68a740bf56e59bc36307",
     "year": 2025,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/3cb8a08f542ee1a6961b4e5ce5248393/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/3cb8a08f542ee1a6961b4e5ce5248393/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Rock",
+      "Pop Rock",
+      "Blues",
+      "Electronic"
+    ]
   },
   {
     "artist": "The Decemberists",
     "album": "As it Ever Was, So it Will be Again",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": "Concert at the Van Buren with Lauren",
     "where": "Concert",
@@ -2466,12 +3499,16 @@
     "releaseDate": "2024-06-14",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/4/0/6b4be4f852c734e2f385193bb71e8c3a.mp3?hdnea=exp=1783936644~acl=/api/1/1/6/b/4/0/6b4be4f852c734e2f385193bb71e8c3a.mp3*~data=user_id=0,application_id=42~hmac=f9ec5bbcec2498a8f5f2f64f03c0ac52b22cd5f9abbea914748d161d3a2a6999",
     "year": 2024,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a597ef991e7681969fc2225eb76cbd62/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a597ef991e7681969fc2225eb76cbd62/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "The Decemberists",
     "album": "Castaways and Cutouts",
-    "genre": "Rock",
+    "genre": "Indie Folk",
     "purchased": null,
     "anecdote": "Concert at the Van Buren with Lauren",
     "where": "Concert",
@@ -2479,7 +3516,14 @@
     "releaseDate": "2009-05-01",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/d/0/addb1676e7cebe4ce38f558d66e3face.mp3?hdnea=exp=1783936645~acl=/api/1/1/a/d/d/0/addb1676e7cebe4ce38f558d66e3face.mp3*~data=user_id=0,application_id=42~hmac=44373f7d25d88d41ec77de33492a6b91d63233c78e9020297b94d1e8c0bbc894",
     "year": 2009,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/76fe125f16fa36195dd7db104080de3c/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/76fe125f16fa36195dd7db104080de3c/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Folk",
+      "Rock",
+      "Folk Rock",
+      "Indie Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "The Doors",
@@ -2492,12 +3536,15 @@
     "releaseDate": "1967-01-04",
     "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3d/cd/ce/3dcdceab-7458-a9dd-7c3f-72b69a9fffc6/mzaf_9831581320710671416.plus.aac.p.m4a",
     "year": 1967,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ba/a8/24/baa82439-491f-62e9-0c5f-bc1180b63a95/603497868124.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ba/a8/24/baa82439-491f-62e9-0c5f-bc1180b63a95/603497868124.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Rock"
+    ]
   },
   {
     "artist": "The Doors",
     "album": "The Doors",
-    "genre": "Rock",
+    "genre": "Psychedelic",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -2505,12 +3552,19 @@
     "releaseDate": "1967-01-04",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/6/0/2f638f31edbc34cb74b9b62357eef38e.mp3?hdnea=exp=1783936647~acl=/api/1/1/2/f/6/0/2f638f31edbc34cb74b9b62357eef38e.mp3*~data=user_id=0,application_id=42~hmac=cf60003e810155cfe459a924a291f8cdb0cea500589ad5770d66d00868c44d19",
     "year": 1967,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/0c9aa34d47d60e1e3193bc03eb9591eb/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/0c9aa34d47d60e1e3193bc03eb9591eb/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Psychedelic",
+      "Rock",
+      "Blues Rock",
+      "Classic Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "The Kills",
     "album": "God Games",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": "Concert at the Van Buren",
     "where": "Concert",
@@ -2518,12 +3572,17 @@
     "releaseDate": "2023-10-27",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/b/0/6eb4160f25ccee4928454ec3f1c03944.mp3?hdnea=exp=1783936648~acl=/api/1/1/6/e/b/0/6eb4160f25ccee4928454ec3f1c03944.mp3*~data=user_id=0,application_id=42~hmac=467258fc0ae75e383401758e25fa274526a0c8817a029cca7aa95aecd2d14a4e",
     "year": 2023,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/b980c2f8159adc3ea5d183a4306cd4f5/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/b980c2f8159adc3ea5d183a4306cd4f5/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "The Magnetic Fields",
     "album": "69 Love Songs",
-    "genre": "Alternative",
+    "genre": "Indie Pop",
     "purchased": null,
     "anecdote": null,
     "where": "Amazon",
@@ -2531,12 +3590,19 @@
     "releaseDate": "2007-02-10",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/b/7/0/9b7858d48b3e178d9073756008cbb72a.mp3?hdnea=exp=1783936649~acl=/api/1/1/9/b/7/0/9b7858d48b3e178d9073756008cbb72a.mp3*~data=user_id=0,application_id=42~hmac=d6338d52e9009759b60298f1171824c5c0224e018277b88ee1d1dec08ae239e3",
     "year": 2007,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c97fa3e2bf006b0e48050a85dc98460e/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c97fa3e2bf006b0e48050a85dc98460e/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Pop",
+      "Chamber Pop",
+      "Electronic",
+      "Indie Folk",
+      "Synth-Pop"
+    ]
   },
   {
     "artist": "The New Pornographers",
     "album": "Continue as a Guest",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -2544,12 +3610,16 @@
     "releaseDate": "2023-03-31",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/f/6/0/bf661faaea895cce10e8efb0a18c7a90.mp3?hdnea=exp=1783936650~acl=/api/1/1/b/f/6/0/bf661faaea895cce10e8efb0a18c7a90.mp3*~data=user_id=0,application_id=42~hmac=d9c03fcacc502a1e3ba0fd0c72805db2b45e0924a11a0f2f080281edc5402fec",
     "year": 2023,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/ffac3d63b17f64f16b463e85281237f0/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/ffac3d63b17f64f16b463e85281237f0/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "The Postal Service",
     "album": "Give Up",
-    "genre": "Alternative",
+    "genre": "Electronic",
     "purchased": null,
     "anecdote": "Bought with David & Randi when they were in town for Innings Fest concert",
     "where": "Stinkweeds",
@@ -2557,12 +3627,19 @@
     "releaseDate": "2003-02-19",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/a/0/d9a3e61ef8764328e7d615aa03e1565a.mp3?hdnea=exp=1783936652~acl=/api/1/1/d/9/a/0/d9a3e61ef8764328e7d615aa03e1565a.mp3*~data=user_id=0,application_id=42~hmac=db27ec208a2e596e16190c8e460d14d52bb072a88d84427268cc75a52deacf38",
     "year": 2003,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f76bf1ef785c32124876af08f2105f2c/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/f76bf1ef785c32124876af08f2105f2c/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Electronic",
+      "Indie Pop",
+      "Synth-Pop",
+      "Indie",
+      "Indie Rock"
+    ]
   },
   {
     "artist": "The Replacements",
     "album": "Hootenanny",
-    "genre": "Rock",
+    "genre": "Alternative",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -2570,12 +3647,19 @@
     "releaseDate": "1983-04-29",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/8/0/ca8ff12bee3df5a3c63ee3eeb5ebd8df.mp3?hdnea=exp=1783936653~acl=/api/1/1/c/a/8/0/ca8ff12bee3df5a3c63ee3eeb5ebd8df.mp3*~data=user_id=0,application_id=42~hmac=76a5885db4d19b1ff8a237e784d2245255de52fdf2e39bfc376c7e4b0e661f3f",
     "year": 1983,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/2f97a469f983fcae01e6ea8022c1aa81/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/2f97a469f983fcae01e6ea8022c1aa81/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Alternative",
+      "Garage Rock",
+      "Indie Rock",
+      "Pop Rock",
+      "Punk"
+    ]
   },
   {
     "artist": "The Strokes",
     "album": "Room On Fire",
-    "genre": "Pop",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -2583,12 +3667,18 @@
     "releaseDate": "2003-10-28",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/f/0/7af6beef2b22fe8e0b01df671636c12f.mp3?hdnea=exp=1783936654~acl=/api/1/1/7/a/f/0/7af6beef2b22fe8e0b01df671636c12f.mp3*~data=user_id=0,application_id=42~hmac=f496855e1ec795647b402b4399863e4c26c0d92d9184166a541c2fe3c3a0f1b6",
     "year": 2003,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/3d1246b483aefa9bd0bcd07dfc926be8/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/3d1246b483aefa9bd0bcd07dfc926be8/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Rock",
+      "Alternative",
+      "Pop"
+    ]
   },
   {
     "artist": "The Tallest Man on Earth",
     "album": "Henry St.",
-    "genre": "Alternative",
+    "genre": "Folk",
     "purchased": "2026-05-01",
     "anecdote": "Gifted to Steven while away from home on the PCT",
     "where": "Band Website",
@@ -2596,12 +3686,17 @@
     "releaseDate": "2023-04-14",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/7/0/0d798ed5574d7a547837b4ff295a51b7.mp3?hdnea=exp=1783936656~acl=/api/1/1/0/d/7/0/0d798ed5574d7a547837b4ff295a51b7.mp3*~data=user_id=0,application_id=42~hmac=88e90d68ca7c752e159538875c72c9c70442d679962f2e55f43d62fb32f0658b",
     "year": 2023,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/dc7718679b9f4095ec7b8a7e5f481cf7/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/dc7718679b9f4095ec7b8a7e5f481cf7/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Folk",
+      "Indie Folk",
+      "Alternative"
+    ]
   },
   {
     "artist": "The Tallest Man on Earth",
     "album": "I Love You. It's a Fever Dream",
-    "genre": "Pop",
+    "genre": "Folk",
     "purchased": "2026-05-01",
     "anecdote": "Gifted to Steven while away from home on the PCT",
     "where": "Band Website",
@@ -2609,12 +3704,19 @@
     "releaseDate": "2019-04-19",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/8/0/ab8d77f4527c2b1014f03b26f67e9a9d.mp3?hdnea=exp=1783936655~acl=/api/1/1/a/b/8/0/ab8d77f4527c2b1014f03b26f67e9a9d.mp3*~data=user_id=0,application_id=42~hmac=67ae81996625c86e2b2f13f015ba351a13fa1c9769ba7ef2211d4d62c347de80",
     "year": 2019,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/ab6ba0bb5b398789880a41dd1201fa58/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/ab6ba0bb5b398789880a41dd1201fa58/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Folk",
+      "Indie Folk",
+      "Indie Rock",
+      "Rock",
+      "Pop"
+    ]
   },
   {
     "artist": "The Unicorns",
     "album": "Who Will Cut Our Hair When We're Gone",
-    "genre": "Alternative",
+    "genre": "Lo-Fi",
     "purchased": null,
     "anecdote": null,
     "where": "Amazon",
@@ -2622,12 +3724,19 @@
     "releaseDate": "2004-11-22",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/9/0/c09cbf4bf9496b28fa46be184b7f8ea4.mp3?hdnea=exp=1783936657~acl=/api/1/1/c/0/9/0/c09cbf4bf9496b28fa46be184b7f8ea4.mp3*~data=user_id=0,application_id=42~hmac=eaa2437eb1b5a515d11eef7c8c858afbda992d1c659a3485caf9aced3eab86a9",
     "year": 2004,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/466868580a0317720cde15b63cae4520/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/466868580a0317720cde15b63cae4520/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Lo-Fi",
+      "Indie Rock",
+      "Rock",
+      "Indie",
+      "Alternative"
+    ]
   },
   {
     "artist": "The Weakerthans",
     "album": "Reconstruction Site",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": "2026-02-01",
     "anecdote": "Bought for Steven's 41 birthday",
     "where": "Band Website",
@@ -2635,7 +3744,13 @@
     "releaseDate": "2008-01-29",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/8/0/fe8a950b3a6dbd6ae63a5ce77950c8eb.mp3?hdnea=exp=1783936658~acl=/api/1/1/f/e/8/0/fe8a950b3a6dbd6ae63a5ce77950c8eb.mp3*~data=user_id=0,application_id=42~hmac=073a3e41376a69959746f7c50e199d2ca283f76933e108583186cacd412ffafa",
     "year": 2008,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a7c72f0b285b8747192f36c8dc9e1beb/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/a7c72f0b285b8747192f36c8dc9e1beb/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Post-Punk",
+      "Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "The Zillertal Band",
@@ -2648,12 +3763,15 @@
     "releaseDate": "1996-07-05",
     "previewUrl": null,
     "year": 1996,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fe/8f/49/fe8f49f1-afa1-f233-2ab2-0088971347c8/887845202246.png/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fe/8f/49/fe8f49f1-afa1-f233-2ab2-0088971347c8/887845202246.png/1200x1200bb.jpg",
+    "genres": [
+      "Polka"
+    ]
   },
   {
     "artist": "Thou",
     "album": "A Primer of Holy Words",
-    "genre": "Metal",
+    "genre": "Indie",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -2661,12 +3779,18 @@
     "releaseDate": "2020-08-14",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/f/0/04f44c0cc3921ca0fa661fe0fd0759cb.mp3?hdnea=exp=1783936660~acl=/api/1/1/0/4/f/0/04f44c0cc3921ca0fa661fe0fd0759cb.mp3*~data=user_id=0,application_id=42~hmac=f38b3d215caa0cf3bb1383698d4ff4b13bb55dfb62cf74882198c84444c7cf8e",
     "year": 2020,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/2d288ee746fb505af684c9a23bf164e0/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/2d288ee746fb505af684c9a23bf164e0/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie",
+      "Metal",
+      "Punk",
+      "Sludge Metal"
+    ]
   },
   {
     "artist": "Todd Rundgren",
     "album": "The Ever Popular Tortured Artist Effect",
-    "genre": "Rock",
+    "genre": "Art Rock",
     "purchased": null,
     "anecdote": "Christmas Present from Roye",
     "where": "Gift",
@@ -2674,12 +3798,18 @@
     "releaseDate": "1982-12-30",
     "previewUrl": null,
     "year": 1982,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f5/2e/ae/f52eae1c-6539-a575-c705-00b62a1f9d47/603497879274.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f5/2e/ae/f52eae1c-6539-a575-c705-00b62a1f9d47/603497879274.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Art Rock",
+      "Power Pop",
+      "Prog Rock",
+      "Rock"
+    ]
   },
   {
     "artist": "Trampled by Turtles",
     "album": "Alpenglow",
-    "genre": "Folk",
+    "genre": "Bluegrass",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -2687,12 +3817,16 @@
     "releaseDate": "2022-10-28",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/7/6/0/876eeaa308b5928e32a6d96a6eabfdad.mp3?hdnea=exp=1783936662~acl=/api/1/1/8/7/6/0/876eeaa308b5928e32a6d96a6eabfdad.mp3*~data=user_id=0,application_id=42~hmac=4bc83aca497f812773c293e150084cc11a36de5bde2e48f3b8c07b69ccd036f8",
     "year": 2022,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/541b81ed3ab663303531f75ebf3b0983/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/541b81ed3ab663303531f75ebf3b0983/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Bluegrass",
+      "Folk"
+    ]
   },
   {
     "artist": "Trampled by Turtles",
     "album": "Life Is Good on the Open Road",
-    "genre": "Alternative",
+    "genre": "Bluegrass",
     "purchased": null,
     "anecdote": "Adventure Challenge for our Anniversary - pick an album based ONLY on cover art",
     "where": "Stinkweeds",
@@ -2700,12 +3834,16 @@
     "releaseDate": "2018-05-04",
     "previewUrl": null,
     "year": 2018,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0f/82/29/0f822930-fc5f-a81a-b3b5-411420deeb4b/192562116449.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0f/82/29/0f822930-fc5f-a81a-b3b5-411420deeb4b/192562116449.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Bluegrass",
+      "Alternative"
+    ]
   },
   {
     "artist": "Truth Club",
     "album": "Running From the Chase",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -2713,12 +3851,16 @@
     "releaseDate": "2023-10-06",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/7/0/f673294c4c4c9d67706d3b71c32f7ae6.mp3?hdnea=exp=1783936664~acl=/api/1/1/f/6/7/0/f673294c4c4c9d67706d3b71c32f7ae6.mp3*~data=user_id=0,application_id=42~hmac=0b6d2667396e7913fc4ecef0ef16863024184b6d9d2f702e4340f929098ba31a",
     "year": 2023,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/61d5b8870c5318511023a808ff4cc832/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/61d5b8870c5318511023a808ff4cc832/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Tubes",
     "album": "The Completion Backward Principle",
-    "genre": "Rock",
+    "genre": "New Wave",
     "purchased": null,
     "anecdote": "Purchased at HooDoo Records (USED) in Yucca Valley, CA - night run in Joshua Tree Nat. Park",
     "where": "HooDoo Records",
@@ -2726,12 +3868,18 @@
     "releaseDate": "2007-06-05",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/0/2/0/0023bcd8c284f01585e7db51bacffa91.mp3?hdnea=exp=1783936665~acl=/api/1/1/0/0/2/0/0023bcd8c284f01585e7db51bacffa91.mp3*~data=user_id=0,application_id=42~hmac=ad20cd676ba8b279eb1dac043571ad92afa58b0b59b47d6417e10475c703fe55",
     "year": 2007,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/d169ac0cb1afdfb396b07197ba2bc361/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/d169ac0cb1afdfb396b07197ba2bc361/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "New Wave",
+      "Pop Rock",
+      "Hard Rock",
+      "Rock"
+    ]
   },
   {
     "artist": "Tune Yards",
     "album": "I Can Feel You Creep into my Private Life",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": "Stinkweeds",
@@ -2739,12 +3887,18 @@
     "releaseDate": "2018-01-19",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/9/0/4b91ba68096f10f4859f2b523df3161a.mp3?hdnea=exp=1783936666~acl=/api/1/1/4/b/9/0/4b91ba68096f10f4859f2b523df3161a.mp3*~data=user_id=0,application_id=42~hmac=3e9dda2a0ca67c44dc68a60b6be88fcefe76b6814c7693ec815b88f25c84ad44",
     "year": 2018,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/e9090942b4661a20b038b8be2fd15cfb/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/e9090942b4661a20b038b8be2fd15cfb/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Pop Rock",
+      "Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Ty Segall",
     "album": "Hello, Hi",
-    "genre": "Alternative",
+    "genre": "Indie Rock",
     "purchased": null,
     "anecdote": null,
     "where": null,
@@ -2752,7 +3906,14 @@
     "releaseDate": "2022-04-25",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/5/0/ce53d43ec0a3dafd73ffe65b524e0a69.mp3?hdnea=exp=1783936667~acl=/api/1/1/c/e/5/0/ce53d43ec0a3dafd73ffe65b524e0a69.mp3*~data=user_id=0,application_id=42~hmac=0a36d4d1545c86661507db650b303352bf3bbf129b1959bd1a1fae74be4d480a",
     "year": 2022,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/125b07b62784621229bb45ab243430e4/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/125b07b62784621229bb45ab243430e4/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Indie Rock",
+      "Psychedelic",
+      "Indie Pop",
+      "Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Various",
@@ -2765,7 +3926,10 @@
     "releaseDate": "2013-11-01",
     "previewUrl": null,
     "year": 2013,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/2b/55/5f/2b555f18-58f2-019f-744b-339241fc3b66/075597957570.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/2b/55/5f/2b555f18-58f2-019f-744b-339241fc3b66/075597957570.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Soundtrack"
+    ]
   },
   {
     "artist": "Various",
@@ -2778,12 +3942,15 @@
     "releaseDate": "2010-08-10",
     "previewUrl": null,
     "year": 2010,
-    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/f6/ec/54f6ecbc-df3f-b1d4-3282-08d5dd4454db/10ABKIM00048.rgb.jpg/1200x1200bb.jpg"
+    "artworkRemote": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/f6/ec/54f6ecbc-df3f-b1d4-3282-08d5dd4454db/10ABKIM00048.rgb.jpg/1200x1200bb.jpg",
+    "genres": [
+      "Soundtrack"
+    ]
   },
   {
     "artist": "Various",
     "album": "The Life Aquatic with Steve Zissou",
-    "genre": "Films/games",
+    "genre": "Soundtrack",
     "purchased": null,
     "anecdote": null,
     "where": "Stinkweeds",
@@ -2791,12 +3958,19 @@
     "releaseDate": "2007-07-02",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/7/0/ed703e2d505acc97a5f0ddd42fbe5f26.mp3?hdnea=exp=1783936670~acl=/api/1/1/e/d/7/0/ed703e2d505acc97a5f0ddd42fbe5f26.mp3*~data=user_id=0,application_id=42~hmac=c5859211c10b3cd60287f3d86a87270b6ea6af87bb00cb8c34b435d7b8e89c35",
     "year": 2007,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/2e100885def4d0f5c2d3bf87a74a30ce/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/2e100885def4d0f5c2d3bf87a74a30ce/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Soundtrack",
+      "Experimental",
+      "Electronic",
+      "Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Wednesday",
     "album": "Twin Plagues",
-    "genre": "Alternative",
+    "genre": "Shoegaze",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -2804,7 +3978,14 @@
     "releaseDate": "2021-08-13",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/8/0/9a8b353c64a42d47b126994ae090647c.mp3?hdnea=exp=1783936671~acl=/api/1/1/9/a/8/0/9a8b353c64a42d47b126994ae090647c.mp3*~data=user_id=0,application_id=42~hmac=8d5cb51954de2d3738da012ab51f53497ce58108bfd64296030283037e4c7a2c",
     "year": 2021,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/567c7b1085941a64c4850a38a1b8cac1/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/567c7b1085941a64c4850a38a1b8cac1/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Shoegaze",
+      "Indie",
+      "Lo-Fi",
+      "Rock",
+      "Alt-Country"
+    ]
   },
   {
     "artist": "Weezer",
@@ -2817,12 +3998,15 @@
     "releaseDate": "1994-05-10",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/d/6/0/2d696bc4cf02d230260da111d1df83eb.mp3?hdnea=exp=1783936672~acl=/api/1/1/2/d/6/0/2d696bc4cf02d230260da111d1df83eb.mp3*~data=user_id=0,application_id=42~hmac=5f6e7d199b6c59e44d8f8b462914b092508d83130f2af17cff2094961fa86699",
     "year": 1994,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/638ad930e4f20376e8a2851d9c41be00/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/638ad930e4f20376e8a2851d9c41be00/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock"
+    ]
   },
   {
     "artist": "Wells Fargo",
     "album": "Watch Out",
-    "genre": "Alternative",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": null,
     "where": "VMP",
@@ -2830,7 +4014,11 @@
     "releaseDate": "2017-01-20",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/e/0/11ee588d5483fdae27d884e24f201b46.mp3?hdnea=exp=1783936673~acl=/api/1/1/1/1/e/0/11ee588d5483fdae27d884e24f201b46.mp3*~data=user_id=0,application_id=42~hmac=f06789f1b912db4034e8885becd056471258de764a7d5880e97d6f32cd72d1b5",
     "year": 2017,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/394fbd2811d9f2a784a373ffd19a92c0/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/394fbd2811d9f2a784a373ffd19a92c0/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock",
+      "Alternative"
+    ]
   },
   {
     "artist": "Willie Nelson",
@@ -2843,12 +4031,15 @@
     "releaseDate": "2005-08-30",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/2/0/e72c3f38caf4fcd5122be984b7f6b291.mp3?hdnea=exp=1783936674~acl=/api/1/1/e/7/2/0/e72c3f38caf4fcd5122be984b7f6b291.mp3*~data=user_id=0,application_id=42~hmac=fd83eafdb977894c36ca2d36ad90eef91a3ba6070c0e5e00a8e7c917523607f8",
     "year": 2005,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/66f953f690299b40edad819e5b5fde2f/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/66f953f690299b40edad819e5b5fde2f/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Country"
+    ]
   },
   {
     "artist": "Yo La Tengo",
     "album": "I can Hear the heart beating as One",
-    "genre": "Alternative",
+    "genre": "Rock",
     "purchased": null,
     "anecdote": "Emily went to Concert at Crescent Ballroom with Lauren & Lisa",
     "where": "Concert",
@@ -2856,6 +4047,12 @@
     "releaseDate": "1997-04-22",
     "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/b/5/0/db533bd3c31f75a4a3b9fae515412a03.mp3?hdnea=exp=1783936675~acl=/api/1/1/d/b/5/0/db533bd3c31f75a4a3b9fae515412a03.mp3*~data=user_id=0,application_id=42~hmac=c7ca57e6c0e9bf8437e2ee7be5e5f76e685ac38191fb5951454c2ebeab060c5b",
     "year": 1997,
-    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c90c6ef879fb5cd5d04bd29c777b84e3/1000x1000-000000-80-0-0.jpg"
+    "artworkRemote": "https://cdn-images.dzcdn.net/images/cover/c90c6ef879fb5cd5d04bd29c777b84e3/1000x1000-000000-80-0-0.jpg",
+    "genres": [
+      "Rock",
+      "Indie Rock",
+      "Indie",
+      "Alternative"
+    ]
   }
 ]
