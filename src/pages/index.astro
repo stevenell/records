@@ -46,7 +46,8 @@ for (const g of presentGenres) {
       <div class="control">
         <span class="control__label">View</span>
         <div class="view-toggle" role="group" aria-label="View mode">
-          <button type="button" class="view-toggle__btn is-active" id="view-flip" aria-pressed="true">Flip</button>
+          <button type="button" class="view-toggle__btn is-active" id="view-shelf" aria-pressed="true">Shelf</button>
+          <button type="button" class="view-toggle__btn" id="view-flip" aria-pressed="false">Flip</button>
           <button type="button" class="view-toggle__btn" id="view-list" aria-pressed="false">List</button>
         </div>
       </div>
@@ -79,7 +80,12 @@ for (const g of presentGenres) {
       </button>
     </div>
 
-    <div class="records__stage" id="view-stage">
+    <div class="records__shelf-wrap" id="view-shelf-panel">
+      <p class="shelf-count" id="shelf-count"></p>
+      <div class="recordcase" id="shelf" aria-label="Record shelf"></div>
+    </div>
+
+    <div class="records__stage" id="view-stage" hidden>
       <div class="sleeve is-open" id="sleeve" style="width:min(480px, 100%); aspect-ratio:1; overflow:hidden;">
         <div class="sleeve__vinyl" id="vinyl" aria-hidden="true"></div>
         <div class="sleeve__cover" id="cover" style="position:relative; z-index:2; width:82%; aspect-ratio:1;">
@@ -110,7 +116,7 @@ for (const g of presentGenres) {
       <div class="records__list" id="records-list" role="list"></div>
     </div>
 
-    <nav class="records__nav" id="flip-nav" aria-label="Browse records">
+    <nav class="records__nav" id="flip-nav" aria-label="Browse records" hidden>
       <button type="button" class="nav-arrow" id="btn-prev" aria-label="Previous record">
         <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"></path></svg>
       </button>
@@ -142,19 +148,25 @@ for (const g of presentGenres) {
     const filterGenre = document.getElementById("filter-genre");
     const sortBy = document.getElementById("sort-by");
     const btnShuffle = document.getElementById("btn-shuffle");
+    const viewShelfBtn = document.getElementById("view-shelf");
     const viewFlipBtn = document.getElementById("view-flip");
     const viewListBtn = document.getElementById("view-list");
+    const viewShelfPanel = document.getElementById("view-shelf-panel");
     const viewStage = document.getElementById("view-stage");
     const viewListPanel = document.getElementById("view-list-panel");
+    const shelfEl = document.getElementById("shelf");
+    const shelfCount = document.getElementById("shelf-count");
     const recordsList = document.getElementById("records-list");
     const listCount = document.getElementById("list-count");
     const flipNav = document.getElementById("flip-nav");
     const app = document.getElementById("records-app");
 
+    const RECORDS_PER_ROW = 6;
+
     let deck = [];
     let index = 0;
     let animating = false;
-    let viewMode = "flip"; // flip | list
+    let viewMode = "shelf"; // shelf | flip | list
     const audio = new Audio();
     audio.preload = "none";
     let scrubTimer = null;
@@ -399,6 +411,43 @@ for (const g of presentGenres) {
       show(index + delta, delta > 0 ? 1 : -1);
     }
 
+    function renderShelf() {
+      if (!shelfEl) return;
+      if (shelfCount) {
+        shelfCount.textContent = deck.length
+          ? `${deck.length} record${deck.length === 1 ? "" : "s"}`
+          : "No matches";
+      }
+      if (!deck.length) {
+        shelfEl.innerHTML = `<p class="shelf-empty">Try another genre or sort.</p>`;
+        return;
+      }
+
+      const rows = [];
+      for (let i = 0; i < deck.length; i += RECORDS_PER_ROW) {
+        const chunk = deck.slice(i, i + RECORDS_PER_ROW);
+        const jackets = chunk
+          .map((rec, j) => {
+            const idx = i + j;
+            const label = `${rec.artist || "—"} — ${rec.album || "—"}`;
+            const art = rec.artwork
+              ? `<img src="${esc(rec.artwork)}" alt="" loading="lazy" referrerpolicy="no-referrer" />`
+              : `<span class="record-jacket__fallback">${esc((rec.album || "?").slice(0, 36))}</span>`;
+            return `<button type="button" class="record-jacket${idx === index ? " is-active" : ""}" data-index="${idx}" aria-label="${esc(label)}">
+              ${art}
+            </button>`;
+          })
+          .join("");
+        rows.push(
+          `<div class="shelf-bay"><div class="shelf-row">${jackets}</div><div class="shelf-plank" aria-hidden="true"></div></div>`
+        );
+      }
+      shelfEl.innerHTML = `<div class="recordcase__inner">${rows.join("")}</div>`;
+      shelfEl.classList.remove("is-settling");
+      void shelfEl.offsetWidth;
+      shelfEl.classList.add("is-settling");
+    }
+
     function renderList() {
       if (!recordsList) return;
       if (listCount) {
@@ -428,17 +477,27 @@ for (const g of presentGenres) {
     }
 
     function setView(mode) {
-      viewMode = mode === "list" ? "list" : "flip";
+      viewMode = mode === "list" ? "list" : mode === "flip" ? "flip" : "shelf";
+      const isShelf = viewMode === "shelf";
       const isList = viewMode === "list";
+      const isFlip = viewMode === "flip";
+      app?.classList.toggle("is-shelf", isShelf);
       app?.classList.toggle("is-list", isList);
-      if (viewStage) viewStage.hidden = isList;
+      app?.classList.toggle("is-flip", isFlip);
+      if (viewShelfPanel) viewShelfPanel.hidden = !isShelf;
+      if (viewStage) viewStage.hidden = !isFlip;
       if (viewListPanel) viewListPanel.hidden = !isList;
-      if (flipNav) flipNav.hidden = isList;
-      viewFlipBtn?.classList.toggle("is-active", !isList);
+      if (flipNav) flipNav.hidden = !isFlip;
+      viewShelfBtn?.classList.toggle("is-active", isShelf);
+      viewFlipBtn?.classList.toggle("is-active", isFlip);
       viewListBtn?.classList.toggle("is-active", isList);
-      viewFlipBtn?.setAttribute("aria-pressed", String(!isList));
+      viewShelfBtn?.setAttribute("aria-pressed", String(isShelf));
+      viewFlipBtn?.setAttribute("aria-pressed", String(isFlip));
       viewListBtn?.setAttribute("aria-pressed", String(isList));
-      if (isList) {
+      if (isShelf) {
+        stopPreview();
+        renderShelf();
+      } else if (isList) {
         stopPreview();
         renderList();
         const active = recordsList?.querySelector(".list-row.is-active");
@@ -459,7 +518,8 @@ for (const g of presentGenres) {
         );
         index = found >= 0 ? found : 0;
       }
-      if (viewMode === "list") renderList();
+      if (viewMode === "shelf") renderShelf();
+      else if (viewMode === "list") renderList();
       else show(index, 0);
     }
 
@@ -595,8 +655,17 @@ for (const g of presentGenres) {
       if (sortBy) sortBy.value = "random";
       rebuild(false);
     });
+    viewShelfBtn?.addEventListener("click", () => setView("shelf"));
     viewFlipBtn?.addEventListener("click", () => setView("flip"));
     viewListBtn?.addEventListener("click", () => setView("list"));
+    shelfEl?.addEventListener("click", (e) => {
+      const jacket = e.target?.closest?.(".record-jacket");
+      if (!jacket) return;
+      const i = parseInt(jacket.dataset.index || "", 10);
+      if (!Number.isFinite(i)) return;
+      index = i;
+      setView("flip");
+    });
     recordsList?.addEventListener("click", (e) => {
       const row = e.target?.closest?.(".list-row");
       if (!row) return;
@@ -609,6 +678,25 @@ for (const g of presentGenres) {
     window.addEventListener("keydown", (e) => {
       const tag = (e.target && e.target.tagName) || "";
       if (tag === "SELECT" || tag === "INPUT" || tag === "TEXTAREA") return;
+      if (viewMode === "shelf") {
+        if (e.key === "ArrowDown" || e.key === "ArrowRight") {
+          e.preventDefault();
+          if (!deck.length) return;
+          index = Math.min(deck.length - 1, index + (e.key === "ArrowDown" ? RECORDS_PER_ROW : 1));
+          renderShelf();
+          shelfEl?.querySelector(".record-jacket.is-active")?.scrollIntoView({ block: "nearest" });
+        } else if (e.key === "ArrowUp" || e.key === "ArrowLeft") {
+          e.preventDefault();
+          if (!deck.length) return;
+          index = Math.max(0, index - (e.key === "ArrowUp" ? RECORDS_PER_ROW : 1));
+          renderShelf();
+          shelfEl?.querySelector(".record-jacket.is-active")?.scrollIntoView({ block: "nearest" });
+        } else if (e.key === "Enter") {
+          e.preventDefault();
+          setView("flip");
+        }
+        return;
+      }
       if (viewMode === "list") {
         if (e.key === "ArrowDown") {
           e.preventDefault();
@@ -633,6 +721,9 @@ for (const g of presentGenres) {
       else if (e.key === " " && !btnPreview?.disabled) {
         e.preventDefault();
         togglePreview();
+      } else if (e.key === "Escape") {
+        e.preventDefault();
+        setView("shelf");
       }
     });
 
@@ -649,6 +740,6 @@ for (const g of presentGenres) {
     }, { passive: true });
 
     buildDeck();
-    show(0, 0);
+    setView("shelf");
   </script>
 </RecordsLayout>
