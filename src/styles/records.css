@@ -42,6 +42,9 @@ html, body {
 }
 
 img { max-width: 100%; display: block; }
+/* An author `display` rule outranks the UA's `[hidden]` rule, which left the
+   artwork fallback painted — a stale "Loading…" sat on top of loaded covers. */
+[hidden] { display: none !important; }
 button {
   font: inherit;
   color: inherit;
