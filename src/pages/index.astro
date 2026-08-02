@@ -1,6 +1,7 @@
 ---
 import RecordsLayout from "../layouts/RecordsLayout.astro";
-import recordsData from "../data/records.json";
+import { env } from "cloudflare:workers";
+import { getAllRecords } from "../lib/db";
 import {
   buildGenreFilterOptions,
   genrePaths,
@@ -9,8 +10,11 @@ import {
 } from "../lib/genreTree";
 
 export interface RecordItem {
+  id: string;
   artist: string;
   album: string;
+  favEmily?: boolean;
+  favSteven?: boolean;
   genre: string | null;
   genres?: string[] | null;
   purchased: string | null;
@@ -23,7 +27,7 @@ export interface RecordItem {
   year: number | null;
 }
 
-const records = recordsData as RecordItem[];
+const records = (await getAllRecords(env.DB)) as unknown as RecordItem[];
 const presentGenres = [...new Set(records.flatMap((r) => genresOfRecord(r)))];
 const genreGroups = buildGenreFilterOptions(presentGenres);
 

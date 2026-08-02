@@ -10,6 +10,10 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
+    "seed": "node scripts/seed_d1.mjs",
+    "db:local": "npm run seed && wrangler d1 execute dustandstars --local --file db/schema.sql && wrangler d1 execute dustandstars --local --file db/seed.sql",
+    "db:remote": "npm run seed && wrangler d1 execute dustandstars --remote --file db/schema.sql && wrangler d1 execute dustandstars --remote --file db/seed.sql",
+    "d1:pull": "node scripts/d1_pull.mjs",
     "enrich": "node scripts/enrich_records.mjs",
     "localize-covers": "node scripts/localize_covers.mjs",
     "refresh-genres": "node scripts/refresh_genres.mjs",
@@ -17,6 +21,11 @@
     "fix-artwork": "node scripts/fix_artwork.mjs"
   },
   "dependencies": {
-    "astro": "^6.2.1"
+    "@astrojs/cloudflare": "^13.7.0",
+    "astro": "^6.2.1",
+    "wrangler": "^4.113.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260723.1"
   }
 }

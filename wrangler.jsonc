@@ -1,12 +1,36 @@
 /**
- * Cloudflare Pages static assets for the Dust & Stars records site.
+ * Cloudflare Worker (SSR) config for the Dust & Stars records site.
+ *
+ * NOTE: replace `database_id` below with the id printed by:
+ *   npx wrangler d1 create dustandstars
+ * (the same database is shared by the books site).
  */
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "records",
   "compatibility_date": "2026-04-30",
-  "assets": {
-    "directory": "./dist",
-    "not_found_handling": "404-page"
-  }
+  "compatibility_flags": ["nodejs_compat"],
+  // EMILY_EMAIL / STEVEN_EMAIL map Cloudflare Access logins to a person for the
+  // favorite hearts. They are set as Worker secrets (`wrangler secret put`) so
+  // the addresses stay out of this public repo; `.dev.vars` supplies them locally.
+  // Astro's session store; the Cloudflare adapter expects a `SESSION` binding.
+  "kv_namespaces": [
+    {
+      "binding": "SESSION",
+      "id": "7c9191ebd0134363a8ee70bde2950322"
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "dustandstars",
+      "database_id": "85c4c659-080d-45c5-9309-93dd19d3d9dc"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "COVERS",
+      "bucket_name": "dustandstars-covers"
+    }
+  ]
 }

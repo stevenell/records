@@ -1,0 +1,267 @@
+---
+import { env } from "cloudflare:workers";
+import { getAllRecords } from "../lib/db";
+import { whoami } from "../lib/auth";
+
+export const prerender = false;
+
+const who = whoami(Astro.request);
+if (!who) return new Response("Forbidden", { status: 403 });
+const records = await getAllRecords(env.DB);
+const esc = (s: unknown) =>
+  String(s ?? "").replace(/[&<>"']/g, (c) =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" } as any)[c]
+  );
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Records · Admin</title>
+    <style>
+      :root { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0; font-family: system-ui, sans-serif; background: #14131a;
+        color: #ece9f2; padding: 16px; line-height: 1.4;
+      }
+      h1 { font-size: 1.3rem; margin: 0 0 4px; }
+      .who { color: #a79fc0; font-size: 0.85rem; margin-bottom: 16px; }
+      .bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+      input, textarea, select, button {
+        font: inherit; background: #211f2b; color: #ece9f2;
+        border: 1px solid #3a3650; border-radius: 8px; padding: 8px 10px;
+      }
+      input:focus, textarea:focus { outline: 2px solid #7c6bb0; }
+      button { cursor: pointer; }
+      button.primary { background: #5f4b9b; border-color: #5f4b9b; }
+      button.danger { background: #7a2c39; border-color: #7a2c39; }
+      #search { flex: 1; min-width: 200px; }
+      .add { display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+        background: #1b1a24; padding: 12px; border-radius: 12px; margin-bottom: 16px; }
+      .add input { min-width: 160px; }
+      .row {
+        display: grid; grid-template-columns: 48px 1fr auto; gap: 12px;
+        align-items: center; padding: 8px; border-bottom: 1px solid #242231;
+      }
+      .row img { width: 48px; height: 48px; object-fit: cover; border-radius: 4px; background: #2a2836; }
+      .row .meta { min-width: 0; }
+      .row .title { font-weight: 600; }
+      .row .sub { color: #a79fc0; font-size: 0.82rem; }
+      .actions { display: flex; gap: 6px; align-items: center; }
+      .heart { width: 40px; text-align: center; padding: 6px 0; }
+      .heart[data-on="0"] { color: #6b6580; }
+      .heart[data-on="1"][data-person="emily"] { color: #e79aa4; border-color: #e79aa4; }
+      .heart[data-on="1"][data-person="steven"] { color: #8fbbe4; border-color: #8fbbe4; }
+      .editor { grid-column: 1 / -1; display: none; gap: 8px; flex-wrap: wrap;
+        padding: 10px; background: #1b1a24; border-radius: 10px; margin-top: 8px; }
+      .editor.open { display: flex; }
+      .editor label { display: flex; flex-direction: column; font-size: 0.75rem;
+        color: #a79fc0; gap: 3px; }
+      .editor input { min-width: 180px; }
+      .editor textarea { min-width: 100%; min-height: 60px; }
+      .hidden { display: none !important; }
+      .count { color: #a79fc0; font-size: 0.85rem; margin-bottom: 8px; }
+      .flash { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+        background: #2f2a44; padding: 10px 16px; border-radius: 10px; opacity: 0;
+        transition: opacity .2s; pointer-events: none; }
+      .flash.show { opacity: 1; }
+    </style>
+  </head>
+  <body>
+    <h1>Records · Admin</h1>
+    <p class="who">Signed in as <strong>{who.name}</strong>{who.email ? ` (${who.email})` : " — local dev"}. <a href="/" style="color:#9d8fd0">View site →</a></p>
+
+    <form class="add" id="add-form">
+      <input name="artist" placeholder="Artist *" required />
+      <input name="album" placeholder="Album *" required />
+      <input name="year" placeholder="Year" size="6" />
+      <button class="primary" type="submit">Add record</button>
+    </form>
+
+    <div class="bar">
+      <input id="search" placeholder="Search artist or album…" autocomplete="off" />
+    </div>
+    <p class="count"><span id="visible">{records.length}</span> of {records.length} records</p>
+
+    <div id="list">
+      {records.map((r) => (
+        <div class="row" data-id={r.id} data-search={`${r.artist} ${r.album}`.toLowerCase()}>
+          <img src={r.artwork ?? r.artworkRemote ?? ""} alt="" loading="lazy" />
+          <div class="meta">
+            <div class="title">{r.album}</div>
+            <div class="sub">{r.artist}{r.year ? ` · ${r.year}` : ""}{r.genre ? ` · ${r.genre}` : ""}</div>
+          </div>
+          <div class="actions">
+            <button class="heart" data-person="emily" data-on={r.favEmily ? "1" : "0"}>E ♥</button>
+            <button class="heart" data-person="steven" data-on={r.favSteven ? "1" : "0"}>S ♥</button>
+            <button class="edit-btn" type="button">Edit</button>
+            <button class="danger del-btn" type="button">✕</button>
+          </div>
+          <div class="editor" set:html={`
+            <label>Artist<input data-f="artist" value="${esc(r.artist)}"></label>
+            <label>Album<input data-f="album" value="${esc(r.album)}"></label>
+            <label>Genre<input data-f="genre" value="${esc(r.genre)}"></label>
+            <label>Genres<input data-f="genres" value="${esc((r.genres||[]).join(', '))}"></label>
+            <label>Year<input data-f="year" value="${esc(r.year)}" size="6"></label>
+            <label>Release date<input data-f="releaseDate" value="${esc(r.releaseDate)}"></label>
+            <label>Purchased<input data-f="purchased" value="${esc(r.purchased)}"></label>
+            <label>Where<input data-f="where" value="${esc(r.where)}"></label>
+            <label>Preview URL<input data-f="previewUrl" value="${esc(r.previewUrl)}"></label>
+            <label>Cover URL<input data-f="artworkRemote" value="${esc(r.artworkRemote)}"></label>
+            <label>Upload cover (photo)<input type="file" accept="image/*" class="upload-input"></label>
+            <label>Anecdote<textarea data-f="anecdote">${esc(r.anecdote)}</textarea></label>
+            <div style="width:100%"><button class="primary save-btn" type="button">Save</button></div>
+          `} />
+        </div>
+      ))}
+    </div>
+
+    <div class="flash" id="flash"></div>
+
+    <script>
+      const flash = (msg: string) => {
+        const f = document.getElementById("flash")!;
+        f.textContent = msg;
+        f.classList.add("show");
+        setTimeout(() => f.classList.remove("show"), 1600);
+      };
+      const api = async (payload: any) => {
+        const res = await fetch("/api/record", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.error || res.statusText);
+        return data;
+      };
+      const csv = (s: string) =>
+        s.split(",").map((x) => x.trim()).filter(Boolean);
+      const numOrNull = (s: string) => {
+        const n = Number(s);
+        return s.trim() && Number.isFinite(n) ? n : null;
+      };
+
+      document.getElementById("list")!.addEventListener("click", async (e) => {
+        const t = e.target as HTMLElement;
+        const row = t.closest(".row") as HTMLElement;
+        if (!row) return;
+        const id = row.dataset.id!;
+
+        if (t.classList.contains("heart")) {
+          const person = t.dataset.person!;
+          const value = t.dataset.on === "1" ? 0 : 1;
+          t.dataset.on = String(value);
+          try {
+            await api({ op: "favorite", id, person, value: !!value });
+          } catch (err: any) {
+            flash("Error: " + err.message);
+          }
+          return;
+        }
+        if (t.classList.contains("edit-btn")) {
+          row.querySelector(".editor")!.classList.toggle("open");
+          return;
+        }
+        if (t.classList.contains("del-btn")) {
+          if (!confirm("Delete this record?")) return;
+          try {
+            await api({ op: "delete", id });
+            row.remove();
+            flash("Deleted");
+          } catch (err: any) {
+            flash("Error: " + err.message);
+          }
+          return;
+        }
+        if (t.classList.contains("save-btn")) {
+          const ed = row.querySelector(".editor") as HTMLElement;
+          const g = (f: string) =>
+            (ed.querySelector(`[data-f="${f}"]`) as HTMLInputElement)?.value ?? "";
+          const patch: any = {
+            artist: g("artist"),
+            album: g("album"),
+            genre: g("genre") || null,
+            genres: csv(g("genres")),
+            year: numOrNull(g("year")),
+            releaseDate: g("releaseDate") || null,
+            purchased: g("purchased") || null,
+            where: g("where") || null,
+            previewUrl: g("previewUrl") || null,
+            artworkRemote: g("artworkRemote") || null,
+            anecdote: g("anecdote") || null,
+          };
+          try {
+            await api({ op: "update", id, patch });
+            row.querySelector(".title")!.textContent = patch.album;
+            row.querySelector(".sub")!.textContent =
+              patch.artist + (patch.year ? ` · ${patch.year}` : "");
+            ed.classList.remove("open");
+            flash("Saved");
+          } catch (err: any) {
+            flash("Error: " + err.message);
+          }
+        }
+      });
+
+      document.getElementById("list")!.addEventListener("change", async (e) => {
+        const t = e.target as HTMLElement;
+        if (!t.classList.contains("upload-input")) return;
+        const input = t as HTMLInputElement;
+        const row = t.closest(".row") as HTMLElement;
+        const id = row.dataset.id!;
+        const file = input.files?.[0];
+        if (!file) return;
+        const fd = new FormData();
+        fd.append("id", id);
+        fd.append("file", file);
+        try {
+          const res = await fetch("/api/upload", { method: "POST", body: fd });
+          const data = await res.json();
+          if (!res.ok) throw new Error(data.error || res.statusText);
+          (row.querySelector("img") as HTMLImageElement).src = data.artwork;
+          flash("Cover uploaded");
+        } catch (err: any) {
+          flash("Error: " + err.message);
+        }
+      });
+
+      const search = document.getElementById("search") as HTMLInputElement;
+      const visible = document.getElementById("visible")!;
+      search.addEventListener("input", () => {
+        const q = search.value.toLowerCase().trim();
+        let n = 0;
+        document.querySelectorAll<HTMLElement>(".row").forEach((r) => {
+          const hit = !q || (r.dataset.search || "").includes(q);
+          r.classList.toggle("hidden", !hit);
+          if (hit) n++;
+        });
+        visible.textContent = String(n);
+      });
+
+      document.getElementById("add-form")!.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const form = e.target as HTMLFormElement;
+        const fd = new FormData(form);
+        const record = {
+          artist: String(fd.get("artist") || "").trim(),
+          album: String(fd.get("album") || "").trim(),
+          year: numOrNull(String(fd.get("year") || "")),
+        };
+        if (!record.artist || !record.album) return;
+        try {
+          await api({ op: "create", record });
+          flash("Added — reloading");
+          form.reset();
+          location.reload();
+        } catch (err: any) {
+          flash("Error: " + err.message);
+        }
+      });
+    </script>
+  </body>
+</html>

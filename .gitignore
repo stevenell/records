@@ -2,6 +2,11 @@
 dist/
 .astro/
 
+# cloudflare local dev state (local D1/R2) + generated seed
+.wrangler/
+db/seed.sql
+*.log
+
 # dependencies
 node_modules/
 
@@ -14,6 +19,7 @@ pnpm-debug.log*
 # environment variables
 .env
 .env.production
+.dev.vars
 
 # OS / editor
 .DS_Store
