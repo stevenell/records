@@ -1,12 +1,12 @@
 ---
 import { env } from "cloudflare:workers";
 import { getAllRecords } from "../lib/db";
-import { whoami } from "../lib/auth";
+import { whoami, forbiddenPage } from "../lib/auth";
 
 export const prerender = false;
 
 const who = whoami(Astro.request);
-if (!who) return new Response("Forbidden", { status: 403 });
+if (!who) return forbiddenPage(Astro.request);
 const records = await getAllRecords(env.DB);
 const esc = (s: unknown) =>
   String(s ?? "").replace(/[&<>"']/g, (c) =>
@@ -21,12 +21,14 @@ const esc = (s: unknown) =>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex" />
     <title>Records · Admin</title>
-    <style>
+    {/* Global: rows and match cards are built by client JS and via set:html, so
+        they never receive Astro's scoping attribute. */}
+    <style is:global>
       :root { color-scheme: dark; }
       * { box-sizing: border-box; }
       body {
-        margin: 0; font-family: system-ui, sans-serif; background: #14131a;
-        color: #ece9f2; padding: 16px; line-height: 1.4;
+        margin: 0 auto; max-width: 1100px; font-family: system-ui, sans-serif;
+        background: #14131a; color: #ece9f2; padding: 16px; line-height: 1.4;
       }
       h1 { font-size: 1.3rem; margin: 0 0 4px; }
       .who { color: #a79fc0; font-size: 0.85rem; margin-bottom: 16px; }
@@ -43,6 +45,24 @@ const esc = (s: unknown) =>
       .add { display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
         background: #1b1a24; padding: 12px; border-radius: 12px; margin-bottom: 16px; }
       .add input { min-width: 160px; }
+      .add { display: block; }
+      .find { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+      .find input { flex: 1; min-width: 220px; }
+      .manual { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+      .matches { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+      .matches:empty { display: none; }
+      .match {
+        display: grid; grid-template-columns: 44px 1fr auto; gap: 10px;
+        align-items: center; background: #211f2b; border: 1px solid #302c42;
+        border-radius: 10px; padding: 8px;
+      }
+      .match img { width: 44px; height: 44px; object-fit: cover; border-radius: 3px; background: #2a2836; }
+      .match-title { font-weight: 600; font-size: 0.92rem; }
+      .match .sub { color: #a79fc0; font-size: 0.78rem; }
+      .match .src { font-size: 0.68rem; color: #6b6580; text-transform: uppercase; letter-spacing: 0.05em; }
+      .match-actions { display: flex; gap: 6px; }
+      .match-actions button { padding: 6px 10px; font-size: 0.85rem; }
+      .note { color: #a79fc0; font-size: 0.8rem; padding: 4px 2px; }
       .row {
         display: grid; grid-template-columns: 48px 1fr auto; gap: 12px;
         align-items: center; padding: 8px; border-bottom: 1px solid #242231;
@@ -75,12 +95,20 @@ const esc = (s: unknown) =>
     <h1>Records · Admin</h1>
     <p class="who">Signed in as <strong>{who.name}</strong>{who.email ? ` (${who.email})` : " — local dev"}. <a href="/" style="color:#9d8fd0">View site →</a></p>
 
-    <form class="add" id="add-form">
-      <input name="artist" placeholder="Artist *" required />
-      <input name="album" placeholder="Album *" required />
-      <input name="year" placeholder="Year" size="6" />
-      <button class="primary" type="submit">Add record</button>
-    </form>
+    <section class="add">
+      <div class="find">
+        <input id="find-q" placeholder="Add a record — artist and album…" autocomplete="off" />
+        <button class="primary" id="find-btn" type="button">Search</button>
+        <button id="manual-btn" type="button">Enter manually</button>
+      </div>
+      <div class="matches" id="find-results"></div>
+      <form class="manual hidden" id="add-form">
+        <input name="artist" placeholder="Artist *" required />
+        <input name="album" placeholder="Album *" required />
+        <input name="year" placeholder="Year" size="6" />
+        <button class="primary" type="submit">Add record</button>
+      </form>
+    </section>
 
     <div class="bar">
       <input id="search" placeholder="Search artist or album…" autocomplete="off" />
@@ -114,7 +142,11 @@ const esc = (s: unknown) =>
             <label>Cover URL<input data-f="artworkRemote" value="${esc(r.artworkRemote)}"></label>
             <label>Upload cover (photo)<input type="file" accept="image/*" class="upload-input"></label>
             <label>Anecdote<textarea data-f="anecdote">${esc(r.anecdote)}</textarea></label>
-            <div style="width:100%"><button class="primary save-btn" type="button">Save</button></div>
+            <div style="width:100%; display:flex; gap:8px;">
+              <button class="primary save-btn" type="button">Save</button>
+              <button class="rematch-btn" type="button">Wrong release? See other pressings</button>
+            </div>
+            <div class="matches" style="width:100%"></div>
           `} />
         </div>
       ))}
@@ -146,6 +178,108 @@ const esc = (s: unknown) =>
         return s.trim() && Number.isFinite(n) ? n : null;
       };
 
+      type Match = any;
+      type Action = { label: string; primary?: boolean; run: (m: Match, btn: HTMLButtonElement) => Promise<void> };
+
+      const matchSub = (m: Match) =>
+        [
+          m.artist,
+          m.year,
+          m.genre,
+          m.trackCount ? `${m.trackCount} tracks` : null,
+          m.label,
+        ]
+          .filter(Boolean)
+          .join(" · ");
+
+      /** Renders candidate releases with per-card actions. */
+      const renderMatches = (box: HTMLElement, matches: Match[], actions: Action[]) => {
+        box.textContent = "";
+        if (!matches.length) {
+          box.innerHTML = '<p class="note">No matches found — try a different spelling, or enter it manually.</p>';
+          return;
+        }
+        for (const m of matches) {
+          const card = document.createElement("div");
+          card.className = "match";
+
+          const img = document.createElement("img");
+          img.src = m.thumbnail || "";
+          img.alt = "";
+          img.loading = "lazy";
+
+          const meta = document.createElement("div");
+          meta.className = "match-meta";
+          const title = document.createElement("div");
+          title.className = "match-title";
+          title.textContent = m.album;
+          const sub = document.createElement("div");
+          sub.className = "sub";
+          sub.textContent = matchSub(m);
+          const src = document.createElement("div");
+          src.className = "src";
+          src.textContent = m.source === "itunes" ? "iTunes" : "MusicBrainz";
+          meta.append(title, sub, src);
+
+          const acts = document.createElement("div");
+          acts.className = "match-actions";
+          for (const a of actions) {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.textContent = a.label;
+            if (a.primary) btn.className = "primary";
+            btn.addEventListener("click", async () => {
+              const label = btn.textContent;
+              btn.disabled = true;
+              btn.textContent = "Working…";
+              try {
+                await a.run(m, btn);
+              } catch (err: any) {
+                flash("Error: " + err.message);
+              } finally {
+                btn.disabled = false;
+                btn.textContent = label;
+              }
+            });
+            acts.append(btn);
+          }
+
+          card.append(img, meta, acts);
+          box.append(card);
+        }
+      };
+
+      /** Repoints an existing row at a chosen release and refreshes it in place. */
+      const applyMatch = async (row: HTMLElement, m: Match, mode: "all" | "cover") => {
+        const { record, coverFound } = await api({
+          op: "applyMatch",
+          id: row.dataset.id,
+          match: m,
+          mode,
+        });
+        const img = row.querySelector("img") as HTMLImageElement;
+        if (record.artwork) img.src = record.artwork;
+        row.querySelector(".title")!.textContent = record.album;
+        row.querySelector(".sub")!.textContent = [record.artist, record.year, record.genre]
+          .filter(Boolean)
+          .join(" · ");
+        const ed = row.querySelector(".editor") as HTMLElement;
+        for (const f of ["artist", "album", "year", "genre", "releaseDate"]) {
+          const el = ed.querySelector(`[data-f="${f}"]`) as HTMLInputElement | null;
+          if (el) el.value = (record as any)[f] ?? "";
+        }
+        row.dataset.search = `${record.artist} ${record.album}`.toLowerCase();
+        flash(
+          mode === "cover"
+            ? coverFound
+              ? "Artwork updated"
+              : "No usable artwork on that release"
+            : coverFound
+              ? "Updated"
+              : "Updated (no artwork found)"
+        );
+      };
+
       document.getElementById("list")!.addEventListener("click", async (e) => {
         const t = e.target as HTMLElement;
         const row = t.closest(".row") as HTMLElement;
@@ -165,6 +299,24 @@ const esc = (s: unknown) =>
         }
         if (t.classList.contains("edit-btn")) {
           row.querySelector(".editor")!.classList.toggle("open");
+          return;
+        }
+        if (t.classList.contains("rematch-btn")) {
+          const ed = row.querySelector(".editor") as HTMLElement;
+          const box = ed.querySelector(".matches") as HTMLElement;
+          const g = (f: string) =>
+            (ed.querySelector(`[data-f="${f}"]`) as HTMLInputElement)?.value.trim() ?? "";
+          const query = [g("artist"), g("album")].filter(Boolean).join(" ");
+          box.innerHTML = '<p class="note">Searching…</p>';
+          try {
+            const { matches } = await api({ op: "search", query });
+            renderMatches(box, matches, [
+              { label: "Use all", primary: true, run: (m) => applyMatch(row, m, "all") },
+              { label: "Cover only", run: (m) => applyMatch(row, m, "cover") },
+            ]);
+          } catch (err: any) {
+            box.innerHTML = '<p class="note">Error: ' + err.message + "</p>";
+          }
           return;
         }
         if (t.classList.contains("del-btn")) {
@@ -228,6 +380,41 @@ const esc = (s: unknown) =>
         } catch (err: any) {
           flash("Error: " + err.message);
         }
+      });
+
+      // Add by search
+      const findQ = document.getElementById("find-q") as HTMLInputElement;
+      const findResults = document.getElementById("find-results") as HTMLElement;
+      const runFind = async () => {
+        const query = findQ.value.trim();
+        if (!query) return;
+        findResults.innerHTML = '<p class="note">Searching…</p>';
+        try {
+          const { matches } = await api({ op: "search", query });
+          renderMatches(findResults, matches, [
+            {
+              label: "Add this",
+              primary: true,
+              run: async (m) => {
+                const { coverFound } = await api({ op: "createFromMatch", match: m });
+                flash(coverFound ? "Added" : "Added (no artwork found)");
+                setTimeout(() => location.reload(), 900);
+              },
+            },
+          ]);
+        } catch (err: any) {
+          findResults.innerHTML = '<p class="note">Error: ' + err.message + "</p>";
+        }
+      };
+      document.getElementById("find-btn")!.addEventListener("click", runFind);
+      findQ.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          runFind();
+        }
+      });
+      document.getElementById("manual-btn")!.addEventListener("click", () => {
+        document.getElementById("add-form")!.classList.toggle("hidden");
       });
 
       const search = document.getElementById("search") as HTMLInputElement;

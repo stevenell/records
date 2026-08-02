@@ -18,6 +18,27 @@ function score(aArtist: string, aAlbum: string, bArtist: string, bAlbum: string)
   return (artistOk ? 2 : 0) + (albumOk ? 2 : 0);
 }
 
+/**
+ * Walks candidate URLs and returns the first usable image. Used for artwork the
+ * user picked from search results, where the match is already decided.
+ */
+export async function fetchCoverFromUrls(
+  candidates: string[]
+): Promise<{ buf: ArrayBuffer; contentType: string } | null> {
+  for (const url of candidates) {
+    try {
+      const res = await fetch(url, { headers: { 'User-Agent': UA } });
+      if (!res.ok) continue;
+      const buf = await res.arrayBuffer();
+      if (buf.byteLength < 3000) continue;
+      return { buf, contentType: res.headers.get('content-type') || 'image/jpeg' };
+    } catch {
+      /* try the next candidate */
+    }
+  }
+  return null;
+}
+
 export async function fetchRecordCover(
   artist: string,
   album: string

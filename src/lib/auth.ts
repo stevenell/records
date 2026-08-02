@@ -17,6 +17,40 @@ export interface Who {
   isDev: boolean;
 }
 
+/**
+ * What someone sees if they reach the admin without being one of the two
+ * allowlisted people — reachable by following the site's "Manage collection"
+ * link with a Google account that is not on the list.
+ */
+export function forbiddenPage(request: Request): Response {
+  const email = request.headers.get('Cf-Access-Authenticated-User-Email');
+  const who = email
+    ? `You are signed in as <strong>${email.replace(/[<>&]/g, '')}</strong>, which is not on the list.`
+    : 'You are not signed in.';
+  const html = `<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Not authorized</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; min-height:100vh; display:grid; place-items:center;
+    font-family:system-ui,sans-serif; background:#14131a; color:#ece9f2; padding:24px; }
+  .card { max-width:26rem; text-align:center; line-height:1.5; }
+  h1 { font-size:1.2rem; margin:0 0 10px; }
+  p { color:#a79fc0; margin:0 0 16px; font-size:0.95rem; }
+  a { color:#9d8fd0; }
+</style></head>
+<body><div class="card">
+  <h1>Not authorized</h1>
+  <p>Editing this collection is limited to Emily and Steven. ${who}</p>
+  <p><a href="/">← Back to the collection</a></p>
+</div></body></html>`;
+  return new Response(html, {
+    status: 403,
+    headers: { 'content-type': 'text/html; charset=utf-8' },
+  });
+}
+
 /** Returns null when the caller has no allowlisted Access identity. */
 export function whoami(request: Request): Who | null {
   const email = request.headers.get('Cf-Access-Authenticated-User-Email');
