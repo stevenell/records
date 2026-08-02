@@ -68,6 +68,7 @@ const esc = (s: unknown) =>
         align-items: center; padding: 8px; border-bottom: 1px solid #242231;
       }
       .row img { width: 48px; height: 48px; object-fit: cover; border-radius: 4px; background: #2a2836; }
+      .row.is-focused { background: #1f1c2c; box-shadow: inset 3px 0 0 #7c6bb0; }
       .row .meta { min-width: 0; }
       .row .title { font-weight: 600; }
       .row .sub { color: #a79fc0; font-size: 0.82rem; }
@@ -382,6 +383,28 @@ const esc = (s: unknown) =>
         }
       });
 
+      /**
+       * Arriving from a record's "Edit" link on the public site: narrow the
+       * list to that record and open its editor. Filtering through the search
+       * box means clearing the box is the obvious way back to everything.
+       */
+      const focusRequestedRecord = () => {
+        const wanted = new URLSearchParams(location.search).get("id");
+        if (!wanted) return;
+        const row = document.querySelector(
+          `.row[data-id="${CSS.escape(wanted)}"]`
+        ) as HTMLElement | null;
+        if (!row) {
+          flash("That record is no longer in the collection");
+          return;
+        }
+        search.value = (row.querySelector(".title") as HTMLElement).textContent || "";
+        search.dispatchEvent(new Event("input"));
+        row.querySelector(".editor")!.classList.add("open");
+        row.classList.add("is-focused");
+        row.scrollIntoView({ block: "center" });
+      };
+
       // Add by search
       const findQ = document.getElementById("find-q") as HTMLInputElement;
       const findResults = document.getElementById("find-results") as HTMLElement;
@@ -449,6 +472,8 @@ const esc = (s: unknown) =>
           flash("Error: " + err.message);
         }
       });
+
+      focusRequestedRecord();
     </script>
   </body>
 </html>

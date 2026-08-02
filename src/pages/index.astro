@@ -112,6 +112,7 @@ for (const g of presentGenres) {
             <span id="preview-label">Preview</span>
           </button>
           <progress class="scrub" id="preview-scrub" max="100" value="0" hidden></progress>
+          <a class="btn btn--ghost" id="link-edit" href="/admin" target="_blank" rel="nofollow noopener">Edit</a>
         </div>
       </aside>
     </div>
@@ -147,6 +148,7 @@ for (const g of presentGenres) {
     const btnPrev = document.getElementById("btn-prev");
     const btnNext = document.getElementById("btn-next");
     const btnPreview = document.getElementById("btn-preview");
+    const linkEdit = document.getElementById("link-edit");
     const previewLabel = document.getElementById("preview-label");
     const previewIcon = document.getElementById("preview-icon");
     const previewScrub = document.getElementById("preview-scrub");
@@ -389,6 +391,7 @@ for (const g of presentGenres) {
           }
         }
         if (previewLabel) previewLabel.textContent = "Preview";
+        if (linkEdit) linkEdit.href = `/admin?id=${encodeURIComponent(rec.id)}`;
         sleeve?.classList.remove("is-leaving-next", "is-leaving-prev");
         sleeve?.classList.add("is-entering", "is-open");
         window.setTimeout(() => {
