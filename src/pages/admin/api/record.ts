@@ -6,9 +6,9 @@ import {
   insertRecord,
   deleteRecord,
   getRecord,
-} from '../../lib/db';
-import { whoami } from '../../lib/auth';
-import { fetchRecordCover } from '../../lib/covers';
+} from '../../../lib/db';
+import { whoami } from '../../../lib/auth';
+import { fetchRecordCover } from '../../../lib/covers';
 
 export const prerender = false;
 

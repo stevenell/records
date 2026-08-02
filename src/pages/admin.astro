@@ -130,7 +130,7 @@ const esc = (s: unknown) =>
         setTimeout(() => f.classList.remove("show"), 1600);
       };
       const api = async (payload: any) => {
-        const res = await fetch("/api/record", {
+        const res = await fetch("/admin/api/record", {
           method: "POST",
           headers: { "content-type": "application/json" },
           body: JSON.stringify(payload),
@@ -220,7 +220,7 @@ const esc = (s: unknown) =>
         fd.append("id", id);
         fd.append("file", file);
         try {
-          const res = await fetch("/api/upload", { method: "POST", body: fd });
+          const res = await fetch("/admin/api/upload", { method: "POST", body: fd });
           const data = await res.json();
           if (!res.ok) throw new Error(data.error || res.statusText);
           (row.querySelector("img") as HTMLImageElement).src = data.artwork;

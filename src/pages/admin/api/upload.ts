@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { env } from 'cloudflare:workers';
-import { updateRecord } from '../../lib/db';
-import { whoami } from '../../lib/auth';
+import { updateRecord } from '../../../lib/db';
+import { whoami } from '../../../lib/auth';
 
 export const prerender = false;
 
