@@ -513,6 +513,7 @@ for (const g of presentGenres) {
       } else {
         show(index, 0);
       }
+      savePrefs();
     }
 
     function rebuild(keepPosition) {
@@ -657,11 +658,56 @@ for (const g of presentGenres) {
     btnPrev?.addEventListener("click", () => go(-1));
     btnNext?.addEventListener("click", () => go(1));
     btnPreview?.addEventListener("click", togglePreview);
-    filterGenre?.addEventListener("change", () => rebuild(false));
-    sortBy?.addEventListener("change", () => rebuild(true));
+    /** Genre, sort and view survive a refresh. */
+    const PREFS_KEY = "dustandstars.records.prefs";
+
+    function savePrefs() {
+      try {
+        localStorage.setItem(
+          PREFS_KEY,
+          JSON.stringify({
+            view: viewMode,
+            genre: filterGenre?.value || "",
+            sort: sortBy?.value || "",
+          })
+        );
+      } catch {
+        /* private browsing or a full quota; preferences are a nicety */
+      }
+    }
+
+    function loadPrefs() {
+      let prefs = {};
+      try {
+        prefs = JSON.parse(localStorage.getItem(PREFS_KEY) || "{}");
+      } catch {
+        return "shelf";
+      }
+      for (const [el, saved] of [
+        [filterGenre, prefs.genre],
+        [sortBy, prefs.sort],
+      ]) {
+        if (!el || !saved) continue;
+        el.value = saved;
+        // A genre can vanish when the collection changes; the select refuses
+        // the value, and an empty shelf is worse than no filter.
+        if (el.value !== saved) el.value = "";
+      }
+      return ["flip", "list"].includes(prefs.view) ? prefs.view : "shelf";
+    }
+
+    filterGenre?.addEventListener("change", () => {
+      rebuild(false);
+      savePrefs();
+    });
+    sortBy?.addEventListener("change", () => {
+      rebuild(true);
+      savePrefs();
+    });
     btnShuffle?.addEventListener("click", () => {
       if (sortBy) sortBy.value = "random";
       rebuild(false);
+      savePrefs();
     });
     viewShelfBtn?.addEventListener("click", () => setView("shelf"));
     viewFlipBtn?.addEventListener("click", () => setView("flip"));
@@ -747,7 +793,8 @@ for (const g of presentGenres) {
       go(dx < 0 ? 1 : -1);
     }, { passive: true });
 
+    const startView = loadPrefs();
     buildDeck();
-    setView("shelf");
+    setView(startView);
   </script>
 </RecordsLayout>
