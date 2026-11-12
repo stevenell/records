@@ -143,8 +143,29 @@ button:disabled {
   padding: 0 34px 0 14px;
   outline: none;
 }
-.control__select:focus {
+.control__select:focus,
+.control__input:focus {
   border-color: rgba(212, 165, 116, 0.55);
+}
+.control--search {
+  flex: 1 1 220px;
+  min-width: min(240px, 70vw);
+  max-width: 360px;
+}
+.control__input {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.88rem;
+  min-height: 40px;
+  padding: 0 14px;
+  outline: none;
+}
+.control__input::placeholder {
+  color: var(--ink-faint);
 }
 .control--genre {
   min-width: min(220px, 52vw);
@@ -381,6 +402,7 @@ button:disabled {
     width: calc((100% - 20px) / 6);
   }
   .shelf-count { font-size: 0.92rem; }
+  .control__input { font-size: 1rem; }
 }
 
 .records__list-wrap {

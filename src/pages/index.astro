@@ -56,6 +56,17 @@ for (const g of presentGenres) {
           <button type="button" class="view-toggle__btn" id="view-list" aria-pressed="false">List</button>
         </div>
       </div>
+      <label class="control control--search">
+        <span class="control__label">Search</span>
+        <input
+          type="search"
+          id="filter-text"
+          class="control__input"
+          placeholder="Artist, album, or year"
+          autocomplete="off"
+          enterkeyhint="search"
+        />
+      </label>
       <label class="control control--genre">
         <span class="control__label">Genre</span>
         <select id="filter-genre" class="control__select">
@@ -152,6 +163,7 @@ for (const g of presentGenres) {
     const previewLabel = document.getElementById("preview-label");
     const previewIcon = document.getElementById("preview-icon");
     const previewScrub = document.getElementById("preview-scrub");
+    const filterText = document.getElementById("filter-text");
     const filterGenre = document.getElementById("filter-genre");
     const sortBy = document.getElementById("sort-by");
     const btnShuffle = document.getElementById("btn-shuffle");
@@ -234,12 +246,47 @@ for (const g of presentGenres) {
       return recGenres.includes(filter);
     }
 
-    function buildDeck() {
+    function norm(s) {
+      return String(s || "")
+        .toLowerCase()
+        .normalize("NFKD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/[^a-z0-9]+/g, " ")
+        .trim();
+    }
+
+    /** Every word must show up in artist, album, year, shop, or genre. */
+    function matchesQuery(rec, q) {
+      const tokens = norm(q).split(" ").filter(Boolean);
+      if (!tokens.length) return true;
+      const hay = norm(
+        [rec.artist, rec.album, rec.year, rec.where, ...genrePathsOf(rec)]
+          .filter(Boolean)
+          .join(" ")
+      );
+      return tokens.every((t) => hay.includes(t));
+    }
+
+    /** Ids in the current random order, so typing a search doesn't reshuffle. */
+    let randomOrder = [];
+
+    function buildDeck(reshuffle = true) {
+      const q = filterText?.value || "";
       const genre = filterGenre?.value || "";
-      let list = allRecords.filter((r) => matchesGenreFilter(genresOf(r), genre));
+      let list = allRecords.filter(
+        (r) => matchesGenreFilter(genresOf(r), genre) && matchesQuery(r, q)
+      );
       const mode = sortBy?.value || "random";
       if (mode === "random") {
-        list = shuffle(list);
+        if (reshuffle || !randomOrder.length) {
+          list = shuffle(list);
+          randomOrder = list.map((r) => r.id);
+        } else {
+          const rank = new Map(randomOrder.map((id, i) => [id, i]));
+          list = [...list].sort(
+            (a, b) => (rank.get(a.id) ?? 1e9) - (rank.get(b.id) ?? 1e9)
+          );
+        }
       } else if (mode === "artist") {
         list = [...list].sort(
           (a, b) => compareText(a.artist, b.artist) || compareText(a.album, b.album)
@@ -352,7 +399,7 @@ for (const g of presentGenres) {
         stopPreview();
         if (infoIndex) infoIndex.textContent = "0 / 0";
         if (infoArtist) infoArtist.textContent = "No matches";
-        if (infoAlbum) infoAlbum.textContent = "Try another genre";
+        if (infoAlbum) infoAlbum.textContent = "Try another search or genre";
         if (infoMeta) infoMeta.innerHTML = "";
         if (infoAnecdote) infoAnecdote.hidden = true;
         if (coverFallback) {
@@ -427,7 +474,7 @@ for (const g of presentGenres) {
           : "No matches";
       }
       if (!deck.length) {
-        shelfEl.innerHTML = `<p class="shelf-empty">Try another genre or sort.</p>`;
+        shelfEl.innerHTML = `<p class="shelf-empty">Try another search, genre, or sort.</p>`;
         return;
       }
 
@@ -464,7 +511,7 @@ for (const g of presentGenres) {
           : "No matches";
       }
       if (!deck.length) {
-        recordsList.innerHTML = `<p class="list-empty">Try another genre or sort.</p>`;
+        recordsList.innerHTML = `<p class="list-empty">Try another search, genre, or sort.</p>`;
         return;
       }
       recordsList.innerHTML = deck
@@ -516,11 +563,11 @@ for (const g of presentGenres) {
       savePrefs();
     }
 
-    function rebuild(keepPosition) {
+    function rebuild(keepPosition, reshuffle = true) {
       const currentKey = keepPosition && deck[index]
         ? `${deck[index].artist}|${deck[index].album}`
         : null;
-      buildDeck();
+      buildDeck(reshuffle);
       if (currentKey) {
         const found = deck.findIndex(
           (r) => `${r.artist}|${r.album}` === currentKey
@@ -530,15 +577,6 @@ for (const g of presentGenres) {
       if (viewMode === "shelf") renderShelf();
       else if (viewMode === "list") renderList();
       else show(index, 0);
-    }
-
-    function norm(s) {
-      return String(s || "")
-        .toLowerCase()
-        .normalize("NFKD")
-        .replace(/[\u0300-\u036f]/g, "")
-        .replace(/[^a-z0-9]+/g, " ")
-        .trim();
     }
 
     function jsonp(url) {
@@ -658,7 +696,7 @@ for (const g of presentGenres) {
     btnPrev?.addEventListener("click", () => go(-1));
     btnNext?.addEventListener("click", () => go(1));
     btnPreview?.addEventListener("click", togglePreview);
-    /** Genre, sort and view survive a refresh. */
+    /** Search, genre, sort and view survive a refresh. */
     const PREFS_KEY = "dustandstars.records.prefs";
 
     function savePrefs() {
@@ -667,6 +705,7 @@ for (const g of presentGenres) {
           PREFS_KEY,
           JSON.stringify({
             view: viewMode,
+            q: filterText?.value || "",
             genre: filterGenre?.value || "",
             sort: sortBy?.value || "",
           })
@@ -683,6 +722,7 @@ for (const g of presentGenres) {
       } catch {
         return "shelf";
       }
+      if (filterText && typeof prefs.q === "string") filterText.value = prefs.q;
       for (const [el, saved] of [
         [filterGenre, prefs.genre],
         [sortBy, prefs.sort],
@@ -696,6 +736,11 @@ for (const g of presentGenres) {
       return ["flip", "list"].includes(prefs.view) ? prefs.view : "shelf";
     }
 
+    filterText?.addEventListener("input", () => {
+      // Keep the current order; a new shuffle on every keystroke jumps the shelf.
+      rebuild(true, false);
+      savePrefs();
+    });
     filterGenre?.addEventListener("change", () => {
       rebuild(false);
       savePrefs();
